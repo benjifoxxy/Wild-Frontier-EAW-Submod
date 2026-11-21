@@ -1,5 +1,7 @@
 add_namespace = chisimbi_crisis
 add_namespace = chisimbi_intel
+add_namespace = chisimbi_zeba
+add_namespace = chisimbi_hyegif
 
 country_event = { # intelligence report on chisimbi - circular event
     id = chisimbi_intel.1
@@ -170,32 +172,34 @@ country_event = { # hidden event to re enable the rifle event
     }
 }
 
+# # # # # - GIF (Hyeana giraffe country section) # # # # # 
+
 country_event = { # Tanzo whatever the i can never spell it right the giraffe country revolt (tag is GIF)
-    id = chisimbi_crisis.6
-    title = chisimbi_crisis.6.t
-    desc = chisimbi_crisis.6.desc
+    id = chisimbi_hyegif.6
+    title = chisimbi_hyegif.6.t
+    desc = chisimbi_hyegif.6.desc
     picture = GFX_report_event_generic
     is_triggered_only = yes
     fire_only_once = yes
     option = { # basic option to incite revolt for King Retiuka (Non Aligned , older Giraffe monarch who aint take no shit) or his daughter Rungano (Harmonist adjacent who will not accept her people being exploited regardless of whos in charge. but to outside observers seems the easier option to control)
-        name = chisimbi_crisis.6.a
+        name = chisimbi_hyegif.6.a
         trigger = {
             ROA = {
                 exists = yes
             }
         }
-        activate_mission = Chisimbi_GIF_Slave_Revolt_Mission
+        activate_mission = Chisimbi_GIF_Slave_Revolt_Mission_1
         add_timed_idea = {
             idea = YAN_Funding_Giraffes_Revolt
             days = 30
         }
         hidden_effect = {
-            country_event = { id = chisimbi_crisis.11 days = 5 } # Giraffe King offers submission for support.
+            country_event = { id = chisimbi_hyegif.11 days = 5 } # Giraffe King offers submission for support.
         }
 
     }
     option = { # option that rewards the player for waiting until ROA was dealt with.
-        name = chisimbi_crisis.6.b
+        name = chisimbi_hyegif.6.b
         trigger = {
             AND = {
                 ROA = {
@@ -215,17 +219,17 @@ country_event = { # Tanzo whatever the i can never spell it right the giraffe co
             }
 
         }
-        activate_mission = Chisimbi_GIF_Slave_Revolt_Mission
+        activate_mission = Chisimbi_GIF_Slave_Revolt_Mission_2
         add_timed_idea = {
             idea = YAN_Funding_Giraffes_Revolt
-            days = 30
+            days = 21
         }
         hidden_effect = {
-            country_event = { id = chisimbi_crisis.11 days = 5 } # Giraffe King offers submission for support.
+            country_event = { id = chisimbi_hyegif.11 days = 5 } # Giraffe King offers submission for support.
         }
     }
     option = { # Option if the rest of Chisimbi is unified, the Imba Zaru/Griffs support the revolt and pretty much directly invade.
-        name = chisimbi_crisis.6.c
+        name = chisimbi_hyegif.6.c
         trigger = {
             AND = {
                 ROA = {
@@ -242,7 +246,7 @@ country_event = { # Tanzo whatever the i can never spell it right the giraffe co
                 }
             }
         }
-        activate_mission = Chisimbi_Gif_Slave_Revolt_Mission_2
+        activate_mission = Chisimbi_GIF_Slave_Revolt_Mission_3
         YAN = {
             add_timed_idea = {
                 idea = YAN_Joint_Mil_Ops_GIF
@@ -256,17 +260,28 @@ country_event = { # Tanzo whatever the i can never spell it right the giraffe co
             }
         }
     }
+    option = { # FUCK IT LETS JUST INVADE BRO (no giraffe or hyena content bro but direct cores kinda) - will only have 250 days to complete the invasion.
+        name = chisimbi_hyegif.6.d
+        YAN = {
+            add_timed_idea = {
+                idea = YAN_Joint_Mil_Ops_GIF_Extreme
+                days = 14
+            }
+        }
+        custom_effect_tooltip = chis_crisis_6_d_tt
+        activate_mission = Chisimbi_GIF_Slave_Revolt_Mission_4
+    }
 }
 
 country_event = { # Giraffe King offers submission for support
-    id = chisimbi_crisis.11
-    title = chisimbi_crisis.11.t
-    desc = chisimbi_crisis.11.desc
+    id = chisimbi_hyegif.11
+    title = chisimbi_hyegif.11.t
+    desc = chisimbi_hyegif.11.desc
     picture = GFX_report_event_generic
     is_triggered_only = yes
     fire_only_once = yes
     option = { # Of course, we are super wholesome chungus
-        name = chisimbi_crisis.11.a
+        name = chisimbi_hyegif.11.a
         trigger = {
             ROA = {
                 exists = yes
@@ -278,7 +293,7 @@ country_event = { # Giraffe King offers submission for support
         custom_effect_tooltip = Chis_Crisis_Option_A_tt
     }
     option = { # Demand heavy concessions
-        name = chisimbi_crisis.11.b
+        name = chisimbi_hyegif.11.b
         trigger = {
             ROA = {
                 exists = no
@@ -290,7 +305,7 @@ country_event = { # Giraffe King offers submission for support
         custom_effect_tooltip = Chis_Crisis_Option_B_tt
     }
     option = { # Interesting, let's see how the leader of GIF feels about securing our support.
-        name = chisimbi_crisis.11.c
+        name = chisimbi_hyegif.11.c
         custom_effect_tooltip = Chis_Crisis_Option_C_tt
         set_country_flag = Chi_Crisis_Option_3_Taken
         trigger = {
@@ -298,33 +313,35 @@ country_event = { # Giraffe King offers submission for support
                 has_country_flag = Chi_Crisis_Option_3_Taken # to prevent indefinite circular events
             }
         }
-        country_event = { id = chisimbi_crisis.12 hours = 30 }
+        country_event = { id = chisimbi_hyegif.12 hours = 30 }
     }
     option = { # option to continue and just support the hyenas
-        name = chisimbi_crisis.11.d
+        name = chisimbi_hyegif.11.d
         trigger = {
             has_country_flag = GIF_Hyenas_Agreed_To_Submission
         }
         custom_effect_tooltip = Chis_Crisis_Option_D_tt
+        country_event = { id = chisimbi_hyegif.15 }
     }
     option = { # option to offer support for the giraffes but double cross both of them.
-        name = chisimbi_crisis.11.e
+        name = chisimbi_hyegif.11.e
         trigger = {
             has_country_flag = GIF_Hyenas_Agreed_To_Submission
         }
         custom_effect_tooltip = Chis_Crisis_Option_E_tt
+        country_event = { id = chisimbi_hyegif.16 }
     }
 }
 
 country_event = { # meet with the hyenas, they offer submission as well, with the bonus of giraffe slavery.
-    id = chisimbi_crisis.12
-    title = chisimbi_crisis.12.t
-    desc = chisimbi_crisis.12.desc
+    id = chisimbi_hyegif.12
+    title = chisimbi_hyegif.12.t
+    desc = chisimbi_hyegif.12.desc
     picture = GFX_report_event_generic
     is_triggered_only = yes
     fire_only_once = yes
-    option = {
-        name = chisimbi_crisis.12.a
+    option = { # Yes, we will accept.
+        name = chisimbi_hyegif.12.a
         custom_effect_tooltip = Chi_Crisis_12_Option_A_tt
         hidden_effect = { # 100% chance if ROAM is dealt with, 50 / 50 if the war is still ongoing. this rewards the player for being smart.
             IF = {
@@ -333,45 +350,124 @@ country_event = { # meet with the hyenas, they offer submission as well, with th
                         exists = no
                     }
                 }
-                country_event = { id = chisimbi_crisis.14 days = 5 }
+                country_event = { id = chisimbi_hyegif.14 days = 5 }
             }
             ELSE = {
                 random_list = {
                     50 = { # no
-                        country_event = { id = chisimbi_crisis.13 days = 5 }
+                        country_event = { id = chisimbi_hyegif.13 days = 5 }
                     }
                     50 = { # yes
-                        country_event = { id = chisimbi_crisis.14 days = 5 }
+                        country_event = { id = chisimbi_hyegif.14 days = 5 }
                     }
                 }
             }
         }
     }
+    option = {  # No justice for slavers.
+        name = chisimbi_hyegif.12.b
+        country_event = { id = chisimbi_hyegif.11 days = 5 }
+    }
 }
 
 country_event = { # refers back to the giraffes if the hyenas say no.
-    id = chisimbi_crisis.13
-    title = chisimbi_crisis.13.t
-    desc = chisimbi_crisis.13.d
+    id = chisimbi_hyegif.13
+    title = chisimbi_hyegif.13.t
+    desc = chisimbi_hyegif.13.d
     picture = GFX_report_event_generic
     is_triggered_only = yes
     fire_only_once = yes
     option = { # Hyenas said no, back to the Giraffes
-        name = chisimbi_crisis.13.a
-        country_event = { id = chisimbi_crisis.11 days = 2 }
+        name = chisimbi_hyegif.13.a
+        country_event = { id = chisimbi_hyegif.11 days = 2 }
     }
 }
 
 country_event = { # refers back to the giraffes if the hyenas say yes. you can now betray them both
-    id = chisimbi_crisis.14
-    title = chisimbi_crisis.14.t
-    desc = chisimbi_crisis.14.d
+    id = chisimbi_hyegif.14
+    title = chisimbi_hyegif.14.t
+    desc = chisimbi_hyegif.14.d
     picture = GFX_report_event_generic
     is_triggered_only = yes
     fire_only_once = yes
     option = { # Hyenas said yes, now back to the Giraffes
-        name = chisimbi_crisis.14.a
-        country_event = { id = chisimbi_crisis.11 days = 2 }
+        name = chisimbi_hyegif.14.a
+        country_event = { id = chisimbi_hyegif.11 days = 2 }
         set_country_flag = GIF_Hyenas_Agreed_To_Submission
     }
 }
+
+country_event = { # successful GIF invasion.
+    id = chisimbi_hyegif.15
+    title = chisimbi_hyegif.15.t
+    desc = chisimbi_hyegif.15.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+
+    option = {
+        name = chisimbi_hyegif.15.a
+
+    }
+}
+
+country_event = { # failed vibe check, GFS breaks with YAN because they fucked up the GIF War
+    id = chisimbi_hyegif.16
+    title = chisimbi_hyegif.16.t
+    desc = chisimbi_hyegif.16.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+
+    option = {
+        name = chisimbi_hyegif.16.a
+        IF = {
+            limit = {
+                GFS = {
+                    is_subject_of = YAN
+                }
+            }
+            YAN = {
+                end_puppet = GFS
+            }
+        }
+        IF = {
+            limit = {
+                GFS = {
+                    is_in_faction_with = YAN
+                }
+            }
+            GFS = {
+                leave_faction = yes
+            }
+        }
+    }
+}
+
+# # # # # ZEBLU CHISIMBI CRISIS EVENTS # # # # #
+
+country_event = {
+    id = chisimbi_zeba.1
+    title = chisimbi_zeba.1.t
+    desc = chisimbi_zeba.1.desc
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+
+    option = {
+        name = chisimbi_zeba.1.a
+        trigger = {
+            
+        }
+    }
+    option = {
+        name = chisimbi_zeba.1.b
+        trigger = {
+            
+        }
+    }
+    option = {
+        name = chisimbi_zeba.1.c
+        trigger = {
+            
+        }
+    }
+}
+
