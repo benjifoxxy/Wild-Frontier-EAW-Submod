@@ -616,6 +616,20 @@
 
  # # # # #
 
+ chisimbi_complete.1.t: "todo finish category of chisimbi"
+ chisimbi_complete.1.d: "todo description finish category of chisimbi"
+ chisimbi_complete.1.a: "amazing!"
+
+ # # # # #
+
+ chisimbi_zeba.1.t:0 "todo chisimbi zeblu"
+ chisimbi_zeba.1.desc:0 ""
+ chisimbi_zeba.1.a:0 ""
+ chisimbi_zeba.1.b:0 ""
+ chisimbi_zeba.1.c:0 ""
+
+ # # # # #
+
  storm_chud.1.t:0 "todo storm_chud"
  storm_chud.1.d:0 "todo storm_chud"
  storm_chud.1.a:0 "todo storm_chud"

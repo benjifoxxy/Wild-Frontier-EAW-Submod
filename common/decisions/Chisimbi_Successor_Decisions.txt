@@ -1,10 +1,8 @@
-
-
-Chisimbi_Crisis_Investment_Decisions = { # TAG - GFS - Mukoza Taredna
-
-    Chisimbi_Griff_Influence_Mission = { # activated after both factions have been met. reactives itself
+Chisimbi_Crisis_Investment_Decisions = {
+    # TAG - GFS - Mukoza Taredna
+    Chisimbi_Griff_Influence_Mission = {
+        # activated after both factions have been met. reactives itself
         icon = generic_civil_war
-
         allowed = {
             always = no
         }
@@ -15,19 +13,25 @@ Chisimbi_Crisis_Investment_Decisions = { # TAG - GFS - Mukoza Taredna
                 activate_mission = Chisimbi_Griff_Influence_Mission
                 IF = {
                     limit = {
-                        check_variable = { Prince_CW_Happiness > 3 }
+                        check_variable = {
+                            Prince_CW_Happiness > 3
+                        }
                     }
-                    subtract_from_variable = { Prince_CW_Happiness = 1 }
+                    subtract_from_variable = {
+                        Prince_CW_Happiness = 1
+                    }
                 }
                 ELSE = {
-                    add_to_variable = { Prince_CW_Happiness = 1 }
+                    add_to_variable = {
+                        Prince_CW_Happiness = 1
+                    }
                 }
             }
         }
     }
-    Chisimbi_Zaru_Influence_Mission = { # activated after both factions have been met. reactives itself
+    Chisimbi_Zaru_Influence_Mission = {
+        # activated after both factions have been met. reactives itself
         icon = generic_civil_war
-
         allowed = {
             always = no
         }
@@ -38,18 +42,24 @@ Chisimbi_Crisis_Investment_Decisions = { # TAG - GFS - Mukoza Taredna
                 activate_mission = Chisimbi_Zaru_Influence_Mission
                 IF = {
                     limit = {
-                        check_variable = { Griff_CW_Happiness > 3 }
+                        check_variable = {
+                            Griff_CW_Happiness > 3
+                        }
                     }
-                    subtract_from_variable = { Griff_CW_Happiness = 1 }
+                    subtract_from_variable = {
+                        Griff_CW_Happiness = 1
+                    }
                 }
                 ELSE = {
-                    add_to_variable = { Griff_CW_Happiness = 1 }
+                    add_to_variable = {
+                        Griff_CW_Happiness = 1
+                    }
                 }
             }
         }
     }
-    Chisimbi_Crisis_0 = { # Intelligence Report on Chisimbi
-
+    Chisimbi_Crisis_0 = {
+        # Intelligence Report on Chisimbi
         icon = generic_civil_war
         cost = 0
         allowed = {
@@ -73,13 +83,15 @@ Chisimbi_Crisis_Investment_Decisions = { # TAG - GFS - Mukoza Taredna
         remove_effect = {
             custom_effect_tooltip = Intelligence_Report_Chisimbi_tt
             hidden_effect = {
-                country_event = { id = chisimbi_intel.1 }
+                country_event = {
+                    id = chisimbi_intel.1
+                }
                 set_country_flag = Chisimbi_Intelligence_Report_Taken
             }
         }
     }
-    Chisimbi_Crisis_1 = { # Meeting with Principality Directorate
-
+    Chisimbi_Crisis_1 = {
+        # Meeting with Principality Directorate
         icon = generic_civil_war
         cost = 0
         allowed = {
@@ -87,10 +99,11 @@ Chisimbi_Crisis_Investment_Decisions = { # TAG - GFS - Mukoza Taredna
         }
         days_remove = 7
         days_re_enable = 19000
-
         remove_effect = {
             custom_effect_tooltip = Meet_Imba_Zaru_Leaders_tt
-            country_event = { id = chisimbi_crisis.2 }
+            country_event = {
+                id = chisimbi_crisis.2
+            }
             hidden_effect = {
                 clamp_variable = {
                     var = Prince_CW_Happiness
@@ -128,8 +141,8 @@ Chisimbi_Crisis_Investment_Decisions = { # TAG - GFS - Mukoza Taredna
             }
         }
     }
-    Chisimbi_Crisis_3 = { # volunteer decision
-
+    Chisimbi_Crisis_3 = {
+        # volunteer decision
         icon = generic_civil_war
         cost = 1
         allowed = {
@@ -158,8 +171,8 @@ Chisimbi_Crisis_Investment_Decisions = { # TAG - GFS - Mukoza Taredna
             }
         }
     }
-    Chisimbi_Crisis_4 = { # rifles for influence to the griffs
-
+    Chisimbi_Crisis_4 = {
+        # rifles for influence to the griffs
         icon = generic_civil_war
         cost = 1
         allowed = {
@@ -180,489 +193,747 @@ Chisimbi_Crisis_Investment_Decisions = { # TAG - GFS - Mukoza Taredna
                 }
             }
             YAN = {
-                has_equipment = { infantry_equipment > 999
-            }
-        }
-    }
-    days_re_enable = 21
-    complete_effect = {
-        custom_effect_tooltip = Rifle_Influence_Increase_Griffs
-        hidden_effect = {
-            add_to_variable = {
-                var = Griff_CW_Happiness
-                value = 2
-            }
-            set_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
-            country_event = { id = chisimbi_crisis.5 days = 21 }
-            GFS = {
-                add_equipment_to_stockpile = {
-                    type = infantry_equipment
-                    amount = 1000
-                }
-            }
-            YAN = {
-                add_equipment_to_stockpile = {
-                    type = infantry_equipment
-                    amount = -1000
-                }
-            }
-        }
-    }
-}
-Chisimbi_Crisis_45 = { # rifles for influence to the imba zaru
-
-    icon = generic_civil_war
-    cost = 1
-    allowed = {
-        original_tag = YAN
-    }
-    visible = {
-        has_country_flag = GFS_Prince_Met_Flag
-    }
-    available = {
-        custom_trigger_tooltip = {
-            tooltip = Have_Met_Griffons_And_Prince_Regent_tt
-            AND = {
-                has_country_flag = GFS_Prince_Met_Flag
-                has_country_flag = GFS_Griffons_Met_Flag
-                NOT = {
-                    has_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
-                }
-            }
-            YAN = {
                 has_equipment = {
                     infantry_equipment > 999
                 }
             }
         }
-    }
-    days_re_enable = 21
-    complete_effect = {
-        custom_effect_tooltip = Rifle_Influence_Increase_Zaru
-        hidden_effect = {
-            add_to_variable = {
-                var = Prince_CW_Happiness
-                value = 2
-            }
-            set_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
-            country_event = { id = chisimbi_crisis.5 days = 21 }
-            GFS = {
-                add_equipment_to_stockpile = {
-                    type = infantry_equipment
-                    amount = 1000
+        days_re_enable = 21
+        complete_effect = {
+            custom_effect_tooltip = Rifle_Influence_Increase_Griffs
+            hidden_effect = {
+                add_to_variable = {
+                    var = Griff_CW_Happiness
+                    value = 2
                 }
-            }
-            YAN = {
-                add_equipment_to_stockpile = {
-                    type = infantry_equipment
-                    amount = -1000
+                set_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
+                country_event = {
+                    id = chisimbi_crisis.5
+                    days = 21
                 }
-            }
-        }
-    }
-}
-Chisimbi_Crisis_5 = { # air volunteers for chisimbi
-
-    icon = generic_civil_war
-    cost = 1
-    allowed = {
-        original_tag = YAN
-    }
-    visible = {
-        has_country_flag = GFS_Prince_Met_Flag
-    }
-    available = {
-        custom_trigger_tooltip = {
-            tooltip = Have_Met_Griffons_And_Prince_Regent_tt
-            AND = {
-                has_country_flag = GFS_Prince_Met_Flag
-                has_country_flag = GFS_Griffons_Met_Flag
-            }
-        }
-    }
-    days_remove = 75
-    days_re_enable = 75
-    complete_effect = {
-        add_timed_idea = {
-            idea = YAN_Build_Air_For_Imba_Zaru
-            days = 75
-        }
-    }
-    # 911 Muromo Werizi
-    # 913 Ibellen
-    # 912 Grinhival
-    remove_effect = {
-        custom_effect_tooltip = Air_Vol_Chisimbi_CW_tt
-        hidden_effect = {
-            # Give planes to GFS
-            IF = {
-                limit = { has_dlc = "By Blood Alone" }
                 GFS = {
                     add_equipment_to_stockpile = {
-                        type = small_plane_airframe_0
-                        variant_name = "Early Fighter"
-                        producer = YAN
-                        amount = 50
+                        type = infantry_equipment
+                        amount = 1000
                     }
                 }
-            }
-            ELSE = {
-                GFS = {
+                YAN = {
                     add_equipment_to_stockpile = {
-                        type = fighter_equipment_1
-                        producer = YAN
-                        amount = 50
-                    }
-                }
-            }
-            IF = {
-                limit = {
-                    911 = { air_base < 1 }
-                }
-                911 = {
-                    add_building_construction = {
-                        type = air_base
-                        level = 1
-                        instant_build = yes
-                    }
-                }
-            }
-            IF = {
-                limit = {
-                    912 = { air_base < 1 }
-                }
-                912 = {
-                    add_building_construction = {
-                        type = air_base
-                        level = 1
-                        instant_build = yes
-                    }
-                }
-            }
-            IF = {
-                limit = {
-                    913 = { air_base < 1 }
-                }
-                913 = {
-                    add_building_construction = {
-                        type = air_base
-                        level = 1
-                        instant_build = yes
+                        type = infantry_equipment
+                        amount = -1000
                     }
                 }
             }
         }
     }
-}
-Chisimbi_Crisis_6 = { # incite the zeblu? - tag is ZLU.
-
-    icon = generic_civil_war
-    cost = 1
-    allowed = {
-        original_tag = YAN
-    }
-    visible = {
-        has_country_flag = GFS_Prince_Met_Flag
-        NOT = {
-            has_country_flag = Zeblu_Incite_Begin_YAN
+    Chisimbi_Crisis_45 = {
+        # rifles for influence to the imba zaru
+        icon = generic_civil_war
+        cost = 1
+        allowed = {
+            original_tag = YAN
         }
-    }
-    available = {
-        custom_trigger_tooltip = {
-            tooltip = Have_Met_Griffons_And_Prince_Regent_tt
-            AND = {
-                has_country_flag = GFS_Prince_Met_Flag
-                has_country_flag = GFS_Griffons_Met_Flag
-                ROA = {
-                    exists = no
-                }
-            }
-        }
-        has_intelligence_agency = yes
-        network_strength = {
-            target = ZLU
-            state = 1132
-            value > 10
-        }
-    }
-    days_remove = 7
-    
-    remove_effect = {
-        custom_effect_tooltip = YAN_Incite_The_Zeblu_tt
-        hidden_effect = {
-            set_country_flag = Zeblu_Incite_Begin_YAN
-            country_event = { id = chisimbi_zeba.1 hours = 6 }
-        }
-    }
-}
-Chisimbi_Crisis_66 = { # Force Imba Zaru to declare on nations in the North
-
-    icon = generic_civil_war
-    cost = 100
-    allowed = {
-        original_tag = YAN
-    }
-    visible = { # roam cant exist, imba zaru has to be controlled by griffs, ibz and tsv still exist
-        AND = {
-            ROA = {
-                exists = no
-            }
-            GFS = {
-                owns_state = 909
-            }
-            OR = {
-                IBZ = {
-                    exists = yes
-                }
-                TSV = {
-                    exists = yes
-                }
-            }
-            GFS = {
-                has_government = fascism
-            }
-        }
-    }
-    days_remove = 30
-    days_re_enable = 90000
-    remove_effect = {
-        IF = {
-            limit = {
-                IBZ = {
-                    exists = yes
-                }
-            }
-            GFS = {
-                declare_war_on = {
-                    target = IBZ
-                    type = annex_everything
-                }
-            }
-        }
-        IF = {
-            limit = {
-                TSV = {
-                    exists = yes
-                }
-            }
-            GFS = {
-                declare_war_on = {
-                    target = TSV
-                    type = annex_everything
-                }
-            }
-        }
-    }
-}
-Chisimbi_Crisis_7 = { # incite slave revolt in tanganiyka?
-
-    icon = generic_civil_war
-    cost = 1
-    allowed = {
-        original_tag = YAN
-    }
-    visible = {
-        AND = {
+        visible = {
             has_country_flag = GFS_Prince_Met_Flag
-            ROA = {
-                exists = no
+        }
+        available = {
+            custom_trigger_tooltip = {
+                tooltip = Have_Met_Griffons_And_Prince_Regent_tt
+                AND = {
+                    has_country_flag = GFS_Prince_Met_Flag
+                    has_country_flag = GFS_Griffons_Met_Flag
+                    NOT = {
+                        has_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
+                    }
+                }
+                YAN = {
+                    has_equipment = {
+                        infantry_equipment > 999
+                    }
+                }
             }
-            GFS = {
-                owns_state = 909
-                has_government = fascism
+        }
+        days_re_enable = 21
+        complete_effect = {
+            custom_effect_tooltip = Rifle_Influence_Increase_Zaru
+            hidden_effect = {
+                add_to_variable = {
+                    var = Prince_CW_Happiness
+                    value = 2
+                }
+                set_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
+                country_event = {
+                    id = chisimbi_crisis.5
+                    days = 21
+                }
+                GFS = {
+                    add_equipment_to_stockpile = {
+                        type = infantry_equipment
+                        amount = 1000
+                    }
+                }
+                YAN = {
+                    add_equipment_to_stockpile = {
+                        type = infantry_equipment
+                        amount = -1000
+                    }
+                }
+            }
+        }
+    }
+    Chisimbi_Crisis_5 = {
+        # air volunteers for chisimbi
+        icon = generic_civil_war
+        cost = 1
+        allowed = {
+            original_tag = YAN
+        }
+        visible = {
+            has_country_flag = GFS_Prince_Met_Flag
+        }
+        available = {
+            custom_trigger_tooltip = {
+                tooltip = Have_Met_Griffons_And_Prince_Regent_tt
+                AND = {
+                    has_country_flag = GFS_Prince_Met_Flag
+                    has_country_flag = GFS_Griffons_Met_Flag
+                }
+            }
+        }
+        days_remove = 75
+        days_re_enable = 75
+        complete_effect = {
+            add_timed_idea = {
+                idea = YAN_Build_Air_For_Imba_Zaru
+                days = 75
+            }
+        }
+        # 911 Muromo Werizi
+        # 913 Ibellen
+        # 912 Grinhival
+        remove_effect = {
+            custom_effect_tooltip = Air_Vol_Chisimbi_CW_tt
+            hidden_effect = {
+                # Give planes to GFS
+                IF = {
+                    limit = {
+                        has_dlc = "By Blood Alone"
+                    }
+                    GFS = {
+                        add_equipment_to_stockpile = {
+                            type = small_plane_airframe_0
+                            variant_name = "Early Fighter"
+                            producer = YAN
+                            amount = 50
+                        }
+                    }
+                }
+                ELSE = {
+                    GFS = {
+                        add_equipment_to_stockpile = {
+                            type = fighter_equipment_1
+                            producer = YAN
+                            amount = 50
+                        }
+                    }
+                }
+                IF = {
+                    limit = {
+                        911 = {
+                            air_base < 1
+                        }
+                    }
+                    911 = {
+                        add_building_construction = {
+                            type = air_base
+                            level = 1
+                            instant_build = yes
+                        }
+                    }
+                }
+                IF = {
+                    limit = {
+                        912 = {
+                            air_base < 1
+                        }
+                    }
+                    912 = {
+                        add_building_construction = {
+                            type = air_base
+                            level = 1
+                            instant_build = yes
+                        }
+                    }
+                }
+                IF = {
+                    limit = {
+                        913 = {
+                            air_base < 1
+                        }
+                    }
+                    913 = {
+                        add_building_construction = {
+                            type = air_base
+                            level = 1
+                            instant_build = yes
+                        }
+                    }
+                }
+            }
+        }
+    }
+    # # # # # ZEBLU MISSIONS # # # # #
+    Chisimbi_Crisis_6 = {
+        # incite the zeblu? - tag is ZLU.
+        icon = generic_civil_war
+        cost = 1
+        allowed = {
+            original_tag = YAN
+        }
+        visible = {
+            has_country_flag = GFS_Prince_Met_Flag
+            NOT = {
+                has_country_flag = Zeblu_Incite_Begin_YAN
+            }
+            ZLU = {
+                exists = yes
+            }
+        }
+        available = {
+            custom_trigger_tooltip = {
+                tooltip = Have_Met_Griffons_And_Prince_Regent_tt
+                AND = {
+                    has_country_flag = GFS_Prince_Met_Flag
+                    has_country_flag = GFS_Griffons_Met_Flag
+                }
+            }
+            has_intelligence_agency = yes
+            network_strength = {
+                target = ZLU
+                state = 1132
+                value > 10
             }
             NOT = {
-                has_country_flag = YAN_GIF_Revolt_Started
+                has_idea = YAN_Funding_Giraffes_Revolt
+                has_idea = YAN_Joint_Mil_Ops_GIF
+            }
+        }
+        days_remove = 21
+        remove_effect = {
+            custom_effect_tooltip = YAN_Incite_The_Zeblu_tt
+            hidden_effect = {
+                set_country_flag = Zeblu_Incite_Begin_YAN
+                country_event = {
+                    id = chisimbi_zeba.1
+                }
             }
         }
     }
-    available = {
-        custom_trigger_tooltip = {
-            tooltip = Have_Met_Griffons_And_Prince_Regent_tt
+    Chisimbi_Zeblu_Invade_ROA_Mission = {
+        icon = generic_civil_war
+        selectable_mission = no
+        days_mission_timeout = 35
+        activation = {
+            always = no
+        }
+        allowed = {
+            original_tag = YAN
+        }
+        ZLU = {
+            war_with_on_timeout = ROA
+        }
+        timeout_effect = {
+            ZLU = {
+                declare_war_on = {
+                    target = ROA
+                    type = annex_everything
+                }
+            }
+        }
+    }
+    Chisimbi_Zeblu_Invade_ZOO_Mission = {
+        icon = generic_civil_war
+        selectable_mission = no
+        days_mission_timeout = 35
+        activation = {
+            always = no
+        }
+        allowed = {
+            original_tag = YAN
+        }
+        ZLU = {
+            war_with_on_timeout = ZOO
+        }
+        timeout_effect = {
+            ZLU = {
+                declare_war_on = {
+                    target = ZOO
+                    type = annex_everything
+                }
+            }
+        }
+    }
+    Chisimbi_Zeblu_Invade_Direct_Mission_1 = { # invasion begin
+        icon = generic_civil_war
+        selectable_mission = no
+        days_mission_timeout = 35
+        activation = {
+            always = no
+        }
+        allowed = {
+            original_tag = YAN
+        }
+        ROOT = {
+            war_with_on_timeout = ZLU
+        }
+        timeout_effect = {
+            custom_effect_tooltip = YAN_Declare_On_Zeblu_Direct_tt
+        }
+    }
+    Chisimbi_Zeblu_Invade_Direct_Mission_2 = { # invasion mission timeout
+        icon = generic_civil_war
+        selectable_mission = no
+        days_mission_timeout = 250
+        activation = {
+            always = no
+        }
+        allowed = {
+            original_tag = YAN
+        }
+        timeout_effect = {
+            custom_effect_tooltip = YAN_Declare_On_Zeblu_Direct_2_tt
+        }
+    }
+
+    # # # # # -- Zeblu Monster of the East Missions --- # # # # # 
+
+    Chisimbi_Zeblu_Schizophrenia_Mission = {
+        icon = generic_civil_war
+        selectable_mission = no
+        days_mission_timeout = 200
+        allowed = {
+            original_tag = YAN
+        }
+        activation = {
+            always = no
+        }
+        days_re_enable = 90000
+        timeout_effect = {
+            custom_effect_tooltip = Zeblu_Schizo_Strength_Variable_Explained_tt
+            hidden_effect = {
+                country_event = { id = chisimbi_zebu.3 }
+            }
+        }
+    }
+
+    Chisimbi_Zeblu_Schizo_Decision_1 = {
+        cost = 50
+        icon = generic_civil_war
+        allowed = {
+            NOT = {
+                check_variable = { Zeblu_Schizo_Strength = 5 }
+            }
+        }
+        visible = {
+            has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
+        }
+        days_remove = 10
+        days_re_enable = 90000
+        remove_effect = {
+            add_to_variable = { Zeblu_Schizo_Strength = 1 }
+        }
+    }
+
+    Chisimbi_Zeblu_Schizo_Decision_2 = {
+        cost = 50
+        icon = generic_civil_war
+        allowed = {
+            NOT = {
+                check_variable = { Zeblu_Schizo_Strength = 5 }
+            }
+        }
+        visible = {
+            has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
+        }
+        days_remove = 10
+        days_re_enable = 90000
+        remove_effect = {
+            add_to_variable = { Zeblu_Schizo_Strength = 1 }
+        }
+    }
+
+    Chisimbi_Zeblu_Schizo_Decision_3 = {
+        cost = 50
+        icon = generic_civil_war
+        allowed = {
+            NOT = {
+                check_variable = { Zeblu_Schizo_Strength = 5 }
+            }
+        }
+        visible = {
+            has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
+        }
+        days_remove = 10
+        days_re_enable = 90000
+        remove_effect = {
+            add_to_variable = { Zeblu_Schizo_Strength = 1 }
+        }
+    }
+
+    Chisimbi_Zeblu_Schizo_Decision_4 = {
+        cost = 50
+        icon = generic_civil_war
+        allowed = {
+            has_variable = { Zeblu_Schizo_Strength }
+            NOT = {
+                check_variable = { Zeblu_Schizo_Strength = 5 }
+            }
+        }
+        visible = {
+            has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
+        }
+        days_remove = 10
+        days_re_enable = 90000
+        remove_effect = {
+            add_to_variable = { Zeblu_Schizo_Strength = 1 }
+        }
+    }
+
+    Chisimbi_Zeblu_Schizo_Decision_5 = {
+        cost = 50
+        icon = generic_civil_war
+        allowed = {
+            NOT = {
+                check_variable = { Zeblu_Schizo_Strength = 5 }
+            }
+        }
+        visible = {
+            has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
+        }
+        days_remove = 10
+        days_re_enable = 90000
+        remove_effect = {
+            add_to_variable = { Zeblu_Schizo_Strength = 1 }
+        }
+    }
+
+    # # # # # END OF ZEBLU MISSIONS # # # # #
+    Chisimbi_Crisis_66 = {
+        # Force Imba Zaru to declare on nations in the North
+        icon = generic_civil_war
+        cost = 100
+        allowed = {
+            original_tag = YAN
+        }
+        visible = {
+            # roam cant exist, imba zaru has to be controlled by griffs, ibz and tsv still exist
             AND = {
-                has_country_flag = GFS_Prince_Met_Flag
-                has_country_flag = GFS_Griffons_Met_Flag
                 ROA = {
                     exists = no
                 }
-
-                check_variable = {
-                    Griff_CW_Happiness > 3
+                GFS = {
+                    owns_state = 909
                 }
-                check_variable = {
-                    Prince_CW_Happiness < 3
+                OR = {
+                    IBZ = {
+                        exists = yes
+                    }
+                    TSV = {
+                        exists = yes
+                    }
                 }
-            }
-        }
-    }
-    days_re_enable = 900
-    complete_effect = {
-        country_event = {
-            id = chisimbi_hyegif.6
-            days = 2
-        }
-        set_country_flag = YAN_GIF_Revolt_Started
-    }
-}
-Chisimbi_GIF_Slave_Revolt_Mission_1 = { # basic mission for -- GIF slave revolt
-    icon = generic_civil_war
-    cost = 0
-    allowed = {
-        original_tag = YAN
-    }
-    selectable_mission = no
-    days_mission_timeout = 35
-    days_re_enable = 9000
-    war_with_on_timeout = GIF
-    timeout_effect = {
-        YAN = {
-            declare_war_on = {
-                target = GIF
-                type = annex_everything
-            }
-        }
-    }
-}
-Chisimbi_GIF_Slave_Revolt_Mission_2 = { # Reward mission for ROA dealt with -- for GIF slave revolt
-    icon = generic_civil_war
-    cost = 0
-    allowed = {
-        original_tag = YAN
-    }
-    selectable_mission = no
-    days_mission_timeout = 14
-    days_re_enable = 9000
-    war_with_on_timeout = GIF
-    timeout_effect = {
-        YAN = {
-            declare_war_on = {
-                target = GIF
-                type = annex_everything
-            }
-        }
-    }
-}
-Chisimbi_GIF_Slave_Revolt_Mission_3 = { # Reward Mission for the rest of Chisimbi dealt with. -- for GIF slave revolt
-    icon = generic_civil_war
-    cost = 0
-    allowed = {
-        original_tag = YAN
-    }
-    selectable_mission = no
-    days_mission_timeout = 14
-    days_re_enable = 9000
-    war_with_on_timeout = GIF
-    timeout_effect = {
-        YAN = {
-            declare_war_on = {
-                target = GIF
-                type = annex_everything
-            }
-        }
-    }
-}
-Chisimbi_GIF_Slave_Revolt_Mission_4 = { # Direct Invasion timeout -- for GIF slave revolt
-    icon = generic_civil_war
-    cost = 0
-    allowed = {
-        original_tag = YAN
-    }
-    selectable_mission = no
-    days_mission_timeout = 250
-    days_re_enable = 90000
-    is_good = yes
-    available = {
-        OR = {
-            YAN = {
-                GIF = {
-                    all_cores_owned_by_ROOT_or_subject = yes
+                GFS = {
+                    has_government = fascism
                 }
             }
+        }
+        days_remove = 90
+        days_re_enable = 90000
+        remove_effect = {
+            IF = {
+                limit = {
+                    IBZ = {
+                        exists = yes
+                    }
+                }
+                GFS = {
+                    declare_war_on = {
+                        target = IBZ
+                        type = annex_everything
+                    }
+                }
+            }
+            IF = {
+                limit = {
+                    TSV = {
+                        exists = yes
+                    }
+                }
+                GFS = {
+                    declare_war_on = {
+                        target = TSV
+                        type = annex_everything
+                    }
+                }
+            }
+        }
+    }
+    # # # # # GIF REVOLT DECISIONS # # # # #
+    Chisimbi_Crisis_7 = {
+        # incite slave revolt in tanganiyka?
+        icon = generic_civil_war
+        cost = 1
+        allowed = {
+            original_tag = YAN
+        }
+        visible = {
             AND = {
-                GIF = {
-                    has_war_with = YAN
-                    surrender_progress > 0.7
+                has_country_flag = GFS_Prince_Met_Flag
+                ROA = {
+                    exists = no
+                }
+                GFS = {
+                    owns_state = 909
+                    has_government = fascism
+                }
+                NOT = {
+                    has_country_flag = YAN_GIF_Revolt_Started
+                }
+            }
+        }
+        available = {
+            custom_trigger_tooltip = {
+                tooltip = Have_Met_Griffons_And_Prince_Regent_tt
+                AND = {
+                    has_country_flag = GFS_Prince_Met_Flag
+                    has_country_flag = GFS_Griffons_Met_Flag
+                    ROA = {
+                        exists = no
+                    }
+                    check_variable = {
+                        Griff_CW_Happiness > 3
+                    }
+                    check_variable = {
+                        Prince_CW_Happiness < 3
+                    }
+                }
+            }
+        }
+        complete_effect = {
+            country_event = {
+                id = chisimbi_hyegif.6
+                days = 2
+            }
+            set_country_flag = YAN_GIF_Revolt_Started
+        }
+    }
+    Chisimbi_GIF_Slave_Revolt_Mission_1 = {
+        # basic mission for -- GIF slave revolt
+        icon = generic_civil_war
+        cost = 0
+        allowed = {
+            original_tag = YAN
+        }
+        selectable_mission = no
+        days_mission_timeout = 35
+        days_re_enable = 9000
+        war_with_on_timeout = GIF
+        timeout_effect = {
+            YAN = {
+                declare_war_on = {
+                    target = GIF
+                    type = annex_everything
                 }
             }
         }
     }
-    cancel_trigger = {
-        GIF = {
-            exists = no
+    Chisimbi_GIF_Slave_Revolt_Mission_2 = {
+        # Reward mission for ROA dealt with -- for GIF slave revolt
+        icon = generic_civil_war
+        cost = 0
+        allowed = {
+            original_tag = YAN
         }
-    }
-    complete_effect = {
-        country_event = { id = chisimbi_hyegif.15 hours = 6 }
-        add_stability = 0.1
-        add_political_power = 200
-    }
-    timeout_effect = {
-        add_stability = -0.25
-        add_political_power = -200
-        YAN = {
-            white_peace = {
-                tag = GIF
+        selectable_mission = no
+        days_mission_timeout = 21
+        days_re_enable = 9000
+        war_with_on_timeout = GIF
+        timeout_effect = {
+            YAN = {
+                declare_war_on = {
+                    target = GIF
+                    type = annex_everything
+                }
             }
         }
-        GFS = {
-            white_peace = {
-                tag = GIF
+    }
+    Chisimbi_GIF_Slave_Revolt_Mission_3 = {
+        # Reward Mission for the rest of Chisimbi dealt with. -- for GIF slave revolt
+        icon = generic_civil_war
+        cost = 0
+        allowed = {
+            original_tag = YAN
+        }
+        selectable_mission = no
+        days_mission_timeout = 14
+        days_re_enable = 9000
+        war_with_on_timeout = GIF
+        timeout_effect = {
+            YAN = {
+                declare_war_on = {
+                    target = GIF
+                    type = annex_everything
+                }
             }
         }
-        country_event = { id = chisimbi_hyegif.16 hours = 6 }
     }
-}
-Chisimbi_Crisis_8 = { # Complete category of Chisimbi
-    icon = generic_civil_war
-    cost = 0
-
-    allowed = {
-        original_tag = YAN
-    }
-
-    visible = {
-        always = yes
-    }
-
-    available = {
-        custom_trigger_tooltip = {
-            tooltip = Chisimbi_United_YAN_tt
-
-            has_country_flag = GFS_Prince_Met_Flag
-            has_country_flag = GFS_Griffons_Met_Flag
+    Chisimbi_GIF_Slave_Revolt_Mission_4 = {
+        # Direct Invasion timeout -- for GIF slave revolt
+        icon = generic_civil_war
+        cost = 0
+        allowed = {
+            original_tag = YAN
+        }
+        selectable_mission = no
+        days_mission_timeout = 180
+        days_re_enable = 90000
+        is_good = yes
+        available = {
             OR = {
-                AND = { # double check just to make sure.
-                    ROA = { all_cores_owned_by_ROOT_or_subject = yes }
-                    ZLU = { all_cores_owned_by_ROOT_or_subject = yes }
-                    GIF = { all_cores_owned_by_ROOT_or_subject = yes }
-                    IBZ = { all_cores_owned_by_ROOT_or_subject = yes }
-                    GFS = { all_cores_owned_by_ROOT_or_subject = yes }
-                    TSV = { all_cores_owned_by_ROOT_or_subject = yes }
+                YAN = {
+                    GIF = {
+                        all_cores_owned_by_ROOT_or_subject = yes
+                    }
                 }
-                AND = { # imba zaru is direct subject of YAN and all of chisimbi is unified
-                    GFS = { is_subject_of = YAN all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes }
-                    ROA = { all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes }
-                    ZLU = { all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes }
-                    GIF = { all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes }
-                    IBZ = { all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes }
-                    TSV = { all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes }
-                }
-                AND = { # imba zaru dead and YAN owns everything directly in chisiimbi
-                    GFS = { exists = no all_original_cores_owned_by_ROOT = yes }
-                    ROA = { all_original_cores_owned_by_ROOT = yes }
-                    ZLU = { all_original_cores_owned_by_ROOT = yes }
-                    GIF = { all_original_cores_owned_by_ROOT = yes }
-                    IBZ = { all_original_cores_owned_by_ROOT = yes }
+                AND = {
+                    GIF = {
+                        has_war_with = YAN
+                        surrender_progress > 0.7
+                    }
                 }
             }
         }
-    }
-
-    complete_effect = {
-        custom_effect_tooltip = Complete_SK_CW_Category_tt
-        hidden_effect = {
-            set_global_flag = Chisimbi_Crisis_Resolved
+        cancel_trigger = {
+            GIF = {
+                exists = no
+            }
+        }
+        complete_effect = {
+            country_event = {
+                id = chisimbi_hyegif.15
+                hours = 6
+            }
+            add_stability = 0.1
+            add_political_power = 200
+        }
+        timeout_effect = {
+            add_stability = -0.25
+            add_political_power = -200
+            YAN = {
+                white_peace = {
+                    tag = GIF
+                }
+            }
+            GFS = {
+                white_peace = {
+                    tag = GIF
+                }
+            }
+            country_event = {
+                id = chisimbi_hyegif.16
+                hours = 6
+            }
         }
     }
-}
+    Chisimbi_Crisis_8 = {
+        # Complete category of Chisimbi
+        icon = generic_civil_war
+        cost = 0
+        allowed = {
+            original_tag = YAN
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            custom_trigger_tooltip = {
+                tooltip = Chisimbi_United_YAN_tt
+                has_country_flag = GFS_Prince_Met_Flag
+                has_country_flag = GFS_Griffons_Met_Flag
+                OR = {
+                    AND = {
+                        # double check just to make sure.
+                        ROA = {
+                            all_cores_owned_by_ROOT_or_subject = yes
+                        }
+                        ZLU = {
+                            all_cores_owned_by_ROOT_or_subject = yes
+                        }
+                        GIF = {
+                            all_cores_owned_by_ROOT_or_subject = yes
+                        }
+                        IBZ = {
+                            all_cores_owned_by_ROOT_or_subject = yes
+                        }
+                        GFS = {
+                            all_cores_owned_by_ROOT_or_subject = yes
+                        }
+                        TSV = {
+                            all_cores_owned_by_ROOT_or_subject = yes
+                        }
+                    }
+                    AND = {
+                        # imba zaru is direct subject of YAN and all of chisimbi is unified
+                        GFS = {
+                            is_subject_of = YAN
+                            all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+                        }
+                        ROA = {
+                            all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+                        }
+                        ZLU = {
+                            all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+                        }
+                        GIF = {
+                            all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+                        }
+                        IBZ = {
+                            all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+                        }
+                        TSV = {
+                            all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+                        }
+                    }
+                    AND = {
+                        # imba zaru dead and YAN owns everything directly in chisiimbi
+                        GFS = {
+                            exists = no
+                            all_original_cores_owned_by_ROOT = yes
+                        }
+                        ROA = {
+                            all_original_cores_owned_by_ROOT = yes
+                        }
+                        ZLU = {
+                            all_original_cores_owned_by_ROOT = yes
+                        }
+                        GIF = {
+                            all_original_cores_owned_by_ROOT = yes
+                        }
+                        IBZ = {
+                            all_original_cores_owned_by_ROOT = yes
+                        }
+                    }
+                }
+            }
+        }
+        complete_effect = {
+            custom_effect_tooltip = Complete_SK_CW_Category_tt
+            hidden_effect = {
+                set_global_flag = Chisimbi_Crisis_Resolved
+            }
+            country_event = {
+                id = chisimbi_complete.1
+            }
+        }
+    }
 }
