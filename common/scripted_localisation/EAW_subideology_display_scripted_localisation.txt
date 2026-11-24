@@ -1,4 +1,4 @@
-# System ported from TNO, by Yard1 and Scars
+# System ported from TNO, by Yard1 and Scars - added some extra ideos - benji
 
 defined_text = {
 	name = EaW_Get_subideology_loc

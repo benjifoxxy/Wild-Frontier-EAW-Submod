@@ -1,142 +1,160 @@
 add_namespace = South_Zone_Crisis
 add_namespace = South_Zone_Tourism
-
-country_event = { # intelligence report event
+add_namespace = South_Zone_Calculator
+country_event = {
+	# intelligence report event
 	id = South_Zone_Crisis.1
-title = South_Zone_Crisis.1.t
-desc = South_Zone_Crisis.1.d
-fire_only_once = yes
-picture = GFX_generic
-option = {
-	name = South_Zone_Crisis.1.a
-	
-}
-immediate = {
-	set_country_flag = South_Zone_Intelligence_Report_Gained
-}
+	title = South_Zone_Crisis.1.t
+	desc = South_Zone_Crisis.1.d
+	fire_only_once = yes
+	picture = GFX_generic
+	option = {
+		name = South_Zone_Crisis.1.a
+	}
+	immediate = {
+		set_country_flag = South_Zone_Intelligence_Report_Gained
+	}
 }
 
-country_event = { # Boreasgrotte explanation event
+country_event = {
+	# Boreasgrotte explanation event
 	id = South_Zone_Crisis.2
 	title = South_Zone_Crisis.2.t
 	desc = South_Zone_Crisis.2.d
 	picture = GFX_report_event_generic
 	is_triggered_only = yes
-
-	option = { # return to event 3
+	option = {
+		# return to event 3
 		name = South_Zone_Crisis.2.a
 		hidden_effect = {
-			country_event = { id = South_Zone_Crisis.3 }
+			country_event = {
+				id = South_Zone_Crisis.3
+			}
 		}
 	}
 }
 
-country_event = { # Situation on the ground explanation loop event
-    id = South_Zone_Crisis.3
-    title = South_Zone_Crisis.3.t
-    desc = South_Zone_Crisis.3.desc
-    picture = GFX_report_event_generic
-    is_triggered_only = yes
-
-    option = { # Tell me more about Boreasgrotte
-        name = South_Zone_Crisis.3.a
-        hidden_effect = {
-            country_event = { id = South_Zone_Crisis.2 }
-            set_country_flag = South_Zone_Crisis_Event_3_Option_A_Taken
-        }
-        trigger = {
-            NOT = {
-                has_country_flag = South_Zone_Crisis_Event_3_Option_A_Taken
-            }
-
-        }
-    }
-    option = { # Tell me more about Weijmardstadt
-        name = South_Zone_Crisis.3.b
-        hidden_effect = {
-            country_event = { id = South_Zone_Crisis.4 }
-            set_country_flag = South_Zone_Crisis_Event_3_Option_B_Taken
-        }
-        trigger = {
-            NOT = {
-                has_country_flag = South_Zone_Crisis_Event_3_Option_B_Taken
-            }
-
-        }
-    }
-    option = { # Tell me more about the South Investment Zone
-        name = South_Zone_Crisis.3.c
-        hidden_effect = {
-            country_event = { id = South_Zone_Crisis.5 }
-            set_country_flag = South_Zone_Crisis_Event_3_Option_C_Taken
-        }
-        trigger = {
-            NOT = {
-                has_country_flag = South_Zone_Crisis_Event_3_Option_C_Taken
-            }
-        }
-    }
-    option = { # Tell me more about the Mercenary Companies
-        name = South_Zone_Crisis.3.d
-        hidden_effect = {
-            country_event = { id = South_Zone_Crisis.6 }
-            set_country_flag = South_Zone_Crisis_Event_3_Option_D_Taken
-        }
-        trigger = {
-            NOT = {
-                has_country_flag = South_Zone_Crisis_Event_3_Option_D_Taken
-            }
-        }
-
-    }
-    option = { # And what of the Zebras?
-        name = South_Zone_Crisis.3.e
-        hidden_effect = {
-            country_event = { id = South_Zone_Crisis.7 }
-            set_country_flag = South_Zone_Crisis_Event_3_Option_E_Taken
-        }
-        trigger = {
-            NOT = {
-                has_country_flag = South_Zone_Crisis_Event_3_Option_E_Taken
-            }
-        }
-
-    }
-    option = { # I've heard enough!
-        name = South_Zone_Crisis.3.f
-        hidden_effect = {
-            set_country_flag = South_Zone_Crisis_Event_3_Option_A_Taken
-            set_country_flag = South_Zone_Crisis_Event_3_Option_B_Taken
-            set_country_flag = South_Zone_Crisis_Event_3_Option_C_Taken
-            set_country_flag = South_Zone_Crisis_Event_3_Option_D_Taken
-            set_country_flag = South_Zone_Crisis_Event_3_Option_E_Taken
-        }
-
-    }
-    immediate = {
-        set_country_flag = South_Zone_Situation_On_The_Ground_Completed
-        set_country_flag = South_Zone_Boreasgrotte_Explained
-        clamp_variable = {
-            var = South_Zone_Tourism_Crisis
-            min = 0
-            max = 5
-        }
-        clamp_variable = {
-            var = South_Zone_Merc_Strength_Crisis
-            min = 0
-            max = 5
-        }
-        clamp_variable = {
-            var = South_Zone_Zebra_Tribes_Crisis
-            min = 0
-            max = 5
-        }
-        clamp_variable = {
-            var = South_Zone_Crisis_Air_Supply
-            min = 0
-            max = 3
-        }
-    }
+country_event = {
+	# Situation on the ground explanation loop event
+	id = South_Zone_Crisis.3
+	title = South_Zone_Crisis.3.t
+	desc = South_Zone_Crisis.3.desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	option = {
+		# Tell me more about Boreasgrotte
+		name = South_Zone_Crisis.3.a
+		hidden_effect = {
+			country_event = {
+				id = South_Zone_Crisis.2
+			}
+			set_country_flag = South_Zone_Crisis_Event_3_Option_A_Taken
+		}
+		trigger = {
+			NOT = {
+				has_country_flag = South_Zone_Crisis_Event_3_Option_A_Taken
+			}
+		}
+	}
+	option = {
+		# Tell me more about Weijmardstadt
+		name = South_Zone_Crisis.3.b
+		hidden_effect = {
+			country_event = {
+				id = South_Zone_Crisis.4
+			}
+			set_country_flag = South_Zone_Crisis_Event_3_Option_B_Taken
+		}
+		trigger = {
+			NOT = {
+				has_country_flag = South_Zone_Crisis_Event_3_Option_B_Taken
+			}
+		}
+	}
+	option = {
+		# Tell me more about the South Investment Zone
+		name = South_Zone_Crisis.3.c
+		hidden_effect = {
+			country_event = {
+				id = South_Zone_Crisis.5
+			}
+			set_country_flag = South_Zone_Crisis_Event_3_Option_C_Taken
+		}
+		trigger = {
+			NOT = {
+				has_country_flag = South_Zone_Crisis_Event_3_Option_C_Taken
+			}
+		}
+	}
+	option = {
+		# Tell me more about the Mercenary Companies
+		name = South_Zone_Crisis.3.d
+		hidden_effect = {
+			country_event = {
+				id = South_Zone_Crisis.6
+			}
+			set_country_flag = South_Zone_Crisis_Event_3_Option_D_Taken
+		}
+		trigger = {
+			NOT = {
+				has_country_flag = South_Zone_Crisis_Event_3_Option_D_Taken
+			}
+		}
+	}
+	option = {
+		# And what of the Zebras?
+		name = South_Zone_Crisis.3.e
+		hidden_effect = {
+			country_event = {
+				id = South_Zone_Crisis.7
+			}
+			set_country_flag = South_Zone_Crisis_Event_3_Option_E_Taken
+		}
+		trigger = {
+			NOT = {
+				has_country_flag = South_Zone_Crisis_Event_3_Option_E_Taken
+			}
+		}
+	}
+	option = {
+		# I've heard enough!
+		name = South_Zone_Crisis.3.f
+		hidden_effect = {
+			set_country_flag = South_Zone_Crisis_Event_3_Option_A_Taken
+			set_country_flag = South_Zone_Crisis_Event_3_Option_B_Taken
+			set_country_flag = South_Zone_Crisis_Event_3_Option_C_Taken
+			set_country_flag = South_Zone_Crisis_Event_3_Option_D_Taken
+			set_country_flag = South_Zone_Crisis_Event_3_Option_E_Taken
+			add_to_variable = {
+				South_Zone_Tourism_Crisis = 2
+			}
+		}
+		activate_mission = South_Zone_Tourism_Mission_Checker
+	}
+	immediate = {
+		set_country_flag = South_Zone_Situation_On_The_Ground_Completed
+		set_country_flag = South_Zone_Boreasgrotte_Explained
+		clamp_variable = {
+			var = South_Zone_Tourism_Crisis
+			min = 0
+			max = 5
+		}
+		clamp_variable = {
+			var = South_Zone_Merc_Strength_Crisis
+			min = 0
+			max = 5
+		}
+		clamp_variable = {
+			var = South_Zone_Zebra_Tribes_Crisis
+			min = 0
+			max = 5
+		}
+		clamp_variable = {
+			var = South_Zone_Crisis_Air_Supply
+			min = 0
+			max = 3
+		}
+	}
 }
 
 country_event = {
@@ -145,11 +163,12 @@ country_event = {
 	desc = South_Zone_Crisis.4.d
 	picture = GFX_report_event_generic
 	is_triggered_only = yes
-
 	option = {
 		name = South_Zone_Crisis.4.a
 		hidden_effect = {
-			country_event = { id = South_Zone_Crisis.3 }
+			country_event = {
+				id = South_Zone_Crisis.3
+			}
 		}
 	}
 }
@@ -160,40 +179,50 @@ country_event = {
 	desc = South_Zone_Crisis.5.d
 	picture = GFX_report_event_generic
 	is_triggered_only = yes
-
 	option = {
 		name = South_Zone_Crisis.5.a
 		hidden_effect = {
-			country_event = { id = South_Zone_Crisis.3 }
+			country_event = {
+				id = South_Zone_Crisis.3
+			}
 		}
 	}
 }
 
-country_event = { # merc companies
+country_event = {
+	# merc companies
 	id = South_Zone_Crisis.6
 	title = South_Zone_Crisis.6.t
 	desc = South_Zone_Crisis.6.d
 	picture = GFX_report_event_generic
 	is_triggered_only = yes
-
-	option = { # Talon Company - Herzland
+	option = {
+		# Talon Company - Herzland
 		name = South_Zone_Crisis.6.a
 		hidden_effect = {
-			country_event = { id = South_Zone_Crisis.3 }
+			country_event = {
+				id = South_Zone_Crisis.3
+			}
 		}
 	}
-	option = { # Aquilean Foreign Legion - Aquilea
+	option = {
+		# Aquilean Foreign Legion - Aquilea
 		name = South_Zone_Crisis.6.b
 		hidden_effect = {
-			country_event = { id = South_Zone_Crisis.3 }
+			country_event = {
+				id = South_Zone_Crisis.3
+			}
 		}
 	}
-	option = { # Pegasi Mercenary Company - River Fed
+	option = {
+		# Pegasi Mercenary Company - River Fed
 		name = South_Zone_Crisis.6.c
 		hidden_effect = {
-			country_event = { id = South_Zone_Crisis.3 }
+			country_event = {
+				id = South_Zone_Crisis.3
+			}
 		}
-	}		
+	}
 }
 
 country_event = {
@@ -202,254 +231,688 @@ country_event = {
 	desc = South_Zone_Crisis.7.d
 	picture = GFX_report_event_generic
 	is_triggered_only = yes
-
 	option = {
 		name = South_Zone_Crisis.7.a
 		hidden_effect = {
-			country_event = { id = South_Zone_Crisis.3 }
+			country_event = {
+				id = South_Zone_Crisis.3
+			}
 		}
 	}
 }
 
-country_event = { # Helicopter and Air Investment 
-    id = South_Zone_Crisis.8
-    title = South_Zone_Crisis.8.t
-    desc = South_Zone_Crisis.8.d
-    picture = GFX_report_event_generic
-    is_triggered_only = yes
-    fire_only_once = yes
-    option = {
-        name = South_Zone_Crisis.8.a
-        
-    }
-}
-
-country_event = { # investigating corruption inside the investment zone - starts a whole fuckass clusterfuck - vivziepop
-    id = South_Zone_Crisis.9
-    title = South_Zone_Crisis.9.t
-    desc = South_Zone_Crisis.9.desc
-    picture = GFX_report_event_generic
-    is_triggered_only = yes
-    immediate = {
-        clamp_variable = {
-            var = South_Zone_Corruption_Investigation
-            min = 0
-            max = 100
-        }
-    }
-    option = { # Normal Option available if nothing else
-        name = South_Zone_Crisis.9.a
-        trigger = {
-            NOT = {
-                OR = {
-                    #AND = {
-                    #    has_intelligence_agency = yes
-                    #}
-                    AND = { # agency + heli investment
-                        has_intelligence_agency = yes
-                        check_variable = { South_Zone_Helicopter_Investment > 2 }
-                    }
-                    AND = {
-                        check_variable = { South_Zone_Merc_Strength_Crisis > 4 }
-                        check_variable = { South_Zone_Zebra_Tribes_Crisis < 1 }
-                    }
-                    AND = {
-                        check_variable = { South_Zone_Zebra_Tribes_Crisis > 4 }
-                        check_variable = { South_Zone_Merc_Strength_Crisis < 1 }
-                    }
-                    AND = {
-                        check_variable = { South_Zone_Merc_Strength_Crisis = 0 }
-                        check_variable = { South_Zone_Zebra_Tribes_Crisis = 0 }
-                    }
-                    AND = {
-                        check_variable = { South_Zone_Crisis_Air_Supply > 2 }
-                        check_variable = { South_Zone_Helicopter_Investment = 3 }
-                        check_variable = { South_Zone_Merc_Strength_Crisis > 4 }
-                        check_variable = { South_Zone_Zebra_Tribes_Crisis < 1 }
-                        check_variable = { South_Zone_Tourism_Crisis > 4 }
-                    }
-                }
-            }
-        }
-        custom_effect_tooltip = South_Zone_Event_9_Effect_A_tt
-        hidden_effect = {
-            set_country_flag = South_Zone_Corruption_Option_A_Taken
-            country_event = {
-                id = Storm_Zone_Crisis_Corruption.1
-                days = 21
-            }
-            
-        }
-    }
-    option = { # Has intelligence agency
-        name = South_Zone_Crisis.9.b
-        trigger = {
-            has_intelligence_agency = yes
-            NOT = {
-                check_variable = { South_Zone_Helicopter_Investment < 3 }
-            }
-        }
-        custom_effect_tooltip = South_Zone_Event_9_Effect_B_tt
-        hidden_effect = {
-            set_country_flag = South_Zone_Corruption_Option_B_Taken
-            country_event = {
-                id = Storm_Zone_Crisis_Corruption.2
-                days = 21
-            }
-            
-        }
-    }
-    option = { # has completed helicopter investments and has an intelligence agency
-        name = South_Zone_Crisis.9.c
-        trigger = {
-            ROOT = {
-                is_special_project_completed = sp:sp_air_helicopter
-            }
-            check_variable = { South_Zone_Helicopter_Investment = 3 }
-            has_intelligence_agency = yes
-        }
-        custom_effect_tooltip = South_Zone_Event_9_Effect_C_tt
-        hidden_effect = {
-            set_country_flag = South_Zone_Corruption_Option_C_Taken
-
-            
-        }
-    }
-    option = {  # mercenary strength is too high , but zebra strength low
-        name = South_Zone_Crisis.9.d
-        trigger = {
-            check_variable = { South_Zone_Merc_Strength_Crisis > 4 }
-            check_variable = { South_Zone_Zebra_Tribes_Crisis < 1 }
-        }
-        custom_effect_tooltip = South_Zone_Event_9_Effect_D_tt
-        hidden_effect = {
-            set_country_flag = South_Zone_Corruption_Option_D_Taken
-
-            
-        }
-    }
-    option = {  # zebra strength high, but mercenary strength low
-        name = South_Zone_Crisis.9.e
-        trigger = {
-            check_variable = { South_Zone_Zebra_Tribes_Crisis > 4 }
-            check_variable = { South_Zone_Merc_Strength_Crisis < 1 }
-        }
-        custom_effect_tooltip = South_Zone_Event_9_Effect_E_tt
-        hidden_effect = {
-            set_country_flag = South_Zone_Corruption_Option_E_Taken
-
-            
-        }
-    }
-    option = {  # both mercenary and zebra strength are low
-        name = South_Zone_Crisis.9.f
-        trigger = {
-            check_variable = { South_Zone_Merc_Strength_Crisis = 0 }
-            check_variable = { South_Zone_Zebra_Tribes_Crisis = 0 }
-        }
-        custom_effect_tooltip = South_Zone_Event_9_Effect_F_tt
-    }
-    option = {  # air supply is high, heli invest completed merc strength high , zebra strength low, tourism safety high
-        name = South_Zone_Crisis.9.g
-        trigger = {
-            check_variable = { South_Zone_Crisis_Air_Supply > 2 }
-            check_variable = { South_Zone_Helicopter_Investment = 3 }
-            check_variable = { South_Zone_Merc_Strength_Crisis > 4 }
-            check_variable = { South_Zone_Zebra_Tribes_Crisis < 1 }
-            check_variable = { South_Zone_Tourism_Crisis > 4 }
-        }
-        custom_effect_tooltip = South_Zone_Event_9_Effect_G_tt
-        hidden_effect = {
-            set_country_flag = South_Zone_Corruption_Option_G_Taken
-
-            
-        }
-    }
+country_event = {
+	# Helicopter and Air Investment 
+	id = South_Zone_Crisis.8
+	title = South_Zone_Crisis.8.t
+	desc = South_Zone_Crisis.8.d
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = South_Zone_Crisis.8.a
+	}
 }
 
 country_event = {
-    id = South_Zone_Tourism.1
-    title = South_Zone_Tourism.1.t
-    desc = event_desc
-    picture = GFX_report_event_generic
-    is_triggered_only = yes
-
-    option = {
-        name = South_Zone_Tourism.1.a
-        
-    }
+	# investigating corruption inside the investment zone - starts a whole fuckass clusterfuck - vivziepop
+	id = South_Zone_Crisis.9
+	title = South_Zone_Crisis.9.t
+	desc = South_Zone_Crisis.9.desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	immediate = {
+		clamp_variable = {
+			var = South_Zone_Corruption_Investigation
+			min = 0
+			max = 100
+		}
+	}
+	option = {
+		# Normal Option available if nothing else
+		name = South_Zone_Crisis.9.a
+		trigger = {
+			NOT = {
+				OR = {
+					#AND = {
+					#    has_intelligence_agency = yes
+					#}
+					AND = {
+						# agency + heli investment
+						has_intelligence_agency = yes
+						check_variable = {
+							South_Zone_Helicopter_Investment > 2
+						}
+					}
+					AND = {
+						check_variable = {
+							South_Zone_Merc_Strength_Crisis > 4
+						}
+						check_variable = {
+							South_Zone_Zebra_Tribes_Crisis < 1
+						}
+					}
+					AND = {
+						check_variable = {
+							South_Zone_Zebra_Tribes_Crisis > 4
+						}
+						check_variable = {
+							South_Zone_Merc_Strength_Crisis < 1
+						}
+					}
+					AND = {
+						check_variable = {
+							South_Zone_Merc_Strength_Crisis = 0
+						}
+						check_variable = {
+							South_Zone_Zebra_Tribes_Crisis = 0
+						}
+					}
+					AND = {
+						check_variable = {
+							South_Zone_Crisis_Air_Supply > 2
+						}
+						check_variable = {
+							South_Zone_Helicopter_Investment = 3
+						}
+						check_variable = {
+							South_Zone_Merc_Strength_Crisis > 4
+						}
+						check_variable = {
+							South_Zone_Zebra_Tribes_Crisis < 1
+						}
+						check_variable = {
+							South_Zone_Tourism_Crisis > 4
+						}
+					}
+				}
+			}
+		}
+		custom_effect_tooltip = South_Zone_Event_9_Effect_A_tt
+		hidden_effect = {
+			set_country_flag = South_Zone_Corruption_Option_A_Taken
+			country_event = {
+				id = Storm_Zone_Crisis_Corruption.1
+				days = 21
+			}
+		}
+	}
+	option = {
+		# Has intelligence agency
+		name = South_Zone_Crisis.9.b
+		trigger = {
+			has_intelligence_agency = yes
+			NOT = {
+				check_variable = {
+					South_Zone_Helicopter_Investment < 3
+				}
+			}
+		}
+		custom_effect_tooltip = South_Zone_Event_9_Effect_B_tt
+		hidden_effect = {
+			set_country_flag = South_Zone_Corruption_Option_B_Taken
+			country_event = {
+				id = Storm_Zone_Crisis_Corruption.2
+				days = 21
+			}
+		}
+	}
+	option = {
+		# has completed helicopter investments and has an intelligence agency
+		name = South_Zone_Crisis.9.c
+		trigger = {
+			ROOT = {
+				is_special_project_completed = sp:sp_air_helicopter
+			}
+			check_variable = {
+				South_Zone_Helicopter_Investment = 3
+			}
+			has_intelligence_agency = yes
+		}
+		custom_effect_tooltip = South_Zone_Event_9_Effect_C_tt
+		hidden_effect = {
+			set_country_flag = South_Zone_Corruption_Option_C_Taken
+		}
+	}
+	option = {
+		# mercenary strength is too high , but zebra strength low
+		name = South_Zone_Crisis.9.d
+		trigger = {
+			check_variable = {
+				South_Zone_Merc_Strength_Crisis > 4
+			}
+			check_variable = {
+				South_Zone_Zebra_Tribes_Crisis < 1
+			}
+		}
+		custom_effect_tooltip = South_Zone_Event_9_Effect_D_tt
+		hidden_effect = {
+			set_country_flag = South_Zone_Corruption_Option_D_Taken
+		}
+	}
+	option = {
+		# zebra strength high, but mercenary strength low
+		name = South_Zone_Crisis.9.e
+		trigger = {
+			check_variable = {
+				South_Zone_Zebra_Tribes_Crisis > 4
+			}
+			check_variable = {
+				South_Zone_Merc_Strength_Crisis < 1
+			}
+		}
+		custom_effect_tooltip = South_Zone_Event_9_Effect_E_tt
+		hidden_effect = {
+			set_country_flag = South_Zone_Corruption_Option_E_Taken
+		}
+	}
+	option = {
+		# both mercenary and zebra strength are low
+		name = South_Zone_Crisis.9.f
+		trigger = {
+			check_variable = {
+				South_Zone_Merc_Strength_Crisis = 0
+			}
+			check_variable = {
+				South_Zone_Zebra_Tribes_Crisis = 0
+			}
+		}
+		custom_effect_tooltip = South_Zone_Event_9_Effect_F_tt
+	}
+	option = {
+		# air supply is high, heli invest completed merc strength high , zebra strength low, tourism safety high
+		name = South_Zone_Crisis.9.g
+		trigger = {
+			check_variable = {
+				South_Zone_Crisis_Air_Supply > 2
+			}
+			check_variable = {
+				South_Zone_Helicopter_Investment = 3
+			}
+			check_variable = {
+				South_Zone_Merc_Strength_Crisis > 4
+			}
+			check_variable = {
+				South_Zone_Zebra_Tribes_Crisis < 1
+			}
+			check_variable = {
+				South_Zone_Tourism_Crisis > 4
+			}
+		}
+		custom_effect_tooltip = South_Zone_Event_9_Effect_G_tt
+		hidden_effect = {
+			set_country_flag = South_Zone_Corruption_Option_G_Taken
+		}
+	}
 }
 
 country_event = {
-    id = South_Zone_Tourism.2
-    title = South_Zone_Tourism.2.t
-    desc = event_desc
-    picture = GFX_report_event_generic
-    is_triggered_only = yes
-
-    option = {
-        name = South_Zone_Tourism.2.a
-        
-    }
+	# 50% chance the tourism industry goes BYE BYE, now the mercenary companies are in total control
+	id = South_Zone_Tourism.1
+	title = South_Zone_Tourism.1.t
+	desc = event_desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	option = {
+		name = South_Zone_Tourism.1.a
+	}
 }
 
 country_event = {
-    id = South_Zone_Tourism.3
-    title = South_Zone_Tourism.3.t
-    desc = event_desc
-    picture = GFX_report_event_generic
-    is_triggered_only = yes
-
-    option = {
-        name = South_Zone_Tourism.3.a
-        
-    }
+	# 
+	id = South_Zone_Tourism.2
+	title = South_Zone_Tourism.2.t
+	desc = event_desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	option = {
+		name = South_Zone_Tourism.2.a
+	}
 }
 
 country_event = {
-    id = South_Zone_Tourism.4
-    title = South_Zone_Tourism.4.t
-    desc = event_desc
-    picture = GFX_report_event_generic
-    is_triggered_only = yes
-
-    option = {
-        name = South_Zone_Tourism.4.a
-        
-    }
+	id = South_Zone_Tourism.3
+	title = South_Zone_Tourism.3.t
+	desc = event_desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	option = {
+		name = South_Zone_Tourism.3.a
+	}
 }
 
 country_event = {
-    id = South_Zone_Tourism.5
-    title = South_Zone_Tourism.5.t
-    desc = event_desc
-    picture = GFX_report_event_generic
-    is_triggered_only = yes
-
-    option = {
-        name = South_Zone_Tourism.5.a
-        
-    }
+	id = South_Zone_Tourism.4
+	title = South_Zone_Tourism.4.t
+	desc = event_desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	option = {
+		name = South_Zone_Tourism.4.a
+	}
 }
 
-country_event = { # yummy
-    id = South_Zone_Tourism.6
-    title = South_Zone_Tourism.6.t
-    desc = event_desc
-    picture = GFX_report_event_generic
-    is_triggered_only = yes
-    trigger = {
-        check_variable = { South_Zone_Tourism_Crisis = 3 }
-    }
-    immediate = {
-        clamp_variable = {
-            var = South_Zone_Tourism_Crisis
-            min = 3
-            max = 5
-        }
-        option = {
-            name = South_Zone_Tourism.6.a
+country_event = {
+	# completes the tourism crisis
+	id = South_Zone_Tourism.5
+	title = South_Zone_Tourism.5.t
+	desc = event_desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		check_variable = {
+			South_Zone_Tourism_Crisis = 5
+		}
+	}
+	immediate = {
+		clamp_variable = {
+			var = South_Zone_Tourism_Crisis
+			min = 5
+			max = 5
+		}
+		set_country_flag = Tourism_Initial_Category_Completed
+	}
+	option = {
+		name = South_Zone_Tourism.5.a
+		activate_mission = South_Zone_Tourism_Locked_At_5
+	}
+}
 
-        }
-    }
+country_event = {
+	# yummy
+	id = South_Zone_Tourism.6
+	title = South_Zone_Tourism.6.t
+	desc = event_desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	trigger = {
+		original_tag = YAN
+		check_variable = {
+			South_Zone_Tourism_Crisis = 3
+		}
+	}
+	immediate = {
+		clamp_variable = {
+			var = South_Zone_Tourism_Crisis
+			min = 3
+			max = 5
+		}
+		option = {
+			name = South_Zone_Tourism.6.a
+		}
+	}
+}
+
+country_event = {
+	# event which warns the player that tourism safety is only at 1.
+	id = South_Zone_Tourism.7
+	title = South_Zone_Tourism.7.t
+	desc = South_Zone_Tourism.7.desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	hidden = yes
+	option = {
+		# Okay sure I fucked up and will invest again. (INF EQUIPMENT)
+		name = South_Zone_Tourism.7.a
+		trigger = {
+			ROOT = {
+				has_equipment = {
+					type = infantry_equipment
+					amount > 1999
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -2000
+			}
+		}
+	}
+	option = {
+		# pp option backup incase no inf equipment
+		name = South_Zone_Tourism.7.b
+		trigger = {
+			ROOT = {
+				has_equipment = {
+					type = infantry_equipment
+					amount < 2000
+				}
+			}
+		}
+		add_political_power = -75
+	}
+	option = {
+		# Nope
+		name = South_Zone_Tourism.7.c
+	}
+}
+
+country_event = {
+	id = South_Zone_Tourism.8
+	title = South_Zone_Tourism.8.t
+	desc = South_Zone_Tourism.8.desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	hidden = yes
+	option = {
+		name = South_Zone_Tourism.8.a
+	}
+}
+
+country_event = {
+	id = South_Zone_Calculator.123456789
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		name = South_Zone_Calculator.123456789.a
+		set_temp_variable = {
+			SZT_Bonus = South_Zone_Tourism_Crisis
+		}
+		multiply_temp_variable = {
+			SZT_Bonus = 10
+		}
+		IF = {
+			limit = {
+				check_variable = {
+					SZT_Bonus = 50
+				}
+			}
+			random_list = {
+				5 = {
+					add_political_power = 30
+				}
+				5 = {
+					add_political_power = 60
+				}
+				5 = {
+					add_political_power = 90
+				}
+				5 = {
+					add_political_power = 120
+				}
+				5 = {
+					add_political_power = 150
+				}
+				5 = {
+					add_timed_idea = {
+						idea = YAN_Tourism_Military_Bonus
+						days = 25
+					}
+				}
+				5 = {
+					add_timed_idea = {
+						idea = YAN_Tourism_Naval_Bonus
+						days = 25
+					}
+				}
+				5 = {
+					add_timed_idea = {
+						idea = YAN_Tourism_Air_Bonus
+						days = 25
+					}
+				}
+				5 = {
+					add_timed_idea = {
+						idea = YAN_Tourism_CivilianEco_Bonus
+						days = 25
+					}
+				}
+				5 = {
+					add_timed_idea = {
+						idea = YAN_Tourism_MilitaryEco_Bonus
+						days = 25
+					}
+				}
+				5 = {
+					1157 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				5 = {
+					1157 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				5 = {
+					1157 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				5 = {
+					1158 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				5 = {
+					1158 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				15 = {
+					1158 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+			}
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = {
+					SZT_Bonus = 40
+				}
+			}
+			random_list = {
+				5 = {
+					add_political_power = 30
+				}
+				4 = {
+					add_political_power = 60
+				}
+				3 = {
+					add_political_power = 90
+				}
+				2 = {
+					add_political_power = 120
+				}
+				1 = {
+					add_political_power = 150
+				}
+				2 = {
+					add_timed_idea = {
+						idea = YAN_Tourism_Military_Bonus
+						days = 25
+					}
+				}
+				2 = {
+					add_timed_idea = {
+						idea = YAN_Tourism_Naval_Bonus
+						days = 25
+					}
+				}
+				2 = {
+					add_timed_idea = {
+						idea = YAN_Tourism_Air_Bonus
+						days = 25
+					}
+				}
+				2 = {
+					add_timed_idea = {
+						idea = YAN_Tourism_CivilianEco_Bonus
+						days = 25
+					}
+				}
+				2 = {
+					add_timed_idea = {
+						idea = YAN_Tourism_MilitaryEco_Bonus
+						days = 25
+					}
+				}
+				3 = {
+					1157 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				3 = {
+					1157 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				3 = {
+					1157 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				3 = {
+					1158 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				3 = {
+					1158 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				1 = {
+					1158 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					check_variable = {
+						SZT_Bonus = 30
+					}
+				}
+				random_list = {
+					5 = {
+						add_political_power = 30
+					}
+					4 = {
+						add_political_power = 60
+					}
+					3 = {
+						add_political_power = 90
+					}
+					2 = {
+						add_political_power = 120
+					}
+					1 = {
+						add_political_power = 150
+					}
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					check_variable = {
+						SZT_Bonus = 20
+					}
+				}
+				random_list = {
+					5 = {
+						add_political_power = 30
+					}
+					1 = {
+						add_political_power = 60
+					}
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					check_variable = {
+						SZT_Bonus = 10
+					}
+				}
+				# nothing
+			}
+			ELSE_IF = {
+				limit = {
+					check_variable = {
+						SZT_Bonus = 0
+					}
+				}
+				# nothing
+			}
+		}
+	}
 }

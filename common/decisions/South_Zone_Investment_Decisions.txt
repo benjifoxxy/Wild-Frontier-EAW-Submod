@@ -2,7 +2,7 @@
 
 South_Zone_Investment_Decisions = { # TAG - UBE -
 
-    South_Zone_Investiture_Mission_1 = { # South Zone Tourism Mission - TODO REMAKE THI WITH DYNAMIC VARIABLES
+    South_Zone_Tourism_Mission_Checker = { # South Zone Tourism Mission - TODO REMAKE THI WITH DYNAMIC VARIABLES
         days_mission_timeout = 90
         allowed = {
             original_tag = YAN
@@ -13,10 +13,16 @@ South_Zone_Investment_Decisions = { # TAG - UBE -
         activation = {
             always = no
         }
+        visible = {
+            NOT = {
+                has_country_flag = Tourism_Initial_Category_Completed
+            }
+        }
         timeout_effect = {
             custom_effect_tooltip = Tourism_Power_Check_1_tt
-            activate_mission = South_Zone_Investiture_Mission_1
+            activate_mission = South_Zone_Tourism_Mission_Checker
             hidden_effect = {
+                country_event = { id = South_Zone_Calculator.123456789 }
                 IF = {
                     limit = { check_variable = { South_Zone_Tourism_Crisis = 0 } } 
                     random_list = { # 50/50 chance the tourism industry is gone donezo
@@ -24,19 +30,26 @@ South_Zone_Investment_Decisions = { # TAG - UBE -
                             country_event = { id = South_Zone_Tourism.1 hours = 60 }
                         }
                         50 = {
+                            add_to_variable = { South_Zone_Tourism_Crisis = 1 }
                             #world doesnt explode
                         }
                     }
                 }
                 ELSE_IF = {
                     limit = {
+                        check_variable = { South_Zone_Tourism_Crisis = 1 }
+                    }
+                    country_event = { id = South_Zone_Tourism.7 }
+                }
+                ELSE_IF = {
+                    limit = {
                         OR = {
-                            check_variable = { South_Zone_Tourism_Crisis = 1 }
                             check_variable = { South_Zone_Tourism_Crisis = 2 }
                             check_variable = { South_Zone_Tourism_Crisis = 3 }
                             check_variable = { South_Zone_Tourism_Crisis = 4 }
                         }
                     }
+                    country_event = { id = South_Zone_Tourism.8 }
                     random_list = {
                         25 = {
                             country_event = { id = South_Zone_Tourism.2 days = 5 random = 80 }
@@ -63,11 +76,45 @@ South_Zone_Investment_Decisions = { # TAG - UBE -
                         check_variable = { South_Zone_Tourism_Crisis = 5 }
                     }
                     country_event = {
-                        id = South_Zone_Tourism.6
-                        hours = 10
+                        id = South_Zone_Tourism.5
+                        hours = 2
                     }
                 }
             }
+        }
+    }
+
+    Tourism_Bonus_Explainer = { # all the bonuses explained.
+        visible = {
+            OR = {
+                has_active_mission = South_Zone_Tourism_Mission_Checker
+                check_variable = { South_Zone_Tourism_Crisis = 5 }
+            }
+            
+        }
+        available = {
+            always = no
+        }
+        cost = 0
+    }
+
+South_Zone_Tourism_Locked_At_5 = {
+        days_mission_timeout = 90
+        activation = {
+            always = no
+        }
+        timeout_effect = {
+            custom_effect_tooltip = South_Zone_Tourism_Locked_At_5_Effect_1_tt
+            IF = {
+                limit = {
+                    NOT = {
+                        has_global_flag = South_Zone_Crisis_Resolved
+                    }
+                }
+                activate_mission = South_Zone_Tourism_Locked_At_5
+
+            }
+            
         }
     }
 

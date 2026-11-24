@@ -115,7 +115,7 @@
  South_Zone_Investment_Decisions:0 "Saving the Investment Zone"
  South_Zone_Investment_Decisions_desc:0 "todo saving investment zone\n\n\nvariables below\n\n§L[SZ_Tourism_Safety_key]§! Tourism Check\n\n§L[SZ_Merc_Strength_key]§! - merc strength check\n\n§L[SZ_Zebra_Strength_key]§! zebra tribe strength\n\n§L[SZ_Air_Supply_key]§! air supply check\n\n§L[SZ_Heli_P_key]§! - Helicopter Investment\n\ncorruption check §L[SZ_Corruption_key]§!"
 
- South_Zone_Investiture_Mission_1:0 "tourism mission"
+ South_Zone_Tourism_Mission_Checker:0 "tourism mission"
  South_Zone_Investiture_Mission_1_desc:0 "todo"
 
  South_Zone_Investiture_Mission_2:0 "merc company strength check"
