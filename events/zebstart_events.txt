@@ -471,6 +471,14 @@ country_event = { # out west completion reward - civil war profiteering
         custom_effect_tooltip = New_Decisions_Unlocked_YAN
         custom_effect_tooltip = fuck_it_we_ball_tt
         hidden_effect = {
+            IF = {
+                limit = {
+                    NOT = {
+                        has_dlc = "La Resistance"
+                    }
+                }
+                country_event = { id = chisimbi_intel.1 days = 21 }
+            }
             set_country_flag = SK_Invest_Decision_Cat_Activate
             set_country_flag = SA_Invest_Decision_Cat_Activate
             set_country_flag = CC_Invest_Decision_Cat_Activate

@@ -3,14 +3,94 @@ add_namespace = chisimbi_intel
 add_namespace = chisimbi_zeba
 add_namespace = chisimbi_hyegif
 add_namespace = chisimbi_complete
-country_event = {
+add_namespace = chisimbi_notcomplete
+country_event = { # success
 	id = chisimbi_complete.1
 	title = chisimbi_complete.1.t
 	desc = chisimbi_complete.1.d
 	picture = GFX_report_event_generic
 	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		original_tag = YAN
+		has_global_flag = Chisimbi_Crisis_Resolved
+	}
 	option = {
 		name = chisimbi_complete.1.a
+		custom_effect_tooltip = Chisimbi_Completed_Next_Step_tt
+		hidden_effect = {
+			set_country_flag = Chisimbi_Completed_Next_Step
+			mark_focus_tree_layout_dirty = yes
+		}		
+	}
+}
+
+country_event = { # fails the category
+	id = chisimbi_notcomplete.1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { # Zeblu has Monster of the East, owns all of Chisimbi and YAN owns no states in Chisimbi
+		has_country_flag = ZLU_Monster_Activated
+		ZLU = {
+			exists = yes
+			ROA = {
+				all_original_cores_owned_by_PREV = yes
+				exists = no
+			}
+			GIF = {
+				all_original_cores_owned_by_PREV = yes
+				exists = no
+			}
+			IBZ = {
+				all_original_cores_owned_by_PREV = yes
+				exists = no
+			}
+			GFS = {
+				all_original_cores_owned_by_PREV = yes
+				exists = no
+			}
+			TSV = {
+				all_original_cores_owned_by_PREV = yes
+				exists = no
+			}
+		}
+		ROOT = {
+			ZLU = {
+				any_original_cores_owned_by_ROOT_or_subject = no
+			}
+			ROA = {
+				any_original_cores_owned_by_ROOT_or_subject = no
+			}
+			GIF = {
+				any_original_cores_owned_by_ROOT_or_subject = no
+			}
+			IBZ = {
+				any_original_cores_owned_by_ROOT_or_subject = no
+			}
+			GFS = {
+				any_original_cores_owned_by_ROOT_or_subject = no
+			}
+			TSV = {
+				any_original_cores_owned_by_ROOT_or_subject = no
+			}
+		}
+
+	}
+	immediate = {
+		hidden_effect = {
+			clr_country_flag = CC_Invest_Decision_Cat_Activate
+			ZLU = {
+				set_cosmetic_tag = ZLU_Chisimbi_Monster
+			}
+		}
+		
+	}
+	option = {
+		name = chisimbi_notcomplete.1.a
+		custom_effect_tooltip = Chisimbi_Fail_Category_1_tt
+		add_stability = -0.2
+		add_political_power = -100
+		add_ideas = YAN_Embarassment_Of_Chisimbi
 	}
 }
 
@@ -650,6 +730,7 @@ country_event = {
 	hidden = yes
 	fire_only_once = yes
 	immediate = {
+		set_country_flag = ZLU_Monster_Activated
 		set_temp_variable = {
 			var = Zeblu_War_Targets_At_Start
 			value = 10
@@ -721,15 +802,18 @@ country_event = {
 		set_temp_variable = {
 			var = Zeblu_WAR_MUL
 			value = Zeblu_War_Targets_At_Start
-		}		# all war targets added up
+		}
+		# all war targets added up
 		divide_temp_variable = {
 			var = Zeblu_WAR_MUL
 			value = 10
-		}		# multiple of 10.
+		}
+		# multiple of 10.
 		set_temp_variable = {
 			var = Zeblu_IE_Amount
 			value = 500
-		}		# 500 inf eq per point
+		}
+		# 500 inf eq per point
 		multiply_temp_variable = {
 			var = Zeblu_IE_Amount
 			value = Zeblu_WAR_MUL
@@ -737,7 +821,8 @@ country_event = {
 		set_temp_variable = {
 			var = Zeblu_Arty_Amount
 			value = 20
-		}		# 20 arty per point
+		}
+		# 20 arty per point
 		multiply_temp_variable = {
 			var = Zeblu_Arty_Amount
 			value = Zeblu_WAR_MUL
@@ -749,7 +834,8 @@ country_event = {
 		multiply_temp_variable = {
 			var = Zeblu_SE_Amount
 			value = Zeblu_WAR_MUL
-		}		# 20 sup equipment per point
+		}
+		# 20 sup equipment per point
 		set_temp_variable = {
 			var = Zeblu_S_WS_Amount
 			value = 0.03
@@ -786,6 +872,13 @@ country_event = {
 				Zeblu_Schizo_Strength = 0
 			}
 		}
+		ZLU = {
+			set_cosmetic_tag = ZLU_Shaka_In_Control
+			add_manpower = 15000
+			add_ideas = ZLU_Great_Horde_Custom
+			remove_ideas = ZLU_great_horde_idea
+			remove_ideas = ZLU_clan_structure_idea
+		}
 	}
 	option = {
 		name = chisimbi_zebu.3.b
@@ -793,6 +886,14 @@ country_event = {
 			check_variable = {
 				Zeblu_Schizo_Strength = 1
 			}
+		}
+		ZLU = {
+			add_ideas = ZLU_Great_Horde_Custom
+			set_cosmetic_tag = ZLU_Shaka_In_Control
+			remove_ideas = ZLU_great_horde_idea
+			remove_ideas = ZLU_clan_structure_idea
+			add_manpower = 50000
+			load_oob = ZLU_MOE_OOB_1
 		}
 	}
 	option = {
@@ -802,6 +903,16 @@ country_event = {
 				Zeblu_Schizo_Strength = 2
 			}
 		}
+		ZLU = {
+			add_ideas = ZLU_Shaka_Loyalists
+			set_cosmetic_tag = ZLU_Shaka_In_Control
+			add_ideas = ZLU_Great_Horde_Custom
+			remove_ideas = ZLU_great_horde_idea
+			remove_ideas = ZLU_clan_structure_idea
+			add_manpower = 85000
+			load_oob = ZLU_MOE_OOB_1
+			load_oob = ZLU_MOE_OOB_1
+		}
 	}
 	option = {
 		name = chisimbi_zebu.3.d
@@ -809,6 +920,16 @@ country_event = {
 			check_variable = {
 				Zeblu_Schizo_Strength = 3
 			}
+		}
+		ZLU = {
+			add_ideas = ZLU_Shaka_Loyalists
+			set_cosmetic_tag = ZLU_Shaka_In_Control
+			remove_ideas = ZLU_great_horde_idea
+			remove_ideas = ZLU_clan_structure_idea
+			add_manpower = 100000
+			load_oob = ZLU_MOE_OOB_1
+			load_oob = ZLU_MOE_OOB_1
+			load_oob = ZLU_MOE_OOB_2
 		}
 	}
 	option = {
@@ -818,12 +939,45 @@ country_event = {
 				Zeblu_Schizo_Strength = 4
 			}
 		}
+		ZLU = {
+			add_ideas = ZLU_ZLA_Idea
+			add_ideas = ZLU_Shaka_Loyalists
+			set_cosmetic_tag = ZLU_Shaka_In_Control
+			add_ideas = ZLU_Angered_Tribals
+			remove_ideas = ZLU_great_horde_idea
+			remove_ideas = ZLU_clan_structure_idea
+			add_manpower = 125000
+			load_oob = ZLU_MOE_OOB_1
+			load_oob = ZLU_MOE_OOB_1
+			load_oob = ZLU_MOE_OOB_2
+			load_oob = ZLU_MOE_OOB_2
+		}
 	}
 	option = {
 		name = chisimbi_zebu.3.f
 		trigger = {
 			check_variable = {
 				Zeblu_Schizo_Strength = 5
+			}
+		}
+		ZLU = {
+			add_ideas = ZLU_ZLA_Idea
+			add_ideas = ZLU_Chaos_Doctrine
+			add_ideas = ZLU_Shaka_Subdued
+			add_ideas = ZLU_Rise_Of_Dominus
+			set_cosmetic_tag = ZLU_Chaos
+			remove_ideas = ZLU_great_horde_idea
+			remove_ideas = ZLU_clan_structure_idea
+			add_manpower = 270000
+			load_oob = ZLU_MOE_OOB_1
+			load_oob = ZLU_MOE_OOB_1
+			load_oob = ZLU_MOE_OOB_2
+			load_oob = ZLU_MOE_OOB_2
+			load_oob = ZLU_MOE_OOB_3
+			load_oob = ZLU_MOE_OOB_3
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 10000
 			}
 		}
 	}

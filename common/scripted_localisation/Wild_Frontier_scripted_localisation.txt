@@ -1,613 +1,1186 @@
-
-defined_text = { # South Zone Corruption Loc
-    name = SZ_Corruption_key
-    
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 0 } }
-        localization_key = SZ_Corruption_0
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 5 } }
-        localization_key = SZ_Corruption_5
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 10 } }
-        localization_key = SZ_Corruption_10
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 15 } }
-        localization_key = SZ_Corruption_15
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 20 } }
-        localization_key = SZ_Corruption_20
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 25 } }
-        localization_key = SZ_Corruption_25
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 30 } }
-        localization_key = SZ_Corruption_30
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 35 } }
-        localization_key = SZ_Corruption_35
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 40 } }
-        localization_key = SZ_Corruption_40
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 45 } }
-        localization_key = SZ_Corruption_45
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 50 } }
-        localization_key = SZ_Corruption_50
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 55 } }
-        localization_key = SZ_Corruption_55
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 60 } }
-        localization_key = SZ_Corruption_60
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 65 } }
-        localization_key = SZ_Corruption_65
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 70 } }
-        localization_key = SZ_Corruption_70
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 75 } }
-        localization_key = SZ_Corruption_75
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 80 } }
-        localization_key = SZ_Corruption_80
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 85 } }
-        localization_key = SZ_Corruption_85
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 90 } }
-        localization_key = SZ_Corruption_90
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 95 } }
-        localization_key = SZ_Corruption_95
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Corruption_Investigation = 100 } }
-        localization_key = SZ_Corruption_100
-    }
-}
-
-
 defined_text = {
-    name = Ikvus_Happiness_key
-
+	# Zeblu "monster of the east" localisation
+	name = Zeblu_M_key
+	text = {
+		trigger = {
+			check_variable = {
+				Zeblu_Schizo_Strength = 0
+			}
+		}
+        localization_key = Zeblu_C_S_0 
+	}
     text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 0 } }
-        localization_key = Ikvus_Happiness_0
-    }
-        text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 1 } }
-        localization_key = Ikvus_Happiness_1
-    }
-        text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 2 } }
-        localization_key = Ikvus_Happiness_2
-    }
-        text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 3 } }
-        localization_key = Ikvus_Happiness_3
-    }
-        text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 4 } }
-        localization_key = Ikvus_Happiness_4
-    }
-        text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 5 } }
-        localization_key = Ikvus_Happiness_5
-    }
-            text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 6 } }
-        localization_key = Ikvus_Happiness_6
-    }
-            text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 7 } }
-        localization_key = Ikvus_Happiness_7
-    }
-            text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 8 } }
-        localization_key = Ikvus_Happiness_8
-    }
-            text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 9 } }
-        localization_key = Ikvus_Happiness_9
-    }
-            text = {
-        trigger = { check_variable = { Ikvus_CW_Happiness = 10 } }
-        localization_key = Ikvus_Happiness_10
-    }
+		trigger = {
+			check_variable = {
+				Zeblu_Schizo_Strength = 1
+			}
+		}
+        localization_key = Zeblu_C_S_1 
+	}
+    text = {
+		trigger = {
+			check_variable = {
+				Zeblu_Schizo_Strength = 2
+			}
+		}
+        localization_key = Zeblu_C_S_2 
+	}
+    text = {
+		trigger = {
+			check_variable = {
+				Zeblu_Schizo_Strength = 3
+			}
+		}
+        localization_key = Zeblu_C_S_3 
+	}
+    text = {
+		trigger = {
+			check_variable = {
+				Zeblu_Schizo_Strength = 4
+			}
+		}
+        localization_key = Zeblu_C_S_4 
+	}
+    text = {
+		trigger = {
+			check_variable = {
+				Zeblu_Schizo_Strength = 5
+			}
+		}
+        localization_key = Zeblu_C_S_5 
+	}
 }
 
 defined_text = {
-    name = Faisal_Happiness_key
-
-    text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 0 } }
-        localization_key = Faisal_Happiness_0
-    }
-        text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 1 } }
-        localization_key = Faisal_Happiness_1
-    }
-        text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 2 } }
-        localization_key = Faisal_Happiness_2
-    }
-        text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 3 } }
-        localization_key = Faisal_Happiness_3
-    }
-        text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 4 } }
-        localization_key = Faisal_Happiness_4
-    }
-        text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 5 } }
-        localization_key = Faisal_Happiness_5
-    }
-            text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 6 } }
-        localization_key = Faisal_Happiness_6
-    }
-            text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 7 } }
-        localization_key = Faisal_Happiness_7
-    }
-            text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 8 } }
-        localization_key = Faisal_Happiness_8
-    }
-            text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 9 } }
-        localization_key = Faisal_Happiness_9
-    }
-            text = {
-        trigger = { check_variable = { Faisal_CW_Happiness = 10 } }
-        localization_key = Faisal_Happiness_10
-    }
+	# South Zone Corruption Loc
+	name = SZ_Corruption_key
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 0
+			}
+		}
+		localization_key = SZ_Corruption_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 5
+			}
+		}
+		localization_key = SZ_Corruption_5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 10
+			}
+		}
+		localization_key = SZ_Corruption_10
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 15
+			}
+		}
+		localization_key = SZ_Corruption_15
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 20
+			}
+		}
+		localization_key = SZ_Corruption_20
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 25
+			}
+		}
+		localization_key = SZ_Corruption_25
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 30
+			}
+		}
+		localization_key = SZ_Corruption_30
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 35
+			}
+		}
+		localization_key = SZ_Corruption_35
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 40
+			}
+		}
+		localization_key = SZ_Corruption_40
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 45
+			}
+		}
+		localization_key = SZ_Corruption_45
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 50
+			}
+		}
+		localization_key = SZ_Corruption_50
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 55
+			}
+		}
+		localization_key = SZ_Corruption_55
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 60
+			}
+		}
+		localization_key = SZ_Corruption_60
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 65
+			}
+		}
+		localization_key = SZ_Corruption_65
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 70
+			}
+		}
+		localization_key = SZ_Corruption_70
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 75
+			}
+		}
+		localization_key = SZ_Corruption_75
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 80
+			}
+		}
+		localization_key = SZ_Corruption_80
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 85
+			}
+		}
+		localization_key = SZ_Corruption_85
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 90
+			}
+		}
+		localization_key = SZ_Corruption_90
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 95
+			}
+		}
+		localization_key = SZ_Corruption_95
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Corruption_Investigation = 100
+			}
+		}
+		localization_key = SZ_Corruption_100
+	}
 }
 
 defined_text = {
-    name = GFS_IZ_Happiness_key
-
-    text = {
-        trigger = { check_variable = { Prince_CW_Happiness = 0 } }
-        localization_key = Prince_Happiness_0
-    }
-    text = {
-        trigger = { check_variable = { Prince_CW_Happiness = 1 } }
-        localization_key = Prince_Happiness_1
-    }
-    text = {
-        trigger = { check_variable = { Prince_CW_Happiness = 2 } }
-        localization_key = Prince_Happiness_2
-    }
-    text = {
-        trigger = { check_variable = { Prince_CW_Happiness = 3 } }
-        localization_key = Prince_Happiness_3
-    }
-    text = {
-        trigger = { check_variable = { Prince_CW_Happiness = 4 } }
-        localization_key = Prince_Happiness_4
-    }
-    text = {
-        trigger = { check_variable = { Prince_CW_Happiness = 5 } }
-        localization_key = Prince_Happiness_5
-    }
+	name = Ikvus_Happiness_key
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 0
+			}
+		}
+		localization_key = Ikvus_Happiness_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 1
+			}
+		}
+		localization_key = Ikvus_Happiness_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 2
+			}
+		}
+		localization_key = Ikvus_Happiness_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 3
+			}
+		}
+		localization_key = Ikvus_Happiness_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 4
+			}
+		}
+		localization_key = Ikvus_Happiness_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 5
+			}
+		}
+		localization_key = Ikvus_Happiness_5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 6
+			}
+		}
+		localization_key = Ikvus_Happiness_6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 7
+			}
+		}
+		localization_key = Ikvus_Happiness_7
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 8
+			}
+		}
+		localization_key = Ikvus_Happiness_8
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 9
+			}
+		}
+		localization_key = Ikvus_Happiness_9
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Ikvus_CW_Happiness = 10
+			}
+		}
+		localization_key = Ikvus_Happiness_10
+	}
 }
 
 defined_text = {
-    name = GFS_G_Happiness_key
-
-    text = {
-        trigger = { check_variable = { Griff_CW_Happiness = 0 } }
-        localization_key = Griff_CW_Happiness_0
-    }
-    text = {
-        trigger = { check_variable = { Griff_CW_Happiness = 1 } }
-        localization_key = Griff_CW_Happiness_1
-    }
-    text = {
-        trigger = { check_variable = { Griff_CW_Happiness = 2 } }
-        localization_key = Griff_CW_Happiness_2
-    }
-    text = {
-        trigger = { check_variable = { Griff_CW_Happiness = 3 } }
-        localization_key = Griff_CW_Happiness_3
-    }
-    text = {
-        trigger = { check_variable = { Griff_CW_Happiness = 4 } }
-        localization_key = Griff_CW_Happiness_4
-    }
-    text = {
-        trigger = { check_variable = { Griff_CW_Happiness = 5 } }
-        localization_key = Griff_CW_Happiness_5        
-    }
+	name = Faisal_Happiness_key
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 0
+			}
+		}
+		localization_key = Faisal_Happiness_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 1
+			}
+		}
+		localization_key = Faisal_Happiness_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 2
+			}
+		}
+		localization_key = Faisal_Happiness_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 3
+			}
+		}
+		localization_key = Faisal_Happiness_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 4
+			}
+		}
+		localization_key = Faisal_Happiness_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 5
+			}
+		}
+		localization_key = Faisal_Happiness_5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 6
+			}
+		}
+		localization_key = Faisal_Happiness_6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 7
+			}
+		}
+		localization_key = Faisal_Happiness_7
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 8
+			}
+		}
+		localization_key = Faisal_Happiness_8
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 9
+			}
+		}
+		localization_key = Faisal_Happiness_9
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Faisal_CW_Happiness = 10
+			}
+		}
+		localization_key = Faisal_Happiness_10
+	}
 }
 
 defined_text = {
-    name = SA_CW_LW_Stashes_key
-
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 0 } }
-        localization_key = SA_CW_LW_Stash_0
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 1 } }
-        localization_key = SA_CW_LW_Stash_1
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 2 } }
-        localization_key = SA_CW_LW_Stash_2
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 3 } }
-        localization_key = SA_CW_LW_Stash_3
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 4 } }
-        localization_key = SA_CW_LW_Stash_4
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 5 } }
-        localization_key = SA_CW_LW_Stash_5
-    }
-    text = {
-        localization_key = SA_CW_LW_Stash_0
-    }
+	name = GFS_IZ_Happiness_key
+	text = {
+		trigger = {
+			check_variable = {
+				Prince_CW_Happiness = 0
+			}
+		}
+		localization_key = Prince_Happiness_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Prince_CW_Happiness = 1
+			}
+		}
+		localization_key = Prince_Happiness_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Prince_CW_Happiness = 2
+			}
+		}
+		localization_key = Prince_Happiness_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Prince_CW_Happiness = 3
+			}
+		}
+		localization_key = Prince_Happiness_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Prince_CW_Happiness = 4
+			}
+		}
+		localization_key = Prince_Happiness_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Prince_CW_Happiness = 5
+			}
+		}
+		localization_key = Prince_Happiness_5
+	}
 }
 
 defined_text = {
-    name = SA_CW_HW_Stashes_key
-
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 0 } }
-        localization_key = SA_CW_HW_Stash_0
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 1 } }
-        localization_key = SA_CW_HW_Stash_1
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 2 } }
-        localization_key = SA_CW_HW_Stash_2
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 3 } }
-        localization_key = SA_CW_HW_Stash_3
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 4 } }
-        localization_key = SA_CW_HW_Stash_4
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 5 } }
-        localization_key = SA_CW_HW_Stash_5
-    }
-    text = {
-        localization_key = SA_CW_HW_Stash_0
-    }
+	name = GFS_G_Happiness_key
+	text = {
+		trigger = {
+			check_variable = {
+				Griff_CW_Happiness = 0
+			}
+		}
+		localization_key = Griff_CW_Happiness_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Griff_CW_Happiness = 1
+			}
+		}
+		localization_key = Griff_CW_Happiness_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Griff_CW_Happiness = 2
+			}
+		}
+		localization_key = Griff_CW_Happiness_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Griff_CW_Happiness = 3
+			}
+		}
+		localization_key = Griff_CW_Happiness_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Griff_CW_Happiness = 4
+			}
+		}
+		localization_key = Griff_CW_Happiness_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Griff_CW_Happiness = 5
+			}
+		}
+		localization_key = Griff_CW_Happiness_5
+	}
 }
 
 defined_text = {
-    name = SA_CW_LV_Stashes_key
-
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 0 } }
-        localization_key = SA_CW_LV_Stash_0
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 1 } }
-        localization_key = SA_CW_LV_Stash_1
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 2 } }
-        localization_key = SA_CW_LV_Stash_2
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 3 } }
-        localization_key = SA_CW_LV_Stash_3
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 4 } }
-        localization_key = SA_CW_LV_Stash_4
-    }
-    text = {
-        trigger = { check_variable = { Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 5 } }
-        localization_key = SA_CW_LV_Stash_5
-    }
-    text = {
-        localization_key = SA_CW_LV_Stash_0
-    }
+	name = SA_CW_LW_Stashes_key
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 0
+			}
+		}
+		localization_key = SA_CW_LW_Stash_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 1
+			}
+		}
+		localization_key = SA_CW_LW_Stash_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 2
+			}
+		}
+		localization_key = SA_CW_LW_Stash_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 3
+			}
+		}
+		localization_key = SA_CW_LW_Stash_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 4
+			}
+		}
+		localization_key = SA_CW_LW_Stash_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons = 5
+			}
+		}
+		localization_key = SA_CW_LW_Stash_5
+	}
+	text = {
+		localization_key = SA_CW_LW_Stash_0
+	}
 }
 
 defined_text = {
-    name = SZ_Heli_P_key
-
-    text = {
-        trigger = { check_variable = { South_Zone_Helicopter_Investment = 0 } }
-        localization_key = South_Zone_Heli_Invest_0
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Helicopter_Investment = 1 } }
-        localization_key = South_Zone_Heli_Invest_1
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Helicopter_Investment = 2 } }
-        localization_key = South_Zone_Heli_Invest_2
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Helicopter_Investment = 3 } }
-        localization_key = South_Zone_Heli_Invest_3
-    }
+	name = SA_CW_HW_Stashes_key
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 0
+			}
+		}
+		localization_key = SA_CW_HW_Stash_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 1
+			}
+		}
+		localization_key = SA_CW_HW_Stash_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 2
+			}
+		}
+		localization_key = SA_CW_HW_Stash_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 3
+			}
+		}
+		localization_key = SA_CW_HW_Stash_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 4
+			}
+		}
+		localization_key = SA_CW_HW_Stash_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons = 5
+			}
+		}
+		localization_key = SA_CW_HW_Stash_5
+	}
+	text = {
+		localization_key = SA_CW_HW_Stash_0
+	}
 }
 
 defined_text = {
-    name = SZ_Merc_Strength_key
-    text = {
-        trigger = { check_variable = { South_Zone_Merc_Strength_Crisis = 0 } }
-        localization_key = SZ_Merc_Strength_0
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Merc_Strength_Crisis = 1 } }
-        localization_key = SZ_Merc_Strength_1
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Merc_Strength_Crisis = 2 } }
-        localization_key = SZ_Merc_Strength_2
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Merc_Strength_Crisis = 3 } }
-        localization_key = SZ_Merc_Strength_3
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Merc_Strength_Crisis = 4 } }
-        localization_key = SZ_Merc_Strength_4
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Merc_Strength_Crisis = 5 } }
-        localization_key = SZ_Merc_Strength_5
-    }
+	name = SA_CW_LV_Stashes_key
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 0
+			}
+		}
+		localization_key = SA_CW_LV_Stash_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 1
+			}
+		}
+		localization_key = SA_CW_LV_Stash_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 2
+			}
+		}
+		localization_key = SA_CW_LV_Stash_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 3
+			}
+		}
+		localization_key = SA_CW_LV_Stash_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 4
+			}
+		}
+		localization_key = SA_CW_LV_Stash_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles = 5
+			}
+		}
+		localization_key = SA_CW_LV_Stash_5
+	}
+	text = {
+		localization_key = SA_CW_LV_Stash_0
+	}
 }
 
 defined_text = {
-    name = SZ_Zebra_Strength_key
-    text = {
-        trigger = { check_variable = { South_Zone_Zebra_Tribes_Crisis = 0 } }
-        localization_key = SZ_Zebra_Strength_0
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Zebra_Tribes_Crisis = 1 } }
-        localization_key = SZ_Zebra_Strength_1
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Zebra_Tribes_Crisis = 2 } }
-        localization_key = SZ_Zebra_Strength_2
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Zebra_Tribes_Crisis = 3 } }
-        localization_key = SZ_Zebra_Strength_3
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Zebra_Tribes_Crisis = 4 } }
-        localization_key = SZ_Zebra_Strength_4
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Zebra_Tribes_Crisis = 5 } }
-        localization_key = SZ_Zebra_Strength_5
-    }
+	name = SZ_Heli_P_key
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Helicopter_Investment = 0
+			}
+		}
+		localization_key = South_Zone_Heli_Invest_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Helicopter_Investment = 1
+			}
+		}
+		localization_key = South_Zone_Heli_Invest_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Helicopter_Investment = 2
+			}
+		}
+		localization_key = South_Zone_Heli_Invest_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Helicopter_Investment = 3
+			}
+		}
+		localization_key = South_Zone_Heli_Invest_3
+	}
 }
 
 defined_text = {
-    name = SZ_Air_Supply_key
-    text = {
-        trigger = { check_variable = { South_Zone_Crisis_Air_Supply = 0 } }
-        localization_key = SZ_Air_Supply_0
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Crisis_Air_Supply = 1 } }
-        localization_key = SZ_Air_Supply_1
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Crisis_Air_Supply = 2 } }
-        localization_key = SZ_Air_Supply_2
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Crisis_Air_Supply = 3 } }
-        localization_key = SZ_Air_Supply_3
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Crisis_Air_Supply = 4 } }
-        localization_key = SZ_Air_Supply_4
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Crisis_Air_Supply = 5 } }
-        localization_key = SZ_Air_Supply_5
-    }
+	name = SZ_Merc_Strength_key
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Merc_Strength_Crisis = 0
+			}
+		}
+		localization_key = SZ_Merc_Strength_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Merc_Strength_Crisis = 1
+			}
+		}
+		localization_key = SZ_Merc_Strength_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Merc_Strength_Crisis = 2
+			}
+		}
+		localization_key = SZ_Merc_Strength_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Merc_Strength_Crisis = 3
+			}
+		}
+		localization_key = SZ_Merc_Strength_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Merc_Strength_Crisis = 4
+			}
+		}
+		localization_key = SZ_Merc_Strength_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Merc_Strength_Crisis = 5
+			}
+		}
+		localization_key = SZ_Merc_Strength_5
+	}
 }
 
 defined_text = {
-    name = SZ_Tourism_Safety_key
-    text = {
-        trigger = { check_variable = { South_Zone_Tourism_Crisis = 0 } }
-        localization_key = SZ_Tourism_Crisis_0
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Tourism_Crisis = 1 } }
-        localization_key = SZ_Tourism_Crisis_1
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Tourism_Crisis = 2 } }
-        localization_key = SZ_Tourism_Crisis_2
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Tourism_Crisis = 3 } }
-        localization_key = SZ_Tourism_Crisis_3
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Tourism_Crisis = 4 } }
-        localization_key = SZ_Tourism_Crisis_4
-    }
-    text = {
-        trigger = { check_variable = { South_Zone_Tourism_Crisis = 5 } }
-        localization_key = SZ_Tourism_Crisis_5
-    }
+	name = SZ_Zebra_Strength_key
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Zebra_Tribes_Crisis = 0
+			}
+		}
+		localization_key = SZ_Zebra_Strength_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Zebra_Tribes_Crisis = 1
+			}
+		}
+		localization_key = SZ_Zebra_Strength_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Zebra_Tribes_Crisis = 2
+			}
+		}
+		localization_key = SZ_Zebra_Strength_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Zebra_Tribes_Crisis = 3
+			}
+		}
+		localization_key = SZ_Zebra_Strength_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Zebra_Tribes_Crisis = 4
+			}
+		}
+		localization_key = SZ_Zebra_Strength_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Zebra_Tribes_Crisis = 5
+			}
+		}
+		localization_key = SZ_Zebra_Strength_5
+	}
 }
 
 defined_text = {
-    name = Cuban_Angry_key
-
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 0 } }
-        localization_key = Cuban_Angry_0
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 5 } }
-        localization_key = Cuban_Angry_5
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 10 } }
-        localization_key = Cuban_Angry_10
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 15 } }
-        localization_key = Cuban_Angry_15
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 20 } }
-        localization_key = Cuban_Angry_20
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 25 } }
-        localization_key = Cuban_Angry_25
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 30 } }
-        localization_key = Cuban_Angry_30
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 35 } }
-        localization_key = Cuban_Angry_35
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 40 } }
-        localization_key = Cuban_Angry_40
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 45 } }
-        localization_key = Cuban_Angry_45
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 50 } }
-        localization_key = Cuban_Angry_50
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 55 } }
-        localization_key = Cuban_Angry_55
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 60 } }
-        localization_key = Cuban_Angry_60
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 65 } }
-        localization_key = Cuban_Angry_65
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 70 } }
-        localization_key = Cuban_Angry_70
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 75 } }
-        localization_key = Cuban_Angry_75
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 80 } }
-        localization_key = Cuban_Angry_80
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 85 } }
-        localization_key = Cuban_Angry_85
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 90 } }
-        localization_key = Cuban_Angry_90
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 95 } }
-        localization_key = Cuban_Angry_95
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Anger = 100 } }
-        localization_key = Cuban_Angry_100
-    }
+	name = SZ_Air_Supply_key
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Crisis_Air_Supply = 0
+			}
+		}
+		localization_key = SZ_Air_Supply_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Crisis_Air_Supply = 1
+			}
+		}
+		localization_key = SZ_Air_Supply_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Crisis_Air_Supply = 2
+			}
+		}
+		localization_key = SZ_Air_Supply_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Crisis_Air_Supply = 3
+			}
+		}
+		localization_key = SZ_Air_Supply_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Crisis_Air_Supply = 4
+			}
+		}
+		localization_key = SZ_Air_Supply_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Crisis_Air_Supply = 5
+			}
+		}
+		localization_key = SZ_Air_Supply_5
+	}
 }
 
 defined_text = {
-    name = Cuban_Actions_key
+	name = SZ_Tourism_Safety_key
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Tourism_Crisis = 0
+			}
+		}
+		localization_key = SZ_Tourism_Crisis_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Tourism_Crisis = 1
+			}
+		}
+		localization_key = SZ_Tourism_Crisis_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Tourism_Crisis = 2
+			}
+		}
+		localization_key = SZ_Tourism_Crisis_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Tourism_Crisis = 3
+			}
+		}
+		localization_key = SZ_Tourism_Crisis_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Tourism_Crisis = 4
+			}
+		}
+		localization_key = SZ_Tourism_Crisis_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				South_Zone_Tourism_Crisis = 5
+			}
+		}
+		localization_key = SZ_Tourism_Crisis_5
+	}
+}
 
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 0 } }
-        localization_key = Cuban_Actions_0
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 1 } }
-        localization_key = Cuban_Actions_1
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 2 } }
-        localization_key = Cuban_Actions_2
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 3 } }
-        localization_key = Cuban_Actions_3
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 4 } }
-        localization_key = Cuban_Actions_4
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 5 } }
-        localization_key = Cuban_Actions_5
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 6 } }
-        localization_key = Cuban_Actions_6
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 7 } }
-        localization_key = Cuban_Actions_7
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 8 } }
-        localization_key = Cuban_Actions_8
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 9 } }
-        localization_key = Cuban_Actions_9
-    }
-    text = {
-        trigger = { check_variable = { Cuban_Actions = 10 } }
-        localization_key = Cuban_Actions_10
-    }
+defined_text = {
+	name = Cuban_Angry_key
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 0
+			}
+		}
+		localization_key = Cuban_Angry_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 5
+			}
+		}
+		localization_key = Cuban_Angry_5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 10
+			}
+		}
+		localization_key = Cuban_Angry_10
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 15
+			}
+		}
+		localization_key = Cuban_Angry_15
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 20
+			}
+		}
+		localization_key = Cuban_Angry_20
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 25
+			}
+		}
+		localization_key = Cuban_Angry_25
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 30
+			}
+		}
+		localization_key = Cuban_Angry_30
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 35
+			}
+		}
+		localization_key = Cuban_Angry_35
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 40
+			}
+		}
+		localization_key = Cuban_Angry_40
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 45
+			}
+		}
+		localization_key = Cuban_Angry_45
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 50
+			}
+		}
+		localization_key = Cuban_Angry_50
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 55
+			}
+		}
+		localization_key = Cuban_Angry_55
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 60
+			}
+		}
+		localization_key = Cuban_Angry_60
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 65
+			}
+		}
+		localization_key = Cuban_Angry_65
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 70
+			}
+		}
+		localization_key = Cuban_Angry_70
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 75
+			}
+		}
+		localization_key = Cuban_Angry_75
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 80
+			}
+		}
+		localization_key = Cuban_Angry_80
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 85
+			}
+		}
+		localization_key = Cuban_Angry_85
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 90
+			}
+		}
+		localization_key = Cuban_Angry_90
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 95
+			}
+		}
+		localization_key = Cuban_Angry_95
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Anger = 100
+			}
+		}
+		localization_key = Cuban_Angry_100
+	}
+}
+
+defined_text = {
+	name = Cuban_Actions_key
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 0
+			}
+		}
+		localization_key = Cuban_Actions_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 1
+			}
+		}
+		localization_key = Cuban_Actions_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 2
+			}
+		}
+		localization_key = Cuban_Actions_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 3
+			}
+		}
+		localization_key = Cuban_Actions_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 4
+			}
+		}
+		localization_key = Cuban_Actions_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 5
+			}
+		}
+		localization_key = Cuban_Actions_5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 6
+			}
+		}
+		localization_key = Cuban_Actions_6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 7
+			}
+		}
+		localization_key = Cuban_Actions_7
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 8
+			}
+		}
+		localization_key = Cuban_Actions_8
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 9
+			}
+		}
+		localization_key = Cuban_Actions_9
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				Cuban_Actions = 10
+			}
+		}
+		localization_key = Cuban_Actions_10
+	}
 }

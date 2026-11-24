@@ -2,7 +2,7 @@
 
 South_Zone_Investment_Decisions = { # TAG - UBE -
 
-    South_Zone_Investiture_Mission_1 = { # South Zone Tourism Mission
+    South_Zone_Investiture_Mission_1 = { # South Zone Tourism Mission - TODO REMAKE THI WITH DYNAMIC VARIABLES
         days_mission_timeout = 90
         allowed = {
             original_tag = YAN
@@ -489,7 +489,7 @@ South_Zone_Investment_Decisions = { # TAG - UBE -
         }
     }
 
-    South_Zone_Buffer_2 = { # purely localisation
+    South_Zone_Buffer_2 = { # purely localisation (bruh i cant remember why i added this)
         icon = generic_civil_war
         cost = 0
         visible = {

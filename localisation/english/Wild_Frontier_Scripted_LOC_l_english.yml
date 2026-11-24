@@ -1,5 +1,14 @@
 ﻿    l_english:
 
+    # Zeblu "Monster of the East" loc
+
+    Zeblu_C_S_0:0 "The Zeblu Warbands are ill-equipped. (0/5)"
+    Zeblu_C_S_1:0 "The Zeblu Warbands are sparsely equipped. (1/5)"
+    Zeblu_C_S_2:0 "The Zeblu Warbands are beginning to organize into §9Structured Formations§!. (2/5)"
+    Zeblu_C_S_3:0 "The Zeblu Warbands are now organized into §9Disciplined Formations§!. (3/5)"
+    Zeblu_C_S_4:0 "The ZLA (§tZeblu Liberation Army§!) are forming §1Ideological Detachments§!. §8We should think carefully about funding them any further§!. (4/5)"
+    Zeblu_C_S_5:0 "§RYou just had to stick your Beak in, didn't you?§!"    
+
     # Light Weapon Stash Scripted Loc for Saddle Arabia CW
 
     SA_CW_LW_Stash_0:0 "§REmpty§!"

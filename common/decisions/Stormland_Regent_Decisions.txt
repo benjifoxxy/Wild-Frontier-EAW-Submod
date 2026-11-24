@@ -17,6 +17,9 @@ Storm_Kingdom_Investment_Decisions = { # TAG - STM - Ikvus Hailstorm
                 value > 10
             }
         }
+        visible = {
+            has_dlc = "La Resistance"
+        }
         complete_effect = {
             custom_effect_tooltip = Ikvus_Intelligence_Report_tt
             hidden_effect = {

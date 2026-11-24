@@ -10,6 +10,7 @@ Saddle_Arabia_Investment_Decisions = { # TAG - SDL - Grand Prince Faisal ibn Sai
             original_tag = YAN
         }
         available = {
+
             has_intelligence_agency = yes
             network_strength = {
                 target = SDL
@@ -18,6 +19,7 @@ Saddle_Arabia_Investment_Decisions = { # TAG - SDL - Grand Prince Faisal ibn Sai
             }
         }
         visible = {
+            has_dlc = "La Resistance"
             NOT = {
                 has_country_flag = Saddle_Arabia_Intelligence_Report_Decision_Taken
             }
