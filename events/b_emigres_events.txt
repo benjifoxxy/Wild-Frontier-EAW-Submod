@@ -1,5 +1,4 @@
 add_namespace = z_emigres
-
 country_event = {
 	id = z_emigres.1
 	title = z_emigres.1.t
@@ -10,11 +9,11 @@ country_event = {
 	immediate = {
 		goto_province = 13382
 	}
-	option = { # okay, the griffons can return home.
+	option = {
+		# okay, the griffons can return home.
 		name = z_emigres.1.a
 		MTO = {
 			transfer_state = 873
-			
 		}
 		YAN = {
 			remove_ideas = YAN_SQU_Trading_Post
@@ -25,13 +24,12 @@ country_event = {
 		}
 		add_political_power = 125
 		add_stability = 0.05
-
 	}
-	option = { # okay, the griffons will return to beakavia.
+	option = {
+		# okay, the griffons will return to beakavia.
 		name = z_emigres.1.a
 		MTO = {
 			transfer_state = 873
-			
 		}
 		YAN = {
 			remove_ideas = YAN_SQU_Trading_Post
@@ -49,13 +47,12 @@ country_event = {
 		1156 = {
 			add_manpower = 500
 		}
-
 	}
-	option = { # okay, the griffons should assist faisal.
+	option = {
+		# okay, the griffons should assist faisal.
 		name = z_emigres.1.a
 		MTO = {
 			transfer_state = 873
-			
 		}
 		873 = {
 			add_manpower = -12000
@@ -73,7 +70,7 @@ country_event = {
 			add_timed_idea = {
 				idea = YAN_Buff_Arabica
 				days = 30
-			} 
+			}
 		}
 		YAN = {
 			remove_ideas = YAN_SQU_Trading_Post

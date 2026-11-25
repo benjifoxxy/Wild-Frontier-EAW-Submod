@@ -68,7 +68,6 @@ Chisimbi_Crisis_Investment_Decisions = {
 		days_remove = 7
 		days_re_enable = 19000
 		available = {
-
 			has_intelligence_agency = yes
 			network_strength = {
 				target = GFS

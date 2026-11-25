@@ -4,7 +4,8 @@ add_namespace = chisimbi_zeba
 add_namespace = chisimbi_hyegif
 add_namespace = chisimbi_complete
 add_namespace = chisimbi_notcomplete
-country_event = { # success
+country_event = {
+	# success
 	id = chisimbi_complete.1
 	title = chisimbi_complete.1.t
 	desc = chisimbi_complete.1.d
@@ -21,15 +22,17 @@ country_event = { # success
 		hidden_effect = {
 			set_country_flag = Chisimbi_Completed_Next_Step
 			mark_focus_tree_layout_dirty = yes
-		}		
+		}
 	}
 }
 
-country_event = { # fails the category
+country_event = {
+	# fails the category
 	id = chisimbi_notcomplete.1
 	is_triggered_only = yes
 	fire_only_once = yes
-	trigger = { # Zeblu has Monster of the East, owns all of Chisimbi and YAN owns no states in Chisimbi
+	trigger = {
+		# Zeblu has Monster of the East, owns all of Chisimbi and YAN owns no states in Chisimbi
 		has_country_flag = ZLU_Monster_Activated
 		ZLU = {
 			exists = yes
@@ -74,7 +77,6 @@ country_event = { # fails the category
 				any_original_cores_owned_by_ROOT_or_subject = no
 			}
 		}
-
 	}
 	immediate = {
 		hidden_effect = {
@@ -83,7 +85,6 @@ country_event = { # fails the category
 				set_cosmetic_tag = ZLU_Chisimbi_Monster
 			}
 		}
-		
 	}
 	option = {
 		name = chisimbi_notcomplete.1.a
