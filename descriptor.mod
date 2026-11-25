@@ -1,4 +1,4 @@
-name="bWild Frontier Zebrides (EAW)"
+name="Wild Frontier Zebrides (EAW)"
 supported_version="1.20.*"
 dependencies={
     "Equestria at War"
