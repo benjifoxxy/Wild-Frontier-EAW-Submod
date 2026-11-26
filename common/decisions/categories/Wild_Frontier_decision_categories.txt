@@ -21,7 +21,6 @@ Cubanacan_Anger_Decisions = {
             NOT = { has_country_flag = Cubanacan_Anger_Decisions_Complete }
         }
     }
-    visible_when_empty = yes
     on_map_area = {
         state = 1160
         name = Cuban_Anger_Map_Area_tt
