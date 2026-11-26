@@ -1,6 +1,10 @@
 ﻿l_english:
  
 
+ ### BOOKMARK ###
+
+ YAN_GATHERING_STORM_DESC:0 "\n\n\n\n\n\n\n\n£GFX_texticon_CSSc_YAN_map\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIn the wake of the disastrous Zongo-Zeblu war and the death of its king, the young heir Akida was sent to Senturya to ensure his safety. Rising to regent as Akida studied, Queen-Mother Nzuzi has maintained stability, upholding traditional ways alongside the advisory council of Zongo's chieftains, the Mani, and the recently centralised Faith. Yet with Akida's graduation fast approaching, the prince's return heralds the ideas of modernity he experienced and embraced while abroad. The extent of his vision remains a mystery, but all in Zongo sense that change – for better or worse – is on the horizon."
+
  ####################### EVENT INSIGHTS
 
   Out_West_Reward_Explanation_tt:0 "Upon §YSelection§! of this Focus, we will receive an event giving economic support to Ceram.\n\nUpon §YCompletion§! of the Focus, we will receive an Event allowing us to choose a Region to focus our resources on controlling.\nWe may choose between §GSaddle Arabia§!, §CThe Storm Kingdom§!, §8Chisimbi§! or the §9South Investment Zone§!.\n\n\n§7Choosing to participate in and Completing all four of these may grant us Great Future Bonuses.§!"

@@ -692,7 +692,7 @@ bookmarks = {
 			}
 		}
 		"YAN"={
-			history = "ZOO_GATHERING_STORM_DESC"
+			history = "YAN_GATHERING_STORM_DESC"
 			ideology = neutrality
 			label = { CSS_ZebricaFilter }
 			ideas = {

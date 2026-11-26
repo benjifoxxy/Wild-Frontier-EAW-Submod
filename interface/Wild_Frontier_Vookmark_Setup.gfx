@@ -1,0 +1,9 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_texticon_CSSc_YAN_map"
+		textureFile = "gfx/interface/countrysetup/South_Zebrides_Introduction_MAP.tga"
+		legacy_lazy_load = no
+	}
+
+}
