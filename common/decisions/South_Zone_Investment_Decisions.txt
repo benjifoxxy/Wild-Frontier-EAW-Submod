@@ -78,50 +78,50 @@ South_Zone_Investment_Decisions = {
 							country_event = {
 								id = South_Zone_Tourism.2
 								days = 5
-								random = 80
+								random_days = 80
 							}
 						}
 						25 = {
 							country_event = {
 								id = South_Zone_Tourism.3
 								days = 5
-								random = 80
+								random_days = 80
 							}
 						}
 						25 = {
 							country_event = {
 								id = South_Zone_Tourism.4
 								days = 5
-								random = 80
+								random_days = 80
 							}
 						}
 						25 = {
 							country_event = {
 								id = South_Zone_Tourism.5
 								days = 5
-								random = 80
+								random_days = 80
 							}
 						}
 						1 = {
 							country_event = {
 								id = South_Zone_Tourism.2
 								days = 5
-								random = 80
+								random_days = 80
 							}
 							country_event = {
 								id = South_Zone_Tourism.3
 								days = 5
-								random = 80
+								random_days = 80
 							}
 							country_event = {
 								id = South_Zone_Tourism.4
 								days = 5
-								random = 80
+								random_days = 80
 							}
 							country_event = {
 								id = South_Zone_Tourism.5
 								days = 5
-								random = 80
+								random_days = 80
 							}
 						}
 					}
@@ -313,17 +313,18 @@ South_Zone_Investment_Decisions = {
 	South_Zone_Investiture_1 = {
 		# Situation on the Ground introductory event
 		icon = generic_civil_war
-		cost = 1
+		cost = 0
 		allowed = {
 			original_tag = YAN
 		}
 		fire_only_once = yes
 		complete_effect = {
-			hidden_effect = {
-				country_event = {
+			country_event = {
 					id = South_Zone_Crisis.3
 					days = 1
 				}
+			hidden_effect = {
+				
 				# large event chain
 				clamp_variable = {
 					var = South_Zone_Helicopter_Investment
@@ -715,7 +716,7 @@ South_Zone_Investment_Decisions = {
 			set_country_flag = South_Zone_Corruption_Chain_Started
 			country_event = {
 				id = South_Zone_Crisis_Corruption.1
-				random = 30
+				random_days = 30
 			}
 		}
 	}

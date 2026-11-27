@@ -1,0 +1,9 @@
+spriteTypes = {
+
+	spriteType = {
+		name = event_gfx_silly_event_1
+		texturefile = "gfx/interface/silly/hatrick.dds"
+		legacy_lazy_load = no
+	}
+
+}

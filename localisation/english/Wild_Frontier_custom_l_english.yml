@@ -33,6 +33,9 @@
 
  Player_Force_Switched_To_YAN:0 "§9If you were forcibly switched to playing the Zebridean Militarstaat, it is to make sure you enjoy the intention of the Submod. Thankyou for understanding.§!"
 
+ YAN_Receive_Intel_Agency_tt:0 "We will receive several options to create an Intelligence Agency."
+
+ YAN_Receive_Intel_Agency_tt_t:0 "We will receive several options to support paramilitary groups."
 
  YAN_Pay_Respects_tt:0 "Introductory Focuses Completed"
 
@@ -40,7 +43,7 @@
 
  VOC_CW_Start_Tooltip_1_tt:0 "The Mandate are filled with incompetent idiotgriffs!"
 
- FZS_Introduction_tt:0 "The Western Island of the Zebrides will be §RDemilitarized§! and we shall receive control of their §GArmed Forces§!."
+ FZS_Introduction_tt:0 "The Western Island of the Zebrides will be §RRemilitarized§! and we shall receive control of their §GArmed Forces§!."
 
  BKGB_Category_Deactivate_tt:0 "This will disable the Grand Ball Category."
 
@@ -85,8 +88,6 @@
  fuck_it_we_ball_tt:0 "§RFUCK IT WE BALL!§!"
 
  you_greedy_mf:0 "The Funds are sorely needed!"
-
- FZS_Introduction_tt:0 "The Western Isles of the Zebrides will be demilitarized and Zebrikaaner Troops will be at our disposal."
 
  increase_rubber_production_in_wezuli:0 "Increase Rubber Production In Talonhoek"
  

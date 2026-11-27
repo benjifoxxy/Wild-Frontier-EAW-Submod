@@ -131,7 +131,7 @@ country_event = {
 				country_event = {
 					id = South_Zone_Tasty.2
 					days = 21
-					random = 35
+					random_days = 35
 				}
 			}
 			15 = {
@@ -142,7 +142,7 @@ country_event = {
 				country_event = {
 					id = South_Zone_Tasty.3
 					days = 21
-					random = 45
+					random_days = 45
 				}
 			}
 		}
@@ -161,7 +161,7 @@ country_event = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 			}
 			40 = {
@@ -170,19 +170,19 @@ country_event = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 24
-					random = 50
+					random_days = 50
 				}
 			}
 			5 = {
 				country_event = {
 					id = South_Zone_Tasty.3
 					days = 20
-					random = 20
+					random_days = 20
 				}
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 24
-					random = 50
+					random_days = 50
 				}
 			}
 		}
@@ -201,53 +201,53 @@ country_event = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 			}
 			35 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 			}
 			15 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 			}
 			5 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 			}
 		}
@@ -266,53 +266,53 @@ country_event = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 			}
 			35 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 			}
 			15 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 			}
 			5 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 			}
 		}
@@ -331,53 +331,53 @@ country_event = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 			}
 			35 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 			}
 			15 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 			}
 			5 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 			}
 		}
@@ -396,51 +396,51 @@ country_event = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 			}
 			5 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 			}
 			5 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.7
 					days = 35
-					random = 10
+					random_days = 10
 				}
 			}
 		}
@@ -453,95 +453,95 @@ country_event = {
 		country_event = {
 			id = South_Zone_Tasty.1
 			days = 3
-			random = 11
+			random_days = 11
 		}
 		random_list = {
 			3 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 			}
 			3 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 			}
 			3 = {
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.7
 					days = 35
-					random = 10
+					random_days = 10
 				}
 			}
 			21 = {
 				country_event = {
 					id = South_Zone_Tasty.3
 					days = 20
-					random = 20
+					random_days = 20
 				}
 				country_event = {
 					id = South_Zone_Tasty.4
 					days = 21
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.5
 					days = 30
-					random = 40
+					random_days = 40
 				}
 				country_event = {
 					id = South_Zone_Tasty.6
 					days = 40
-					random = 35
+					random_days = 35
 				}
 				country_event = {
 					id = South_Zone_Tasty.7
 					days = 35
-					random = 10
+					random_days = 10
 				}
 				country_event = {
 					id = South_Zone_Tasty.8
 					days = 24
-					random = 50
+					random_days = 50
 				}
 				country_event = {
 					id = South_Zone_Tasty.9
 					days = 7
-					random = 81
+					random_days = 81
 				}
 			}
 		}

@@ -34,7 +34,7 @@ Saddle_Arabia_Investment_Decisions = {
 	saddle_arabia_keksimus_maximus_1 = {
 		# Meeting with Faisal
 		icon = generic_civil_war
-		cost = 5
+		cost = 0
 		allowed = {
 			original_tag = YAN
 		}
@@ -43,14 +43,14 @@ Saddle_Arabia_Investment_Decisions = {
 				has_country_flag = Arabia_Dec_1_Taken
 			}
 		}
-		days_remove = 3
+		days_remove = 7
 		days_re_enable = 20000
 		remove_effect = {
+			country_event = {
+				id = saddle_arabica.2
+			}
 			hidden_effect = {
 				set_country_flag = Arabia_Dec_1_Taken
-				country_event = {
-					id = saddle_arabica.2
-				}
 				clamp_variable = {
 					var = Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons
 					min = 0
@@ -398,7 +398,14 @@ Saddle_Arabia_Investment_Decisions = {
 				}
 				868 = {
 					create_unit = {
-						division = "name = "Arab Militia" division_template = "Arab Militia Formation" start_experience_factor = 0.6 start_equipment_factor = 1"
+						division = "name = "
+						Arab
+						Militia
+						" division_template = "
+						Arab
+						Militia
+						Formation
+						" start_experience_factor = 0.6 start_equipment_factor = 1"
 						owner = SDL
 						count = 2
 					}
@@ -477,7 +484,15 @@ Saddle_Arabia_Investment_Decisions = {
 				}
 				868 = {
 					create_unit = {
-						division = "name = "Arab Infantry Formation" division_template = "Arab Organized Division" start_experience_factor = 0.8 start_equipment_factor = 1"
+						division = "name = "
+						Arab
+						Infantry
+						Formation
+						" division_template = "
+						Arab
+						Organized
+						Division
+						" start_experience_factor = 0.8 start_equipment_factor = 1"
 						owner = SDL
 						count = 3
 					}
@@ -600,7 +615,15 @@ Saddle_Arabia_Investment_Decisions = {
 				}
 				868 = {
 					create_unit = {
-						division = "name = "Arab Mobile Formation" division_template = "Arab Onhooves Division" start_experience_factor = 0.9 start_equipment_factor = 1"
+						division = "name = "
+						Arab
+						Mobile
+						Formation
+						" division_template = "
+						Arab
+						Onhooves
+						Division
+						" start_experience_factor = 0.9 start_equipment_factor = 1"
 						owner = SDL
 						count = 1
 					}

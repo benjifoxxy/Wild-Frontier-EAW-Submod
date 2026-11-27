@@ -34,6 +34,7 @@
  We_Have_Not_Increased_War_Participation_Yet_tt:0 "We must have an active volunteer force sent to the Storm egency.\n\n§RThis decision can only be taken once.§!"
 
  StormKing_Decision_9:0 "Celebrate our Victory!"
+ 
  YAN_Ikvus_Claimed_Storm_King_tt:0 "This decision will become available once §4Ikvus§! has claimed the §3Storm Crown§!."
  Complete_SK_CW_Category_tt:0 "§7Completing this Category will open up Greater Opportunities§!"
  
@@ -102,7 +103,7 @@
 
  Chisimbi_Crisis_7:0 "Secure West Chisimbi - Tanganiyka"
 
- Chisimbi_Crisis_8:0 "Chisimbi Decision 9"
+ Chisimbi_Crisis_8:0 "complete chisimbi category todo"
 
  Chisimbi_Crisis_10:0 "Chisimbi Decision 10" #unused
  Chisimbi_Crisis_11:0 "Chisimbi Decision 11" #unused
