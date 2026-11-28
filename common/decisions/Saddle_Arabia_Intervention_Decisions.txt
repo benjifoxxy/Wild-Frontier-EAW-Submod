@@ -99,7 +99,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_3 = {
+	Saddle_Arabia_Volunteer_Decision = {
 		# decision to send more volunteers to faisal
 		icon = generic_civil_war
 		cost = 1
@@ -139,7 +139,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_4 = {
+	Saddle_Arabia_Donate_Light_Weapons_Decision = {
 		# event where the player donates light weapons
 		icon = generic_civil_war
 		cost = 0
@@ -182,7 +182,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_5 = {
+	Saddle_Arabia_Donate_Heavy_Weapons_Decision = {
 		# event where the player donates heavy weapons (artillery)
 		icon = generic_civil_war
 		cost = 1
@@ -232,7 +232,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_6 = {
+	Saddle_Arabia_Donate_Light_Vehicles_Decision = {
 		# event where the player donates light vehicles (light tanks)
 		icon = generic_civil_war
 		cost = 1
@@ -263,6 +263,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 		remove_effect = {
+			custom_effect_tooltip = Give_SDL_Light_Vehicles_Remove_Effect_tt
 			hidden_effect = {
 				add_to_variable = {
 					var = Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles
@@ -271,7 +272,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_7 = {
+	Saddle_Arabia_Begin_Insurgency_Decision = {
 		# arm insurgency in the other cw countries
 		icon = generic_civil_war
 		cost = 1
@@ -282,9 +283,7 @@ Saddle_Arabia_Investment_Decisions = {
 		days_re_enable = 150
 		visible = {
 			AND = {
-				custom_trigger_tooltip = {
-					tooltip = Saddle_Arabia_Arm_Insurgency_CW_tt
-					AND = {
+				AND = {
 						has_country_flag = Arabia_Dec_1_Taken
 						has_country_flag = Arabia_Dec_2_Taken
 						check_variable = {
@@ -292,7 +291,6 @@ Saddle_Arabia_Investment_Decisions = {
 							value >= 2
 						}
 					}
-				}
 			}
 		}
 		remove_effect = {
@@ -341,7 +339,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_8 = {
+	Saddle_Arabia_Create_Militia_Divisons_Decision = {
 		# create militia divisions! for faisal
 		icon = generic_civil_war
 		cost = 0
@@ -415,7 +413,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_9 = {
+	Saddle_Arabia_Create_Infantry_Divisions_Decision = {
 		# create infantry divisions!
 		icon = generic_civil_war
 		cost = 1
@@ -502,7 +500,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_10 = {
+	Saddle_Arabia_Create_Armoured_Divisions_Decision = {
 		# Create Armoured Division for Faisal
 		icon = generic_civil_war
 		cost = 1
@@ -633,7 +631,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_11 = {
+	Saddle_Arabia_Naval_Support_Decision = {
 		# Naval Support for Faisals troops
 		icon = generic_civil_war
 		cost = 1
@@ -681,7 +679,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_13 = {
+	Saddle_Arabia_Complete_Category_Decision = {
 		# category completion decision
 		icon = generic_civil_war
 		cost = 1
