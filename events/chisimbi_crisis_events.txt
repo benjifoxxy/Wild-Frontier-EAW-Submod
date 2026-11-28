@@ -233,7 +233,7 @@ country_event = {
 			}
 		}
 		name = chisimbi_crisis.2.c
-		activate_mission = Chisimbi_Griff_Influence_Mission
+		activate_mission = Chisimbi_Auldergriff_Influence_Mission
 		activate_mission = Chisimbi_Zaru_Influence_Mission
 		hidden_effect = {
 			set_country_flag = GFS_Griffons_Met_Flag

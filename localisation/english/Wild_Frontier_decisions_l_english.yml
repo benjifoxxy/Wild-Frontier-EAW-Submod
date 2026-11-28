@@ -1,4 +1,80 @@
 ﻿l_english:
+
+ #### Chisimbi Crisis Decisions
+
+ Chisimbi_Crisis_Map_Area_tt:0 "Click to jump to §8Grinhval§!"
+
+ Chisimbi_Crisis_Investment_Decisions:0 "The §8Chisimbi Successor§!"
+ Chisimbi_Crisis_Investment_Decisions_desc:0 "chisimbi crisis stuff\n\ntodo\n\n[GFS_IZ_Happiness_key] - Ikvus Happiness influence amount\n\n[GFS_G_Happiness_key] - Imba Zaru Griffons influence"
+
+ ### 
+
+ Chisimbi_Auldergriff_Influence_Mission:0 "The §6Auldergriff§! §YInfluence§! Increases!"
+
+ Chisimbi_Zaru_Influence_Mission:0 "The Imba Zaru §YInfluence§! Increases!"
+
+ Chisimbi_Crisis_Intel_Decision:0 "Intelligence Report: §8Chisimbi Region§!"
+
+ Intelligence_Report_Chisimbi_tt:0 "We will receive crucial information regarding all Nations in the Chisimbi Region."
+
+ Chisimbi_Crisis_Meet_Zebra_Princes:0 "Meet with the Directorate"
+ Meet_Imba_Zaru_Leaders_tt:0 "This will enable further options in the category."
+ 
+
+ Chisimbi_Crisis_Volunteers_Decision:0 "Expand Military Presence in Imba Zaru"
+ Have_Met_Chisimbi_Zebras_Flag_tt:0 "We have met with the Zaru Zebra Councillors of the §6Klauw en Hoef Concordaat.§!"
+ Have_Met_Auldergriffs_Flag_tt:0 "We have met with the Auldergriffs of the §6Klauw en Hoef Concordaat.§!"
+
+ Chisimbi_Rifles_For_Auldergriffs_Decision:0 "Supply Weapons to the Auldergriffs."
+ Rifle_Influence_Increase_Griffs:0 "We will send 1,000 Rifles to Aid the Cause of our friends in Chisimbi.\n\nBy choosing to support the Auldergriffons of the Concordat.\n\nWe will increase their power over Governance by §G2§!."
+
+ Chisimbi_Rifles_For_Zaru_Clans_Decision:0 "Supply Weapons to the Imba Zaru"
+ Rifle_Influence_Increase_Zaru:0 "We will send 1,000 Rifles to Aid the Cause of our friends in Chisimbi.\n\nBy choosing to support the Zaru Clans of the Concordat.\n\nWe will increase their power over Governance by §G2§!."
+
+ Chisimbi_Crisis_Air_Volunteers_Decision:0 "Air Volunteers to Chisimbi"
+ Air_Vol_Chisimbi_CW_tt:0 "\nUpon the Removal of the Idea, the Imba Zaru will receive 50 Fighters to aid their cause.\nThis decision will be available 75 days after it completes.\nIf the States of Muromo Werizi, Ibellen or Grinhival do not have an Air Base of at least Level 2, one will be built for them."
+
+ Chisimbi_Incite_The_Zeblu_Decision:0 "Incite the Zeblu to War"
+ YAN_Incite_The_Zeblu_tt:0 "We shall embark on a range of Operations to Incite the Zeblu into War with the rest of Chisimbi to further our own goals. §RWe should tread carefully.§!"
+
+ Chisimbi_Zeblu_Invade_ROA_Mission:0 "Zeblu will invade ROA (Roam) todo"
+
+ Chisimbi_Zeblu_Invade_ZOO_Mission:0 "Zeblu will invade ZOO (Zongo) todo"
+
+ Chisimbi_Zeblu_Invade_Direct_Mission_1:0 "Special Operation: Zeblu (todo)"
+ YAN_Declare_On_Zeblu_Direct_tt:0 "We shall invade the Zeblu Directly. (todo)"
+
+ Chisimbi_Zeblu_Invade_Direct_Mission_2:0 "Special Operation: Zeblu (todo)"
+ YAN_Declare_On_Zeblu_Direct_2_tt:0 "We shall invade the Zeblu Directly. (todo)"
+
+ Chisimbi_Zeblu_Schizophrenia_Mission:0 "zeblu schizo declare war on everyone mission todo"
+ Zeblu_Schizo_Strength_Variable_Explained_tt:0 "zeblu schiophrenia strength variable explanation todo"
+
+ Chisimbi_Zeblu_Schizo_Decision_1:0 "strengthen the zeblu decision 1"
+
+ Chisimbi_Zeblu_Schizo_Decision_2:0 "strengthen the zeblu decision 2"
+
+ Chisimbi_Zeblu_Schizo_Decision_3:0 "strengthen the zeblu decision 3"
+
+ Chisimbi_Zeblu_Schizo_Decision_4:0 "strengthen the zeblu decision 4"
+
+ Chisimbi_Zeblu_Schizo_Decision_5:0 "strengthen the zeblu decision 5"
+
+ Chisimbi_Crisis_Force_Declare_On_the_North_Decision:0 "Secure North Chisimbi todo "
+
+ Chisimbi_Crisis_Revolt_GIF_Decision:0 "Secure West Chisimbi - Tanganiyka revolt slaves todo"
+ Chisimbi_Happiness_Above_3_tt:0 "Both Griff and Zebra happiness above 3 in the variables todo"
+
+ Chisimbi_GIF_Slave_Revolt_Mission_1:0 "gif slave revolt mission 1 basic todo"
+
+ Chisimbi_GIF_Slave_Revolt_Mission_2:0 "gif slave revolt mission 2 basic todo roam dealt with"
+
+ Chisimbi_GIF_Slave_Revolt_Mission_3:0 "gif slave revolt mission 3 basic todo rest of chisimbi dealt with"
+
+ Chisimbi_GIF_Slave_Revolt_Mission_4:0 "gif slave revolt mission 4 basic todo invade directly"
+
+ Chisimbi_Crisis_Copmplete_Category:0 "complete chisimbi category todo"
+
  #### Storm Regency Intervention Decisions ####
 
  Storm_Kingdom_Map_Area_tt:0 "Click to jump to the §5Storm Isle§!"
@@ -50,10 +126,14 @@
  Saddle_Arabia_Investment_Decisions:0 "Trouble in §7Arabica§!"
  Saddle_Arabia_Investment_Decisions_desc:0 "civil war intervention decision category todo\n\nFaisals Happiness Indicator - §6[Faisal_Happiness_key]§!\nCurrent Light Weapon Storage is §9[SA_CW_LW_Stashes_key]§!\nCurrent Heavy Weapon Storage is §9[SA_CW_HW_Stashes_key]§!\nCurrent Light Armoured Storage is §9[SA_CW_LV_Stashes_key]§!\n\n§7The Oil Must Flow!§!"
 
- saddle_arabia_keksimus_maximus_0:0 "Intelligence Report: §7Emir Faisal§! and the §7Pax Arabica§!"
- saddle_arabia_keksimus_maximus_1:0 "Introduce Ourselves to the Emir"
- saddle_arabia_keksimus_maximus_2:0 "Establish an FOB in the Capital"
+ Saddle_Arabia_Intelligence_Report_Decision:0 "Intelligence Report: §7Emir Faisal§! and the §7Pax Arabica§!"
+
+ Saddle_Arabia_Meet_Faisal_Decision:0 "Introduce Ourselves to the Emir"
+
+ Saddle_Arabia_Establish_HQ_Decision:0 "Establish an FOB in the Capital"
+
  saddle_arabia_keksimus_maximus_3:0 "Expand our Volunteer Operations" 
+ 
  saddle_arabia_keksimus_maximus_4:0 "event where the player donates light weapons"
  saddle_arabia_keksimus_maximus_5:0 "event where the player donates heavy weapons (artillery)"
  saddle_arabia_keksimus_maximus_6:0 "event where the player donates light vehicles (light tanks)" 
@@ -67,53 +147,12 @@
  saddle_arabia_keksimus_maximus_13:0 "Complete the Arabian Category" 
  YAN_Arabia_Unified_tt:0 "§RSaddle Arabia has United the Peninsula.§!"
 
- #### Chisimbi Crisis Decisions
-
- Chisimbi_Crisis_Map_Area_tt:0 "Click to jump to §8Grinhval§!"
-
- Chisimbi_Crisis_Investment_Decisions:0 "The §8Chisimbi Successor§!"
- Chisimbi_Crisis_Investment_Decisions_desc:0 "chisimbi crisis stuff\n\ntodo\n\n[GFS_IZ_Happiness_key] - Ikvus Happiness influence amount\n\n[GFS_G_Happiness_key] - Imba Zaru Griffons influence"
-
- Chisimbi_Griff_Influence_Mission:0 "Griffon §YInfluence§! Increases!"
-
- Chisimbi_Zaru_Influence_Mission:0 "Imba Zaru §YInfluence§! Increases!"
-
- Chisimbi_Crisis_0:0 "Intelligence Report: §8Chisimbi Region§!"
- Intelligence_Report_Chisimbi_tt:0 "We will receive crucial information regarding all Nations in the Chisimbi Region."
-
- Chisimbi_Crisis_1:0 "Meet with the Directorate"
- Meet_Imba_Zaru_Leaders_tt:0 "This will enable further options in the category."
- 
-
- Chisimbi_Crisis_3:0 "Expand Military Presence in Imba Zaru"
- Have_Met_Griffons_And_Prince_Regent_tt:0 "We have made our Presence known to the various groups in the Imba Zaru Principality."
-
- Chisimbi_Crisis_4:0 "Supply Weapons to the Chisigriffs"
- Rifle_Influence_Increase_Griffs:0 "We will send 1,000 Rifles to Aid the Cause of our friends in Chisimbi.\n\nBy choosing to support the Griffons of Imba Zaru.\n\nWe will increase their power over Governance by §G2§!."
-
- Chisimbi_Crisis_45:0 "Supply Weapons to the Imba Zaru"
- Rifle_Influence_Increase_Zaru:0 "We will send 1,000 Rifles to Aid the Cause of our friends in Chisimbi.\n\nBy choosing to support the Zebras of Imba Zaru.\n\nWe will increase their power over Governance by §G2§!."
-
- Chisimbi_Crisis_5:0 "Air Volunteers to Chisimbi"
- Air_Vol_Chisimbi_CW_tt:0 "\nUpon the Removal of the Idea, the Imba Zaru will receive 50 Fighters to aid their cause.\nThis decision will be available 75 days after it completes.\nIf the States of Muromo Werizi, Ibellen or Grinhival do not have an Air Base of at least Level 2, one will be built for them."
-
- Chisimbi_Crisis_6:0 "Incite the Zeblu to War"
-
- Chisimbi_Crisis_66:0 "Secure North Chisimbi"
-
- Chisimbi_Crisis_7:0 "Secure West Chisimbi - Tanganiyka"
-
- Chisimbi_Crisis_8:0 "complete chisimbi category todo"
-
- Chisimbi_Crisis_10:0 "Chisimbi Decision 10" #unused
- Chisimbi_Crisis_11:0 "Chisimbi Decision 11" #unused
- Chisimbi_Crisis_12:0 "Chisimbi Decision 12" #unused
-
  #### South Zone Decision Category Localisation
 
  South_Zone_Decision_Map_Area_tt:0 "Click to jump to §7Mexikstadt§!"
 
  South_Zone_Investment_Decisions:0 "Saving the Investment Zone"
+
  South_Zone_Investment_Decisions_desc:0 "todo saving investment zone\n\n\nvariables below\n\n§L[SZ_Tourism_Safety_key]§! Tourism Check\n\n§L[SZ_Merc_Strength_key]§! - merc strength check\n\n§L[SZ_Zebra_Strength_key]§! zebra tribe strength\n\n§L[SZ_Air_Supply_key]§! air supply check\n\n§L[SZ_Heli_P_key]§! - Helicopter Investment\n\ncorruption check §L[SZ_Corruption_key]§!"
 
  South_Zone_Tourism_Mission_Checker:0 "tourism mission"
@@ -138,73 +177,22 @@
  South_Zone_Investiture_3:0 "support helicopter development"
  
  South_Zone_Investiture_4:0 "Süd Decision 4"
+
  South_Zone_Investiture_5:0 "Süd Decision 5"
+
  South_Zone_Investiture_6:0 "Süd Decision 6"
+
  South_Zone_Investiture_7:0 "Süd Decision 7"
+
  South_Zone_Investiture_8:0 "Süd Decision 8"
+
  South_Zone_Investiture_9:0 "Süd Decision 9"
+
  South_Zone_Investiture_10:0 "Süd Decision 10"
+
  South_Zone_Investiture_11:0 "Süd Decision 11"
+
  South_Zone_Investiture_12:0 "Süd Decision 12"
-
- ####
-
-
- YAN_VOC_Mandate_Development_Decisions:0 "Mandate Story Decisions todo"
- YAN_VOC_Mandate_Development_Decisions_desc:0 "todo"
-
- VOC_Mandate_Backstory_1:0 "decision category disable"
- VOC_Mandate_Backstory_2:0 "descision 2"
- VOC_Mandate_Backstory_3:0 "backstory decision 3"
- VOC_Mandate_Backstory_4:0 "backstory decision 4"
- VOC_Mandate_Backstory_5:0 "backstory decision 5"
- VOC_Mandate_Backstory_6:0 "backstory decision 6"
- VOC_Mandate_Backstory_7:0 "backstory decision 7"
- VOC_Mandate_Backstory_8:0 "backstory decision 8"
-
-
- ### FZS Crisis Decisions
-
- FZS_CW_Decisions:0 "The Beakavian Emergency"
- FZS_CW_Decisions_desc:0 "To the West of Beakavia, the ungrateful §OZebrikaangriffs§! have declared the Governance of Jan Hoorst to be illegitimate, citing corruption, greed and all other nonsense that comes from such disorganized dullards. \n\nIn order for us to §GRestore Order, Authority & Achieve our future Prospects..§! we must utilize all of our '§RAssets§!' to our advantage.\n\nSome methods may prove... §RControversial§!, but Businessgriffs are quick to forget when there's §GProfit to be Made!§!\n\n\nThe §OZebrikaaners§! Current Strength: §R[?ROOT.FZS_Strength_Meter]§!\n\nGetting their Strength to §R0§! will end the Crisis and §CRestore Zebridischer Control Over the Zebrides!§!\n\nHover over the §gRound Crisis Mission§! for details on how to end the §REmergency§!."
-
- FZS_Strength_Check:0 "Round Duration"
- FZS_Strength_Check.desc:0 "If we have already invested this round, the §OZebrikaaners§! will lose §R1§! §CRevolt Strength.§! \n\nIf we fail to invest in the round, the §OZebrikaaners§! will gain §R1§! §CRevolt Strength§!."
-
- FZS_CW_Strength_Increase:0 "Launch a Propaganda Campaign!"
- FZS_CW_Strength_Increase.desc:0 ""
-
- FZS_CW_Storm_Kingdom:0 "Call in a Favour from §CIkvus Hailstorm§!."
-
- FZS_CW_Saddle_Arabia:0 "Call in a Favour from §OEmir Faisal§!."
-
- FZS_CW_Chisimbi:0 "Call in a Favour from the §0Chisimbi Council§!."
-
- FZS_CW_South_Zone:0 "Request Help from §6Mexikstadt und Boreasgrotte!§!"
-
- FZS_CW_Use_Navy_Decision_1:0 "Reinforce the §GNacre Gate§!."
-
- FZS_CW_Use_Navy_Decision_2:0 "Perform a Naval Bombardment of §RReigershaven!§!"
-
- FZS_CW_Manpower_Decision:0 "Weapons for the Frontline Griffs."
-
- FZS_CW_Airforce_Decision:0 "Disrupt §OZebrikaaner§! Supply Lines!"
-
- FZS_CW_Bribe_Kirchau:0 "An Offer Admiral Zehida §Rcannot refuse.§!"
-
- FZS_CW_Incite_Natives:0 "Promise Yaneoan Autonomy!"
-
- FZS_CW_Consequences_tt:0 "§RTaking this action will have future consequences.§!"
-
- Zebrikaaners_CW_Increase_Strength_tt:0 "The §GNext Phase§! of the Revolt will occur!"
-
- Zebrikaaners_CW_Decrease_Strength_tt:0 "The §GNext Phase§! of the Revolt will occur!"
-
- Zebrikaaner_Variable_tt:0 "§GSelecting this Mission§! will reduce the §RZebrikaaner Revolt's Strength§! by §G1§!.\n\n§GFailing to pay the upkeep§! for our Brave frontline Griffs will result in the §RZebrikaaner Revolts Strength§! by §R1§!."
- 
- FZS_CW_Round_Explainer_tt:0 "Available if we have yet to take other §COpportunities§! this round."
-
- FZS_CW_Check_Explainer_tt:0 "Every 30 days a new Round will begin."
 
  ### Cubanacan Crisis Decisions
 
@@ -257,3 +245,5 @@
  YAN_Debug_Decisions:0 "Debug Decisions"
  YAN_Debug_Decisions_desc:0 "Debug Decisions - All Variables\n\nIkvus_CW_Happiness - §R[?ROOT.Ikvus_CW_Happiness]§!\n\nFaisal_CW_Happiness - §R[?ROOT.Faisal_CW_Happiness]§!\n\nPrince_CW_Happiness - §R[?ROOT.Prince.CW.Happiness]§!\n\n\nCuban Actions - §R[?ROOT.Cuban_Actions]§!\n\nCuban Anger - §R[Cuban_Angry_key]§!\n\n\nFrei Zebrikaan State Strength Meter - §R[?ROOT.FZS_Strength_Meter]§!\n\n\nScripted loc keys\n§C[SA_CW_LW_Stashes_key]§! Light Weapon stash , §C[SA_CW_HW_Stashes_key]§! Heavy Weapon artillery stash §C[SA_CW_LV_Stashes_key]§! light armoured vehicles\n\n[§LROOT.South_Zone_Tourism_Crisis]§! Tourism Check\n\n§L[ROOT.South_Zone_Merc_Strength_Crisis]§! - merc strength check\n\n§L[SZ_Zebra_Strength_key]§! zebra tribe strength\n\n§L[GET.South_Zone_Crisis_Air_Supply]§! air supply check\n\n§L[GET.South_Zone_Helicopter_Investment]§! - Helicopter Investment\n\nmerc strength dynamic - [SZ_Merc_Strength_key]\n\nzeeb strength dynamic - [SZ_Zebra_Strength_key]\n\nHeli investment dynamic - [?ROOT.South_Zone_Heli_Progress]\n\nAir supply dynamic - [?ROOT.SZ_Air_Supply_key]\n\n\n[SZ_Corruption_key] - corruption variable"
  
+ #####
+

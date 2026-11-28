@@ -1,6 +1,9 @@
+#### CATEGORY FINISHED - LOCALIZATION NOT FINISHED ####
+
+
 Chisimbi_Crisis_Investment_Decisions = {
 	# TAG - GFS - Mukoza Taredna
-	Chisimbi_Griff_Influence_Mission = {
+	Chisimbi_Auldergriff_Influence_Mission = {
 		# activated after both factions have been met. reactives itself
 		icon = generic_civil_war
 		allowed = {
@@ -10,7 +13,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 		selectable_mission = no
 		timeout_effect = {
 			hidden_effect = {
-				activate_mission = Chisimbi_Griff_Influence_Mission
+				activate_mission = Chisimbi_Auldergriff_Influence_Mission
 				IF = {
 					limit = {
 						check_variable = {
@@ -58,7 +61,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 			}
 		}
 	}
-	Chisimbi_Crisis_0 = {
+	Chisimbi_Crisis_Intel_Decision = {
 		# Intelligence Report on Chisimbi
 		icon = generic_civil_war
 		cost = 0
@@ -91,7 +94,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 			}
 		}
 	}
-	Chisimbi_Crisis_1 = {
+	Chisimbi_Crisis_Meet_Zebra_Princes = {
 		# Meeting with Principality Directorate
 		icon = generic_civil_war
 		cost = 0
@@ -142,7 +145,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 			}
 		}
 	}
-	Chisimbi_Crisis_3 = {
+	Chisimbi_Crisis_Volunteers_Decision = {
 		# volunteer decision
 		icon = generic_civil_war
 		cost = 1
@@ -153,10 +156,13 @@ Chisimbi_Crisis_Investment_Decisions = {
 			has_country_flag = GFS_Prince_Met_Flag
 		}
 		available = {
-			custom_trigger_tooltip = {
-				tooltip = Have_Met_Griffons_And_Prince_Regent_tt
-				AND = {
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
 					has_country_flag = GFS_Prince_Met_Flag
+				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
 					has_country_flag = GFS_Griffons_Met_Flag
 				}
 			}
@@ -172,7 +178,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 			}
 		}
 	}
-	Chisimbi_Crisis_4 = {
+	Chisimbi_Rifles_For_Auldergriffs_Decision = {
 		# rifles for influence to the griffs
 		icon = generic_civil_war
 		cost = 1
@@ -183,14 +189,14 @@ Chisimbi_Crisis_Investment_Decisions = {
 			has_country_flag = GFS_Prince_Met_Flag
 		}
 		available = {
-			custom_trigger_tooltip = {
-				tooltip = Have_Met_Griffons_And_Prince_Regent_tt
-				AND = {
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
 					has_country_flag = GFS_Prince_Met_Flag
+				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
 					has_country_flag = GFS_Griffons_Met_Flag
-					NOT = {
-						has_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
-					}
 				}
 			}
 			YAN = {
@@ -227,7 +233,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 			}
 		}
 	}
-	Chisimbi_Crisis_45 = {
+	Chisimbi_Rifles_For_Zaru_Clans_Decision = {
 		# rifles for influence to the imba zaru
 		icon = generic_civil_war
 		cost = 1
@@ -235,16 +241,23 @@ Chisimbi_Crisis_Investment_Decisions = {
 			original_tag = YAN
 		}
 		visible = {
-			has_country_flag = GFS_Prince_Met_Flag
+			AND = {
+				has_country_flag = GFS_Prince_Met_Flag
+				has_country_flag = GFS_Griffons_Met_Flag
+			}
+			NOT = {
+						has_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
+					}
 		}
 		available = {
-			custom_trigger_tooltip = {
-				tooltip = Have_Met_Griffons_And_Prince_Regent_tt
 				AND = {
-					has_country_flag = GFS_Prince_Met_Flag
-					has_country_flag = GFS_Griffons_Met_Flag
-					NOT = {
-						has_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
+					custom_trigger_tooltip = {
+						tooltip = Have_Met_Chisimbi_Zebras_Flag
+						has_country_flag = GFS_Prince_Met_Flag
+					}
+					custom_trigger_tooltip = {
+						tooltip = Have_Met_Auldergriffs_tt
+						has_country_flag = GFS_Griffons_Met_Flag
 					}
 				}
 				YAN = {
@@ -252,7 +265,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 						infantry_equipment > 999
 					}
 				}
-			}
+			
 		}
 		days_re_enable = 21
 		complete_effect = {
@@ -282,7 +295,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 			}
 		}
 	}
-	Chisimbi_Crisis_5 = {
+	Chisimbi_Crisis_Air_Volunteers_Decision = {
 		# air volunteers for chisimbi
 		icon = generic_civil_war
 		cost = 1
@@ -290,16 +303,22 @@ Chisimbi_Crisis_Investment_Decisions = {
 			original_tag = YAN
 		}
 		visible = {
-			has_country_flag = GFS_Prince_Met_Flag
-		}
-		available = {
-			custom_trigger_tooltip = {
-				tooltip = Have_Met_Griffons_And_Prince_Regent_tt
-				AND = {
+			AND = {
 					has_country_flag = GFS_Prince_Met_Flag
 					has_country_flag = GFS_Griffons_Met_Flag
 				}
-			}
+		}
+		available = {
+			AND = {
+					custom_trigger_tooltip = {
+						tooltip = Have_Met_Chisimbi_Zebras_Flag
+						has_country_flag = GFS_Prince_Met_Flag
+					}
+					custom_trigger_tooltip = {
+						tooltip = Have_Met_Auldergriffs_tt
+						has_country_flag = GFS_Griffons_Met_Flag
+					}
+				}
 		}
 		days_remove = 75
 		days_re_enable = 75
@@ -384,7 +403,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 		}
 	}
 	# # # # # ZEBLU MISSIONS # # # # #
-	Chisimbi_Crisis_6 = {
+	Chisimbi_Incite_The_Zeblu_Decision = {
 		# incite the zeblu? - tag is ZLU.
 		icon = generic_civil_war
 		cost = 1
@@ -392,7 +411,16 @@ Chisimbi_Crisis_Investment_Decisions = {
 			original_tag = YAN
 		}
 		visible = {
-			has_country_flag = GFS_Prince_Met_Flag
+			AND = {
+					custom_trigger_tooltip = {
+						tooltip = Have_Met_Chisimbi_Zebras_Flag
+						has_country_flag = GFS_Prince_Met_Flag
+					}
+					custom_trigger_tooltip = {
+						tooltip = Have_Met_Auldergriffs_tt
+						has_country_flag = GFS_Griffons_Met_Flag
+					}
+				}
 			NOT = {
 				has_country_flag = Zeblu_Incite_Begin_YAN
 			}
@@ -401,19 +429,16 @@ Chisimbi_Crisis_Investment_Decisions = {
 			}
 		}
 		available = {
-			custom_trigger_tooltip = {
-				tooltip = Have_Met_Griffons_And_Prince_Regent_tt
-				AND = {
-					has_country_flag = GFS_Prince_Met_Flag
-					has_country_flag = GFS_Griffons_Met_Flag
+			AND = {
+					custom_trigger_tooltip = {
+						tooltip = Have_Met_Chisimbi_Zebras_Flag
+						has_country_flag = GFS_Prince_Met_Flag
+					}
+					custom_trigger_tooltip = {
+						tooltip = Have_Met_Auldergriffs_tt
+						has_country_flag = GFS_Griffons_Met_Flag
+					}
 				}
-			}
-			has_intelligence_agency = yes
-			network_strength = {
-				target = ZLU
-				state = 1132
-				value > 10
-			}
 			NOT = {
 				has_idea = YAN_Funding_Giraffes_Revolt
 				has_idea = YAN_Joint_Mil_Ops_GIF
@@ -684,7 +709,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 		}
 	}
 	# # # # # END OF ZEBLU MISSIONS # # # # #
-	Chisimbi_Crisis_66 = {
+	Chisimbi_Crisis_Force_Declare_On_the_North_Decision = {
 		# Force Imba Zaru to declare on nations in the North
 		icon = generic_civil_war
 		cost = 100
@@ -745,7 +770,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 		}
 	}
 	# # # # # GIF REVOLT DECISIONS # # # # #
-	Chisimbi_Crisis_7 = {
+	Chisimbi_Crisis_Revolt_GIF_Decision = {
 		# incite slave revolt in tanganiyka?
 		icon = generic_civil_war
 		cost = 1
@@ -754,7 +779,6 @@ Chisimbi_Crisis_Investment_Decisions = {
 		}
 		visible = {
 			AND = {
-				has_country_flag = GFS_Prince_Met_Flag
 				ROA = {
 					exists = no
 				}
@@ -769,7 +793,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 		}
 		available = {
 			custom_trigger_tooltip = {
-				tooltip = Have_Met_Griffons_And_Prince_Regent_tt
+				tooltip = Chisimbi_Happiness_Above_3_tt
 				AND = {
 					has_country_flag = GFS_Prince_Met_Flag
 					has_country_flag = GFS_Griffons_Met_Flag
@@ -777,10 +801,10 @@ Chisimbi_Crisis_Investment_Decisions = {
 						exists = no
 					}
 					check_variable = {
-						Griff_CW_Happiness > 3
+						Griff_CW_Happiness > 2
 					}
 					check_variable = {
-						Prince_CW_Happiness < 3
+						Prince_CW_Happiness > 2
 					}
 				}
 			}
@@ -923,7 +947,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 			}
 		}
 	}
-	Chisimbi_Crisis_8 = {
+	Chisimbi_Crisis_Copmplete_Category = {
 		# Complete category of Chisimbi
 		icon = generic_civil_war
 		cost = 0

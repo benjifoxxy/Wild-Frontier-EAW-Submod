@@ -1,6 +1,8 @@
+
+
 Saddle_Arabia_Investment_Decisions = {
 	# TAG - SDL - Grand Prince Faisal ibn Sai'del
-	saddle_arabia_keksimus_maximus_0 = {
+	Saddle_Arabia_Intelligence_Report_Decision = {
 		# intelligence report on faisal
 		icon = generic_civil_war
 		cost = 0
@@ -31,7 +33,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_1 = {
+	Saddle_Arabia_Meet_Faisal_Decision = {
 		# Meeting with Faisal
 		icon = generic_civil_war
 		cost = 0
@@ -76,7 +78,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 	}
-	saddle_arabia_keksimus_maximus_2 = {
+	Saddle_Arabia_Establish_HQ_Decision = {
 		# Headquarters in Saddle Arabia event chain
 		icon = generic_civil_war
 		cost = 0
