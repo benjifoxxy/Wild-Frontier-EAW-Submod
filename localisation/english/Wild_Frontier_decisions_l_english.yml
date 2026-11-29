@@ -75,6 +75,70 @@
 
  Chisimbi_Crisis_Copmplete_Category:0 "complete chisimbi category todo"
 
+  #### South Zone Decision Category Localisation
+
+ South_Zone_Decision_Map_Area_tt:0 "Click to jump to §7Mexikstadt§!"
+
+ South_Zone_Investment_Decisions:0 "Saving the Investment Zone"
+
+ South_Zone_Investment_Decisions_desc:0 "todo saving investment zone\n\n\nvariables below\n\n§L[SZ_Tourism_Safety_key]§! Tourism Check\n\n§L[SZ_Merc_Strength_key]§! - merc strength check\n\n§L[SZ_Zebra_Strength_key]§! zebra tribe strength\n\n§L[SZ_Air_Supply_key]§! air supply check\n\n§L[SZ_Heli_P_key]§! - Helicopter Investment\n\ncorruption check §L[SZ_Corruption_key]§!"
+
+ South_Zone_Tourism_Mission_Checker:0 "tourism mission"
+ South_Zone_Investiture_Mission_1_desc:0 "todo"
+ Tourism_Power_Check_1_tt:0 "Tourism_Power_Check_1_tt todo"
+
+ Tourism_Bonus_Explainer:0 "Tourism_Bonus_Explainer todo"
+
+ South_Zone_Tourism_Locked_At_5:0 "South_Zone_Tourism_Locked_At_5 todo"
+ South_Zone_Tourism_Locked_At_5_Effect_1_tt:0 "South_Zone_Tourism_Locked_At_5_Effect_1_tt todo"
+
+ South_Zone_Merc_Strength_Check_Mission:0 "South_Zone_Merc_Strength_Check_Mission todo loc"
+ South_Zone_Merc_Strength_Check_Mission_desc:0 "South_Zone_Merc_Strength_Check_Mission todo"
+ Merc_Power_Check_2_tt:0 "Merc_Power_Check_2_tt todo"
+
+ South_Zone_Zebra_Tribal_Power_Mission:0 "zebra tribal power strength todo"
+ South_Zone_Zebra_Tribal_Power_Mission_desc:0 "South_Zone_Zebra_Tribal_Power_Mission todo"
+ Zebra_Tribal_Power_Check_3_tt:0 " Zebra_Tribal_Power_Check_3_tt todo"
+
+ South_Zone_Air_Supply_Check_Mission:0 "maintain air supply"
+ South_Zone_Air_Supply_Check_Mission_desc:0 "todo"
+
+ South_Zone_Intel_Report_Decision:0 "intelligence report south zone"
+ South_Zone_Intel_Report_Decision_desc:0 "todo"
+ Intelligence_Report_Sud_Zebrika:0 "Intelligence_Report_Sud_Zebrika todo"
+
+ South_Zone_Situation_Ground_Events_Decision:0 "situation on the ground event chain"
+
+ South_Zone_Invest_Boreasgrotte:0 "South_Zone_Invest_Boreasgrotte todo"
+ South_Zone_Invest_Boreasgrotte_desc:0 "South_Zone_Invest_Boreasgrotte desc todo"
+ South_Zone_Invest_Boreasgrotte_custom_tt:0 "South_Zone_Invest_Boreasgrotte_custom_tt todo"
+
+ South_Zone_Sponsor_Heli_Development_Decision:0 "support helicopter development"
+ 
+ South_Zone_Sponsor_Industry_Decision:0 "South_Zone_Sponsor_Industry_Decision todo"
+ South_Zone_Decision_Invest_4_custom_cost_tt:0 "South_Zone_Decision_Invest_4_custom_cost_tt todo"
+ South_Zone_Sponsor_Industry_Decision_custom_trigger_tt:0 "South_Zone_Sponsor_Industry_Decision_custom_trigger_tt todo"
+ South_Zone_Sponsor_Industry_Available_tt:0 "South_Zone_Sponsor_Industry_Available_tt tt todoi"
+ UBE_Receives_Industry_tt:0 "ube received industry UBE_Receives_Industry_tt topdo"
+
+ South_Zone_Training_Mission:0 "South_Zone_Training_Mission todo"
+ South_Invest_5_Complete_2_tt:0 "South_Invest_5_Complete_2_tt todo"
+ South_Invest_5_Complete_tt:0 " South_Invest_5_Complete_tt todo"
+
+ South_Zone_Further_Tourist_Security_Decision:0 "South_Zone_Further_Tourist_Security_Decision todo"
+ South_Zone_6_Custom_Cost_tt:0 "South_Zone_6_Custom_Cost_tt todo"
+ South_Zone_6_trigger_tt:0 "South_Zone_6_trigger_tt todo"
+
+ South_Zone_Corruption_Check_Mission:0 "South_Zone_Corruption_Check_Mission todo"
+ Corruption_Mission_Check_Explainer_tt:0 "Corruption_Mission_Check_Explainer_tt todo"
+
+ South_Zone_Corruption_Begins_Decision:0 "South_Zone_Corruption_Begins_Decision todo"
+ South_Zone_Corruption_Begins_Decision_30_Days_tt:0 "South_Zone_Corruption_Begins_Decision_30_Days_tt todo"
+
+ South_Zone_Category_Complete:0 " South_Zone_Category_Complete todo"
+ Started_Sit_Ground_Zone_Corrupt_Corrupt_Chain_custom_tt:0 "Started_Sit_Ground_Zone_Corrupt_Corrupt_Chain_custom_tt todo"
+ Complete_SK_CW_Category_tt:0 "Complete_SK_CW_Category_tt todo"
+
  #### Storm Regency Intervention Decisions ####
 
  Storm_Kingdom_Map_Area_tt:0 "Click to jump to the §5Storm Isle§!"
@@ -82,42 +146,39 @@
  Storm_Kingdom_Investment_Decisions:0 "Intervention in the §5Rainband§!"
  Storm_Kingdom_Investment_Decisions_desc:0 "With the passing of the §RStorm King§! in his unfortunate folly, the seat of his Power, the Rainband - has collapsed into multiple Successor States of varying legitimacy.\n\nA Warlock, A confused Storm Creature, An armchair General relying on the good will of Zebras...\n\nAnd in the seat of Power, the §4Eye of the Storm§!, §5Ikvus Hailstorm§! sits atop the traditional throne and one of the most secure positions for our investments.\n\nIt is to our distinct advantage to keep him content so we may call in our Investments at a later date. §7Or perhaps, convene something greater; should we play our cards right.§!\n\n§5Ikvus Hailstorm's§! currently §G[Ikvus_Happiness_key]§!."
 
- StormKing_Decision_0:0 "Intelligence Report: §5Ikvus Hailstorm§!"
+ Stormking_Intelligence_Decision:0 "Intelligence Report: §5Ikvus Hailstorm§!"
 
  Ikvus_Intelligence_Report_tt:0 "The most valuable Weapon in any Conflict is §2Information§!.\n\nWe shall dispatch an agent to the Eye of the Storm to see just how the new '§4Storm King§!' operates under duress."
 
- StormKing_Decision_1:0 "An Audience with §4Ikvus§!"
- StormKing_Decision_1_desc:0 "We shall meet with the Southern Claimaint to the Storm Throne."
+ Stormking_Meeting_With_Ikvus_Decision:0 "An Audience with §4Ikvus§!"
+ Stormking_Meeting_With_Ikvus_Decision_desc:0 "We shall meet with the Southern Claimaint to the Storm Throne."
 
- StormKing_Decision_2:0 "Support §4Ikvus§!' claim with Weapons"
- StormKing_Decision_2_desc:0 "An Event will appear with options for different equipment to donate."
+ Stormking_Produce_Weapons_For_Ikvus_Decision:0 "Support §4Ikvus§!' claim with Weapons"
+ Stormking_Produce_Weapons_For_Ikvus_Decision_desc:0 "An Event will appear with options for different equipment to donate."
 
- StormKing_Decision_3:0 "An Economic Support Package"
+ Stormking_Loans_To_The_Regency_Decision:0 "An Economic Support Package"
  Loans_To_The_Regency_tt:0 "We must have at least a relationship of §G2§! to take this decision.\n\nWe will be able to retake this decision once every 180 days."
  Loans_To_The_Regency_2_tt:0 "Upon expiration of the Idea, we will receive an event confirming our donation."
 
- StormKing_Decision_4:0 "Increase our Military Presence within the Regency"
+ Stormking_Volunteer_Decision:0 "Increase our Military Presence within the Regency"
  Havent_Sent_Volunteers_To_Regent_CW_tt:0 "This decision will add §G2§! to §4Ikvus'§! happiness."
 
- StormKing_Decision_5:0 "Provide §6Naval Support§! to §4Ikvus'§! troops"
+ Stormking_Naval_Gunfire_Support_Decision:0 "Provide §6Naval Support§! to §4Ikvus'§! troops"
  Naval_Bombardment_STM_CW_tt:0 "We must have 2 Battleships stations in a Port of the Storm Regent. This is valid for the Storm Isle and the Island of Comareos."
 
- StormKing_Decision_6:0 "Provide Logistics Support to the Frontline Troops"
+ Stormking_Logistics_Support_Decision:0 "Provide Logistics Support to the Frontline Troops"
 
- StormKing_Decision_7:0 "§4Ikvus§! Pride Worldwide!"
+ Stormking_Plushies_Decision:0 "Sell Ikvus Plushies?"
+ Stormking_Plushies_Decision_desc:0 "§4Ikvus§! Pride Worldwide!"
 
- StormKing_Decision_8:0 "Encourage Investment in the Rainband"
- We_Have_Not_Increased_War_Participation_Yet_tt:0 "We must have an active volunteer force sent to the Storm egency.\n\n§RThis decision can only be taken once.§!"
+ Stormking_Encourage_Rainband_Investment:0 "Encourage Investment in the Rainband"
+ We_Have_Not_Increased_War_Participation_Yet_tt:0 "We Must Have an Active Volunteer Force Sent to The Storm Regency.\n\n§RThis decision can only be taken once.§!"
 
- StormKing_Decision_9:0 "Celebrate our Victory!"
+ Stormking_Claim_Crown_Category_Complete_Decision:0 "Celebrate our Victory!"
+ Stormking_Claim_Crown_Category_Complete_Decision_desc:0 "This decision will remove the entire category."
  
  YAN_Ikvus_Claimed_Storm_King_tt:0 "This decision will become available once §4Ikvus§! has claimed the §3Storm Crown§!."
  Complete_SK_CW_Category_tt:0 "§7Completing this Category will open up Greater Opportunities§!"
- 
-
- StormKing_Decision_10:0 "Stormland Decision 10" #unused
- StormKing_Decision_11:0 "Stormland Decision 11" #unused
- StormKing_Decision_12:0 "Stormland Decision 12" #unused
 
  ##### Arabia Investment Decisions
 
@@ -169,53 +230,6 @@
 
  Complete_SK_CW_Category_tt:0 "The Saddle Arabian Category will disappear and Faisal will be in our debt."
 
- #### South Zone Decision Category Localisation
-
- South_Zone_Decision_Map_Area_tt:0 "Click to jump to §7Mexikstadt§!"
-
- South_Zone_Investment_Decisions:0 "Saving the Investment Zone"
-
- South_Zone_Investment_Decisions_desc:0 "todo saving investment zone\n\n\nvariables below\n\n§L[SZ_Tourism_Safety_key]§! Tourism Check\n\n§L[SZ_Merc_Strength_key]§! - merc strength check\n\n§L[SZ_Zebra_Strength_key]§! zebra tribe strength\n\n§L[SZ_Air_Supply_key]§! air supply check\n\n§L[SZ_Heli_P_key]§! - Helicopter Investment\n\ncorruption check §L[SZ_Corruption_key]§!"
-
- South_Zone_Tourism_Mission_Checker:0 "tourism mission"
- South_Zone_Investiture_Mission_1_desc:0 "todo"
-
- South_Zone_Investiture_Mission_2:0 "merc company strength check"
- South_Zone_Investiture_Mission_2_desc:0 "todo"
-
- South_Zone_Investiture_Mission_3:0 "zebra tribal power strength"
- South_Zone_Investiture_Mission_3_desc:0 "todo"
-
- South_Zone_Investiture_Mission_4:0 "maintain air supply"
- South_Zone_Investiture_Mission_4_desc:0 "todo"
-
- South_Zone_Investiture_0:0 "intelligence report south zone"
- South_Zone_Investiture_0_desc:0 "todo"
-
- South_Zone_Investiture_1:0 "situation on the ground event chain"
-
- South_Zone_Investiture_2:0 "invest in boreasgrotte"
-
- South_Zone_Investiture_3:0 "support helicopter development"
- 
- South_Zone_Investiture_4:0 "Süd Decision 4"
-
- South_Zone_Investiture_5:0 "Süd Decision 5"
-
- South_Zone_Investiture_6:0 "Süd Decision 6"
-
- South_Zone_Investiture_7:0 "Süd Decision 7"
-
- South_Zone_Investiture_8:0 "Süd Decision 8"
-
- South_Zone_Investiture_9:0 "Süd Decision 9"
-
- South_Zone_Investiture_10:0 "Süd Decision 10"
-
- South_Zone_Investiture_11:0 "Süd Decision 11"
-
- South_Zone_Investiture_12:0 "Süd Decision 12"
-
  ### Cubanacan Crisis Decisions
 
  Cuban_Anger_Map_Area_tt:0 "Click to Jump to §1Cubanacan§!"
@@ -223,8 +237,8 @@
  Cubanacan_Anger_Decisions:0 "§1Cubanacan Fury!§!"
  Cubanacan_Anger_Decisions_desc:0 "Todo mission of Native co operation\n\nCurrent Cabanacan §RAnger§! is §7[Cuban_Angry_key]§!% out of a maximum of §7100%§!\n\nWe have currently taken §R[?ROOT.Cuban_Actions]§! Actions to appease them.\n\ntodo decision"
 
- Cubanacan_Anger_Mission:0 "Cubanacani §RAnger§! Increases!"
- Cubanacan_Anger_Mission_desc:0 "todo"
+ Cuban_Anger_Check_Mission:0 "Cubanacani §RAnger§! Increases!"
+ Cuban_Anger_Check_Mission_desc:0 "todo"
 
  Secure_Ceram:0 "Checking in with Ceram"
  Secure_Ceram_desc:0 "The Island of Ceram has always been considered loyal to it's Protectors in Beakavia... perhaps we should remind them of our continued friendship."
@@ -235,32 +249,27 @@
  Secure_Sambo:0 "Nacre Nuance"
  Secure_Sambo_desc:0 "The now subjugated Thalossacracy of Sambovato seems happy to take the opportunity to ignore our officials given the turbulent situation. Perhaps it's time to finally end the farce here and now."
  
- Cubanacan_Decision_1:0 "Economic Investment in Magua Ezantsi"
+ Cuban_Build_In_Cuban_Decision:0 "Economic Investment in Magua Ezantsi"
+ Cuban_Build_In_Cuban_Decision_tt:0 "We shall set to work investing in §1Cubanacan§!.\n\nThis decision has the following effects:\n\nAn equal chance to build either a §GCivilian Factory§!, a §GMilitary Factory§! or a §GLevel of Infrastructure§! in the state of §1Cubanacan§!.\n\nWe will also remove 10 §RAnger§! and receive 1 §RAction§!.\n\nThere is also a small chance of a §GMiracle§! where we will build all three at once for the price of one. And remove 20 §RAnger§! from the score and 3 §RActions§! taken.\n\n§GThis decision can be taken once every 120 days§!."
 
- Cubanacan_Decision_2:0 "Provide Food Security for the Cubanacani Zebras"
+ Cuban_Food_Aid_Decision:0 "Provide Food Security for the Cubanacani Zebras"
  
- Food_Aid_Cubans_tt:0 "This will give us 1 Action Completed and Reduce Cuban Anger by 10."
+ Cuban_Anger_Custom_1_tt:0 "This will give us 1 Action Completed and Reduce Cuban Anger by 10."
 
- Cubanacan_Decision_3:0 "Provide Relief to the Survivors of the Massacre"
+ Cuban_Reparations_Decision:0 "Provide Relief to the Survivors of the Massacre"
 
- Cubanacan_Decision_4:0 "Cash in a Favour from the §1Mataram§!"
+ Cuban_Call_In_Favour_From_Cleo_Decision:0 "Cash in a Favour from the §1Mataram§!"
+ We_Have_Cleo_Favour_tt:0 "We have gained favour with the §1Mataram§!, that we can utilize."
+ We_Will_Use_Cleo_Favour_tt:0 "We will gain §G4§! §RActions§! and remove §G30§! §RAnger§!."
 
- Cubanacan_Decision_5:0 "The §RMarien Incident§!"
+ Cuban_Marien_Incident_Decision:0 "The §RMarien Incident§!"
+ YAN_Cuban_Stage_False_Incident:0 "We have more than §G90§! §RAnger§! with the Cubanacan."
 
- Cubanacan_Decision_6:0 "Prepare a §GNew Compromise§!"
+ Cuban_Compromise_Complete_Category:0 "We shall work with Cleo to Establish a §GNew Compromise§!"
 
  YAN_Cubanacan_Compromise_Taken_10_Decisions_tt:0 "Taken at least §G10§! §RActions§! and §RAnger§! is less than §G5§!."
 
  YAN_Cubanacan_Compromise_Completed_tt:0 "A New Accord will be established with §1Mataram Cleo§!!"
-
- YAN_Cuban_Stage_False_Incident:0 "We have more than §G90§! §RAnger§! with the Cubanacan."
-
- We_Will_Use_Cleo_Favour_tt:0 "We will gain §G4§! §RActions§! and remove §G30§! §RAnger§!."
-
- We_Have_Cleo_Favour_tt:0 "We have gained favour with the §1Mataram§!, that we can utilize."
-
- Cuban_Decision_1_tt:0 "We shall set to work investing in §1Cubanacan§!.\n\nThis decision has the following effects:\n\nAn equal chance to build either a §GCivilian Factory§!, a §GMilitary Factory§! or a §GLevel of Infrastructure§! in the state of §1Cubanacan§!.\n\nWe will also remove 10 §RAnger§! and receive 1 §RAction§!.\n\nThere is also a small chance of a §GMiracle§! where we will build all three at once for the price of one. And remove 20 §RAnger§! from the score and 3 §RActions§! taken.\n\n§GThis decision can be taken once every 120 days§!."
-
 
  #### Debug Decisions ####
 

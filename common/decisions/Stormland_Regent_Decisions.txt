@@ -1,6 +1,14 @@
+
+####################################################################
+### --- CATEGORY CHECKLIST --- ###
+### Decisions Naming - [Y] ###
+### Decisions Coding - [Y] ###
+### Localization Keys - [Y] ###
+### Localization Final Pass - [N] ###
+####################################################################
 Storm_Kingdom_Investment_Decisions = {
 	# TAG - STM - Ikvus Hailstorm
-	StormKing_Decision_0 = {
+	Stormking_Intelligence_Decision = {
 		# Ikvus Intelligence Report
 		icon = generic_civil_war
 		cost = 0
@@ -21,7 +29,7 @@ Storm_Kingdom_Investment_Decisions = {
 		visible = {
 			has_dlc = "La Resistance"
 		}
-		complete_effect = {
+		remove_effect = {
 			custom_effect_tooltip = Ikvus_Intelligence_Report_tt
 			hidden_effect = {
 				country_event = {
@@ -30,7 +38,7 @@ Storm_Kingdom_Investment_Decisions = {
 			}
 		}
 	}
-	StormKing_Decision_1 = {
+	Stormking_Meeting_With_Ikvus_Decision = {
 		# Meeting with Ikvus
 		icon = generic_civil_war
 		cost = 0
@@ -40,8 +48,8 @@ Storm_Kingdom_Investment_Decisions = {
 		days_remove = 7
 		days_re_enable = 19000
 		fire_only_once = yes
-		complete_effect = {
-			set_country_flag = SK_Decision_Met_Ikvus
+		remove_effect = {
+			
 			country_event = {
 				id = storm_chud.1
 			}
@@ -55,6 +63,7 @@ Storm_Kingdom_Investment_Decisions = {
 					var = Ikvus_CW_Happiness
 					value = 0
 				}
+				set_country_flag = SK_Decision_Met_Ikvus
 				STM = {
 					diplomatic_relation = {
 						country = YAN
@@ -65,7 +74,7 @@ Storm_Kingdom_Investment_Decisions = {
 			}
 		}
 	}
-	StormKing_Decision_2 = {
+	Stormking_Produce_Weapons_For_Ikvus_Decision = {
 		# Produce Weapons for Ikvus
 		icon = generic_civil_war
 		cost = 0
@@ -76,7 +85,7 @@ Storm_Kingdom_Investment_Decisions = {
 			has_country_flag = SK_Decision_Met_Ikvus
 		}
 	}
-	StormKing_Decision_3 = {
+	Stormking_Loans_To_The_Regency_Decision = {
 		# loans to the regency
 		icon = generic_civil_war
 		cost = 0
@@ -111,7 +120,7 @@ Storm_Kingdom_Investment_Decisions = {
 			}
 		}
 	}
-	StormKing_Decision_4 = {
+	Stormking_Volunteer_Decision = {
 		# volunteer idea, gives bonuses
 		icon = generic_civil_war
 		cost = 1
@@ -151,7 +160,7 @@ Storm_Kingdom_Investment_Decisions = {
 			}
 		}
 	}
-	StormKing_Decision_5 = {
+	Stormking_Naval_Gunfire_Support_Decision = {
 		# naval gunfire support
 		icon = generic_civil_war
 		cost = 1
@@ -161,7 +170,7 @@ Storm_Kingdom_Investment_Decisions = {
 		visible = {
 			has_country_flag = SK_Decision_Met_Ikvus
 		}
-		days_remove = 5
+		days_remove = 7
 		days_re_enable = 700
 		available = {
 			custom_trigger_tooltip = {
@@ -206,10 +215,10 @@ Storm_Kingdom_Investment_Decisions = {
 			}
 		}
 	}
-	StormKing_Decision_6 = {
+	Stormking_Logistics_Support_Decision = {
 		# logistics support
 		icon = generic_civil_war
-		cost = 1
+		cost = 0
 		allowed = {
 			original_tag = YAN
 		}
@@ -231,7 +240,7 @@ Storm_Kingdom_Investment_Decisions = {
 			}
 		}
 	}
-	StormKing_Decision_7 = {
+	Stormking_Plushies_Decision = {
 		# foreign sales of ikvus plushies!
 		icon = generic_civil_war
 		cost = 1
@@ -241,7 +250,7 @@ Storm_Kingdom_Investment_Decisions = {
 		visible = {
 			has_country_flag = SK_Decision_Met_Ikvus
 		}
-		days_remove = 21
+		days_remove = 35
 		available = {
 			STM = {
 				has_completed_focus = STM_propaganda_plushies
@@ -267,10 +276,10 @@ Storm_Kingdom_Investment_Decisions = {
 			}
 		}
 	}
-	StormKing_Decision_8 = {
+	Stormking_Encourage_Rainband_Investment = {
 		# Encourage Investment in the Rainband
 		icon = generic_civil_war
-		cost = 1
+		cost = 0
 		allowed = {
 			original_tag = YAN
 		}
@@ -316,7 +325,7 @@ Storm_Kingdom_Investment_Decisions = {
 			}
 		}
 	}
-	StormKing_Decision_9 = {
+	Stormking_Claim_Crown_Category_Complete_Decision = {
 		# Complete the category
 		icon = generic_civil_war
 		cost = 1

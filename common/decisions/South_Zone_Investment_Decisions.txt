@@ -1,7 +1,14 @@
+####################################################################
+### --- CATEGORY CHECKLIST --- ###
+### Decisions Naming - [Y] ###
+### Decisions Coding - [Maybe?] ###
+### Localization Keys - [Y] ###
+### Localization Final Pass - [N] ###
+####################################################################
+
 South_Zone_Investment_Decisions = {
 	# TAG - UBE -
 	South_Zone_Tourism_Mission_Checker = {
-		# South Zone Tourism Mission - TODO REMAKE THI WITH DYNAMIC VARIABLES
 		days_mission_timeout = 90
 		allowed = {
 			original_tag = YAN
@@ -9,6 +16,7 @@ South_Zone_Investment_Decisions = {
 		available = {
 			always = no
 		}
+		priority = 1000
 		activation = {
 			always = no
 		}
@@ -172,7 +180,7 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Investiture_Mission_2 = {
+	South_Zone_Merc_Strength_Check_Mission = {
 		# mercenary company strength
 		days_mission_timeout = 30
 		allowed = {
@@ -186,7 +194,7 @@ South_Zone_Investment_Decisions = {
 		}
 		timeout_effect = {
 			custom_effect_tooltip = Merc_Power_Check_2_tt
-			activate_mission = South_Zone_Investiture_Mission_2
+			activate_mission = South_Zone_Merc_Strength_Check_Mission
 			hidden_effect = {
 				IF = {
 					limit = {
@@ -216,7 +224,7 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Investiture_Mission_3 = {
+	South_Zone_Zebra_Tribal_Power_Mission = {
 		# Zebra tribal power mission
 		days_mission_timeout = 30
 		allowed = {
@@ -230,7 +238,7 @@ South_Zone_Investment_Decisions = {
 		}
 		timeout_effect = {
 			custom_effect_tooltip = Zebra_Tribal_Power_Check_3_tt
-			activate_mission = South_Zone_Investiture_Mission_3
+			activate_mission = South_Zone_Zebra_Tribal_Power_Mission
 			hidden_effect = {
 				IF = {
 					limit = {
@@ -262,7 +270,7 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Investiture_Mission_4 = {
+	South_Zone_Air_Supply_Check_Mission = {
 		# Air Supply must maintain
 		days_mission_timeout = 180
 		allowed = {
@@ -274,16 +282,19 @@ South_Zone_Investment_Decisions = {
 		activation = {
 			always = no
 		}
+		selectable_mission = no
 		timeout_effect = {
-			activate_mission = South_Zone_Investiture_Mission_4
+			activate_mission = South_Zone_Air_Supply_Check_Mission
 		}
 	}
-	South_Zone_Investiture_0 = {
+	South_Zone_Intel_Report_Decision = {
 		#intelligence report on the south investment zone
 		icon = generic_civil_war
 		cost = 0
 		allowed = {
+			is_ai = no
 			original_tag = YAN
+			has_dlc = "La Resistance"
 		}
 		fire_only_once = yes
 		available = {
@@ -310,18 +321,18 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Investiture_1 = {
+	South_Zone_Situation_Ground_Events_Decision = {
 		# Situation on the Ground introductory event
 		icon = generic_civil_war
 		cost = 0
 		allowed = {
 			original_tag = YAN
 		}
+		days_remove = 5
 		fire_only_once = yes
-		complete_effect = {
+		remove_effect = {
 			country_event = {
 					id = South_Zone_Crisis.3
-					days = 1
 				}
 			hidden_effect = {
 				
@@ -339,7 +350,7 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Investiture_2 = {
+	South_Zone_Invest_Boreasgrotte = {
 		# Investment in Boreasgrotte state - 1139
 		icon = generic_civil_war
 		cost = 1
@@ -352,7 +363,7 @@ South_Zone_Investment_Decisions = {
 		days_remove = 30
 		days_re_enable = 30
 		remove_effect = {
-			custom_effect_tooltip = South_Zone_Investiture_2_custom_tt
+			custom_effect_tooltip = South_Zone_Invest_Boreasgrotte_custom_tt
 			hidden_effect = {
 				add_timed_idea = {
 					idea = YAN_South_Zone_Invest_Boreasgrotte
@@ -361,7 +372,7 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Investiture_3 = {
+	South_Zone_Sponsor_Heli_Development_Decision = {
 		# Sponsor Helicopter Development
 		icon = generic_civil_war
 		cost = 1
@@ -434,7 +445,7 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Investiture_4 = {
+	South_Zone_Sponsor_Industry_Decision = {
 		# sponsor industry in the colony
 		icon = generic_civil_war
 		custom_cost_trigger = {
@@ -446,11 +457,15 @@ South_Zone_Investment_Decisions = {
 			original_tag = YAN
 		}
 		visible = {
-			has_country_flag = South_Zone_Situation_On_The_Ground_Completed
+			custom_trigger_tooltip = {
+				tooltip = South_Zone_Sponsor_Industry_Decision_custom_trigger_tt
+				has_country_flag = South_Zone_Situation_On_The_Ground_Completed
 			UBE = {
 				num_of_civilian_factories < 12
 				num_of_military_factories < 12
 			}
+			}
+			
 		}
 		available = {
 			custom_trigger_tooltip = {
@@ -537,7 +552,7 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Investiture_5 = {
+	South_Zone_Training_Mission = {
 		# joint training exercise
 		icon = generic_civil_war
 		cost = 1
@@ -548,11 +563,14 @@ South_Zone_Investment_Decisions = {
 			has_country_flag = South_Zone_Situation_On_The_Ground_Completed
 		}
 		available = {
-			has_army_experience < 299
-			has_air_experience < 299
+			AND = {
+				has_army_experience < 301
+			has_air_experience < 301
+			}
+			
 		}
 		days_remove = 150
-		days_re_enable = 250
+		days_re_enable = 150
 		fire_only_once = no
 		complete_effect = {
 			custom_effect_tooltip = South_Invest_5_Complete_2_tt
@@ -577,7 +595,7 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Investiture_6 = {
+	South_Zone_Further_Tourist_Security_Decision = {
 		# further security for tourism
 		icon = generic_civil_war
 		custom_cost_trigger = {
@@ -609,18 +627,18 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Buffer_2 = {
-		# purely localisation (bruh i cant remember why i added this)
-		icon = generic_civil_war
-		cost = 0
-		visible = {
-			has_active_mission = South_Zone_Corruption_Mission_1
-		}
-		available = {
-			always = no
-		}
-	}
-	South_Zone_Corruption_Mission_1 = {
+	#South_Zone_Buffer_2 = {
+	#	# purely localisation (bruh i cant remember why i added this)
+	#	icon = generic_civil_war
+	#	cost = 0
+	#	visible = {
+	#		has_active_mission = South_Zone_Corruption_Check_Mission
+	#	}
+	#	available = {
+	#		always = no
+	#	}
+	#}
+	South_Zone_Corruption_Check_Mission = {
 		# Corruption Mission Check
 		icon = generic_civil_war
 		cost = 0
@@ -639,7 +657,7 @@ South_Zone_Investment_Decisions = {
 		days_remove = 90
 		remove_effect = {
 			custom_effect_tooltip = Corruption_Mission_Check_Explainer_tt
-			activate_mission = South_Zone_Corruption_Mission_1
+			activate_mission = South_Zone_Corruption_Check_Mission
 			hidden_effect = {
 				IF = {
 					limit = {
@@ -695,7 +713,7 @@ South_Zone_Investment_Decisions = {
 			}
 		}
 	}
-	South_Zone_Investiture_7 = {
+	South_Zone_Corruption_Begins_Decision = {
 		# investigate corruption enabled variables and south_zone_corruption events
 		icon = generic_civil_war
 		cost = 1
@@ -711,28 +729,36 @@ South_Zone_Investment_Decisions = {
 				has_country_flag = South_Zone_Corruption_Chain_Completed
 			}
 		}
-		fire_only_once = yes
-		complete_effect = {
-			set_country_flag = South_Zone_Corruption_Chain_Started
+		days_re_enable = 94474
+		days_remove = 30
+		remove_effect = {
+			custom_effect_tooltip = South_Zone_Corruption_Begins_Decision_30_Days_tt
+			hidden_effect = {
+				set_country_flag = South_Zone_Corruption_Chain_Started
 			country_event = {
 				id = South_Zone_Crisis_Corruption.1
-				random_days = 30
 			}
+			}
+			
 		}
 	}
-	South_Zone_Investiture_11 = {
+	South_Zone_Category_Complete = {
 		# final decision to complete the category
 		icon = generic_civil_war
-		cost = 1
+		cost = 0
 		allowed = {
 			original_tag = YAN
 		}
 		visible = {
-			AND = {
+			custom_trigger_tooltip = {
+				tooltip = Started_Sit_Ground_Zone_Corrupt_Corrupt_Chain_custom_tt
+				AND = {
 				has_country_flag = South_Zone_Situation_On_The_Ground_Completed
 				has_country_flag = South_Zone_Corruption_Chain_Started
 				has_country_flag = South_Zone_Corruption_Chain_Completed
 			}
+			}
+			
 		}
 		fire_only_once = no
 		complete_effect = {

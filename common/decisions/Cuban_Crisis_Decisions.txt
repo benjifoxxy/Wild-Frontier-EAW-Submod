@@ -1,5 +1,14 @@
+####################################################################
+### --- CATEGORY CHECKLIST --- ###
+### Decisions Naming - [Y] ###
+### Decisions Coding - [Y] ###
+### Localization Keys - [Y] ###
+### Localization Final Pass - [N] ###
+####################################################################
+
 Cubanacan_Anger_Decisions = {
-	Cubanacan_Anger_Mission = {
+	### TAG IS PUL ###
+	Cuban_Anger_Check_Mission = {
 		icon = generic_civil_war
 		allowed = {
 			original_tag = YAN
@@ -22,17 +31,17 @@ Cubanacan_Anger_Decisions = {
 						}
 					}
 				}
-				activate_mission = Cubanacan_Anger_Mission
+				activate_mission = Cuban_Anger_Check_Mission
 			}
 		}
 	}
-	Cubanacan_Decision_1 = {
+	Cuban_Build_In_Cuban_Decision = {
 		# build in cubanacan
-		cost = 50
+		cost = 60
 		allowed = {
 			original_tag = YAN
 		}
-		days_remove = 21
+		days_remove = 25
 		days_re_enable = 120
 		visible = {
 			check_variable = {
@@ -42,8 +51,8 @@ Cubanacan_Anger_Decisions = {
 				Cuban_Anger > 50
 			}
 		}
-		complete_effect = {
-			custom_effect_tooltip = Cuban_Decision_1_tt
+		remove_effect = {
+			custom_effect_tooltip = Cuban_Build_In_Cuban_Decision_tt
 			hidden_effect = {
 				1160 = {
 					random_list = {
@@ -117,13 +126,13 @@ Cubanacan_Anger_Decisions = {
 			}
 		}
 	}
-	Cubanacan_Decision_2 = {
+	Cuban_Food_Aid_Decision = {
 		# provide food aid to cubanacan
 		cost = 25
 		allowed = {
 			original_tag = YAN
 		}
-		days_remove = 7
+		days_remove = 14
 		days_re_enable = 21
 		visible = {
 			check_variable = {
@@ -134,28 +143,30 @@ Cubanacan_Anger_Decisions = {
 			}
 		}
 		complete_effect = {
-			hidden_effect = {
-				subtract_from_variable = {
-					Cuban_Anger = 10
-				}
-				add_to_variable = {
-					Cuban_Actions = 1
-				}
-			}
-			custom_effect_tooltip = Food_Aid_Cubans_tt
 			add_timed_idea = {
 				idea = YAN_PUL_Food_Aid_Idea
 				days = 14
 			}
 		}
+		remove_effect = {
+			hidden_effect = {
+				subtract_from_variable = {
+					Cuban_Anger = 10
+				}
+				add_to_variable = {
+					Cuban_Actions = 1
+				}
+			}
+			custom_effect_tooltip = Cuban_Anger_Custom_1_tt
+		}
 	}
-	Cubanacan_Decision_3 = {
+	Cuban_Reparations_Decision = {
 		# reparations to the relatives families
 		cost = 25
 		allowed = {
 			original_tag = YAN
 		}
-		days_remove = 7
+		days_remove = 14
 		days_re_enable = 21
 		visible = {
 			check_variable = {
@@ -166,6 +177,12 @@ Cubanacan_Anger_Decisions = {
 			}
 		}
 		complete_effect = {
+			add_timed_idea = {
+				idea = YAN_PUL_Reparations_Idea
+				days = 14
+			}
+		}
+		remove_effect = {
 			hidden_effect = {
 				subtract_from_variable = {
 					Cuban_Anger = 10
@@ -174,14 +191,10 @@ Cubanacan_Anger_Decisions = {
 					Cuban_Actions = 1
 				}
 			}
-			custom_effect_tooltip = Food_Aid_Cubans_tt
-			add_timed_idea = {
-				idea = YAN_PUL_Reparations_Idea
-				days = 14
-			}
+			custom_effect_tooltip = Cuban_Anger_Custom_1_tt
 		}
 	}
-	Cubanacan_Decision_4 = {
+	Cuban_Call_In_Favour_From_Cleo_Decision = {
 		# Call in a favour from Cleo
 		cost = 0
 		allowed = {
@@ -201,7 +214,7 @@ Cubanacan_Anger_Decisions = {
 				}
 			}
 		}
-		complete_effect = {
+		remove_effect = {
 			custom_effect_tooltip = We_Will_Use_Cleo_Favour_tt
 			hidden_effect = {
 				clr_country_flag = Cleo_Favour_Available
@@ -215,7 +228,7 @@ Cubanacan_Anger_Decisions = {
 			}
 		}
 	}
-	Cubanacan_Decision_5 = {
+	Cuban_Marien_Incident_Decision = {
 		# false flag attack
 		cost = 0
 		allowed = {
@@ -246,13 +259,12 @@ Cubanacan_Anger_Decisions = {
 			}
 		}
 	}
-	Cubanacan_Decision_6 = {
+	Cuban_Compromise_Complete_Category = {
 		# Come to a new compromise (ends the chain)
-		cost = 50
+		cost = 0
 		allowed = {
 			original_tag = YAN
 		}
-		days_remove = 7
 		days_re_enable = 19000
 		visible = {
 			always = yes

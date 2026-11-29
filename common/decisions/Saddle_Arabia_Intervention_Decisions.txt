@@ -1,4 +1,10 @@
-
+####################################################################
+### --- CATEGORY CHECKLIST --- ###
+### Decisions Naming - [Y] ###
+### Decisions Coding - [Y] ###
+### Localization Keys - [Y] ###
+### Localization Final Pass - [N] ###
+####################################################################
 
 Saddle_Arabia_Investment_Decisions = {
 	# TAG - SDL - Grand Prince Faisal ibn Sai'del

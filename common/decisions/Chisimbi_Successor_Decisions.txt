@@ -1,5 +1,10 @@
-#### CATEGORY FINISHED - LOCALIZATION NOT FINISHED ####
-
+####################################################################
+### --- CATEGORY CHECKLIST --- ###
+### Decisions Naming - [Y] ###
+### Decisions Coding - [Y] ###
+### Localization Keys - [Y] ###
+### Localization Final Pass - [N] ###
+####################################################################
 
 Chisimbi_Crisis_Investment_Decisions = {
 	# TAG - GFS - Mukoza Taredna
