@@ -1,5 +1,4 @@
 add_namespace = YANterim
-
 country_event = {
 	id = YANterim.1
 	title = YANterim.1.t
@@ -16,6 +15,21 @@ country_event = {
 		custom_effect_tooltip = yanterim_option_1_effect_tt
 		hidden_effect = {
 			complete_focus = YAN_Interim_Start_Focus
+			clamp_variable = {
+				var = VOC_Left_Wing_Strength
+				min = 1
+				max = 6
+			}
+			clamp_variable = {
+				var = VOC_Centre_Wing_Strength
+				min = 1
+				max = 8
+			}
+			clamp_variable = {
+				var = VOC_Right_Wing_Strength
+				min = 1
+				max = 6
+			}
 		}
 	}
 }
