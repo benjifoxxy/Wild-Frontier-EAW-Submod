@@ -37,6 +37,10 @@ focus_tree = {
 		}
 		completion_reward = {
 			custom_effect_tooltip = southern_jewel_tt
+			country_event = {
+					id = z_emigres.1
+					random_days = 25
+				}
 		}
 		ai_will_do = {
 			factor = 1
@@ -106,11 +110,6 @@ focus_tree = {
 			hidden_effect = {
 				country_event = {
 					id = zebstart.9
-				}
-				country_event = {
-					id = z_emigres.1
-					days = 4
-					random_days = 6
 				}
 				country_event = {
 					id = zebstart.16

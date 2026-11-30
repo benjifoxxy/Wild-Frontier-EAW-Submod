@@ -150,10 +150,10 @@
 
  # # # # #
 
- voctroubles.12.t:0 "voc troubles 12 event todo"
- voctroubles.12.d:0 "voc troubles 12 event desc todo"
- voctroubles.12.a:0 "voc troubles option A civil war starts todo"
- voctroubles.12.b:0 "voc troubles option B available if south zone decision completed"
+ south_zone_civil_war.1.t:0 "voc troubles 12 event todo"
+ south_zone_civil_war.1.d:0 "voc troubles 12 event desc todo"
+ south_zone_civil_war.1.a:0 "voc troubles option A civil war starts todo"
+ south_zone_civil_war.1.b:0 "voc troubles option B available if south zone decision completed"
 
  # # # # #
 
@@ -748,9 +748,9 @@
 
  z_emigres.1.t:0 "todo z_emigres"
  z_emigres.1.d:0 "todo z_emigres"
- z_emigres.1.a:0 "todo z_emigres"
- z_emigres.1.b:0 "todo z_emigres"
- z_emigres.1.c:0 "todo z_emigres"
+ z_emigres.1.a:0 "griffons return home to griffonia todo"
+ z_emigres.1.b:0 "griffons return home to beakavia todo"
+ z_emigres.1.c:0 "griffons go to faisal saddle arabia todo"
 
  # # # # #
 

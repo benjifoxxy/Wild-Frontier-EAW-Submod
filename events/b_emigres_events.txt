@@ -27,7 +27,7 @@ country_event = {
 	}
 	option = {
 		# okay, the griffons will return to beakavia.
-		name = z_emigres.1.a
+		name = z_emigres.1.b
 		MTO = {
 			transfer_state = 873
 		}
@@ -50,7 +50,7 @@ country_event = {
 	}
 	option = {
 		# okay, the griffons should assist faisal.
-		name = z_emigres.1.a
+		name = z_emigres.1.c
 		MTO = {
 			transfer_state = 873
 		}

@@ -239,15 +239,6 @@
 
  Cuban_Anger_Check_Mission:0 "Cubanacani §RAnger§! Increases!"
  Cuban_Anger_Check_Mission_desc:0 "todo"
-
- Secure_Ceram:0 "Checking in with Ceram"
- Secure_Ceram_desc:0 "The Island of Ceram has always been considered loyal to it's Protectors in Beakavia... perhaps we should remind them of our continued friendship."
-
- Secure_Kirchau:0 "The Kirchau Question"
- Secure_Kirchau_desc:0 "The self-proclaimed Admiral of the Kirchau Governate has always been a crook wearing a uniform. If we are to remain in control of the situation, we should handle him quickly."
-
- Secure_Sambo:0 "Nacre Nuance"
- Secure_Sambo_desc:0 "The now subjugated Thalossacracy of Sambovato seems happy to take the opportunity to ignore our officials given the turbulent situation. Perhaps it's time to finally end the farce here and now."
  
  Cuban_Build_In_Cuban_Decision:0 "Economic Investment in Magua Ezantsi"
  Cuban_Build_In_Cuban_Decision_tt:0 "We shall set to work investing in §1Cubanacan§!.\n\nThis decision has the following effects:\n\nAn equal chance to build either a §GCivilian Factory§!, a §GMilitary Factory§! or a §GLevel of Infrastructure§! in the state of §1Cubanacan§!.\n\nWe will also remove 10 §RAnger§! and receive 1 §RAction§!.\n\nThere is also a small chance of a §GMiracle§! where we will build all three at once for the price of one. And remove 20 §RAnger§! from the score and 3 §RActions§! taken.\n\n§GThis decision can be taken once every 120 days§!."

@@ -358,7 +358,7 @@ country_event = {
 		mark_focus_tree_layout_dirty = yes
 		hidden_effect = {
 			country_event = {
-				id = voctroubles.12
+				id = south_zone_civil_war.1
 				days = 5
 			}
 		}

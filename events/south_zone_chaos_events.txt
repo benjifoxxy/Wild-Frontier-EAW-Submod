@@ -1,15 +1,15 @@
-add_namespace = voctroubles
+add_namespace = south_zone_civil_war
 country_event = {
-	id = voctroubles.12
-	title = voctroubles.12.t
-	desc = voctroubles.12.d
+	id = south_zone_civil_war.1
+	title = south_zone_civil_war.1.t
+	desc = south_zone_civil_war.1.d
 	picture = GFX_report_event_generic_sign_treaty1
 	is_triggered_only = yes
 	trigger = {
 		original_tag = YAN
 	}
 	option = {
-		name = voctroubles.12.a
+		name = south_zone_civil_war.1.a
 		ai_chance = {
 			factor = 1
 		}
@@ -173,7 +173,7 @@ country_event = {
 		}
 	}
 	option = {
-		name = voctroubles.12.b
+		name = south_zone_civil_war.1.b
 		ai_chance = {
 			factor = 1
 		}
