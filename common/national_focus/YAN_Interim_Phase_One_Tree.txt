@@ -1,0 +1,344 @@
+focus_tree = {
+	id = YAN_Interim_Phase_One_Tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = YAN
+		}
+	}
+	default = no
+	continuous_focus_position = {
+		x = 400
+		y = 1400
+	}
+	initial_show_position = {
+		x = 0
+		y = 1
+	}
+
+	# ============================================
+	# STARTING FOCUS
+	# ============================================
+	focus = {
+		id = YAN_Interim_Start_Focus
+		icon = GFX_goal_unknown
+		x = 0
+		y = 1
+		cost = 20
+		completion_reward = {
+			
+		}
+	}
+
+	# ============================================
+	# BRANCH STARTS
+	# ============================================
+	focus = {
+		id = YAN_Interim_Left_Start
+		icon = GFX_goal_unknown
+		x = -5
+		y = 2
+		cost = 3
+		prerequisite = { focus = YAN_Interim_Start_Focus }
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = YAN_Interim_Centre_Start
+		icon = GFX_goal_unknown
+		x = 0
+		y = 2
+		cost = 3
+		prerequisite = { focus = YAN_Interim_Start_Focus }
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = YAN_Interim_Right_Start
+		icon = GFX_goal_unknown
+		x = 5
+		y = 2
+		cost = 3
+		prerequisite = { focus = YAN_Interim_Start_Focus }
+		completion_reward = {
+			
+		}
+	}
+
+	# ============================================
+	# LEFT LEFT
+	# ============================================
+	focus = {
+		id = YAN_Interim_Left_Left_1
+		icon = GFX_goal_unknown
+		x = -6
+		y = 3
+		cost = 2
+		prerequisite = { focus = YAN_Interim_Left_Start }
+	}
+	focus = {
+		id = YAN_Interim_Left_Left_2
+		icon = GFX_goal_unknown
+		x = -6
+		y = 4
+		cost = 2
+		prerequisite = { focus = YAN_Interim_Left_Left_1 }
+	}
+	focus = {
+		id = YAN_Interim_Left_Left_3
+		icon = GFX_goal_unknown
+		x = -6
+		y = 5
+		cost = 2
+		prerequisite = { focus = YAN_Interim_Left_Left_2 }
+	}
+
+	# ============================================
+	# LEFT RIGHT
+	# ============================================
+	focus = {
+		id = YAN_Interim_Left_Right_1
+		icon = GFX_goal_unknown
+		x = -4
+		y = 3
+		cost = 2
+		prerequisite = { focus = YAN_Interim_Left_Start }
+	}
+	focus = {
+		id = YAN_Interim_Left_Right_2
+		icon = GFX_goal_unknown
+		x = -4
+		y = 4
+		cost = 2
+		prerequisite = { focus = YAN_Interim_Left_Right_1 }
+	}
+	focus = {
+		id = YAN_Interim_Left_Right_3
+		icon = GFX_goal_unknown
+		x = -4
+		y = 5
+		cost = 2
+		prerequisite = { focus = YAN_Interim_Left_Right_2 }
+	}
+
+	# ============================================
+	# CENTRE LEFT
+	# ============================================
+	focus = {
+		id = YAN_Interim_Centre_Left_1
+		icon = GFX_goal_unknown
+		x = -1
+		y = 3
+		cost = 2
+	}
+	focus = {
+		id = YAN_Interim_Centre_Left_2
+		icon = GFX_goal_unknown
+		x = -1
+		y = 4
+		cost = 2
+	}
+	focus = {
+		id = YAN_Interim_Centre_Left_3
+		icon = GFX_goal_unknown
+		x = -1
+		y = 5
+		cost = 2
+	}
+
+	# ============================================
+	# CENTRE RIGHT
+	# ============================================
+	focus = {
+		id = YAN_Interim_Centre_Right_1
+		icon = GFX_goal_unknown
+		x = 1
+		y = 3
+		cost = 2
+	}
+	focus = {
+		id = YAN_Interim_Centre_Right_2
+		icon = GFX_goal_unknown
+		x = 1
+		y = 4
+		cost = 2
+	}
+	focus = {
+		id = YAN_Interim_Centre_Right_3
+		icon = GFX_goal_unknown
+		x = 1
+		y = 5
+		cost = 2
+	}
+
+	# ============================================
+	# RIGHT LEFT
+	# ============================================
+	focus = {
+		id = YAN_Interim_Right_Left_1
+		icon = GFX_goal_unknown
+		x = 4
+		y = 3
+		cost = 2
+	}
+	focus = {
+		id = YAN_Interim_Right_Left_2
+		icon = GFX_goal_unknown
+		x = 4
+		y = 4
+		cost = 2
+	}
+	focus = {
+		id = YAN_Interim_Right_Left_3
+		icon = GFX_goal_unknown
+		x = 4
+		y = 5
+		cost = 2
+	}
+
+	# ============================================
+	# RIGHT RIGHT
+	# ============================================
+	focus = {
+		id = YAN_Interim_Right_Right_1
+		icon = GFX_goal_unknown
+		x = 6
+		y = 3
+		cost = 2
+	}
+	focus = {
+		id = YAN_Interim_Right_Right_2
+		icon = GFX_goal_unknown
+		x = 6
+		y = 4
+		cost = 2
+	}
+	focus = {
+		id = YAN_Interim_Right_Right_3
+		icon = GFX_goal_unknown
+		x = 6
+		y = 5
+		cost = 2
+	}
+
+	# ============================================
+	# branch finals
+	# ============================================
+	focus = {
+		id = YAN_Interim_Left_End
+		icon = GFX_goal_unknown
+		x = -5
+		y = 6
+		cost = 2
+		prerequisite = { focus = YAN_Interim_Left_Left_3 focus = YAN_Interim_Left_Right_3 }
+	}
+	focus = {
+		id = YAN_Interim_South_Zone_Loss
+		icon = GFX_goal_unknown
+		x = -2
+		y = 6
+		cost = 2
+		allow_branch = {
+			AND = {
+				has_completed_focus = YAN_Interim_Left_Right_1
+				has_completed_focus	= YAN_Interim_Centre_Left_1
+				has_completed_focus	= YAN_Interim_Centre_Right_1
+				has_completed_focus	= YAN_Interim_Right_Left_1
+			}
+			
+		}
+		available = {
+			NOT = {
+				OR = {
+					has_completed_focus = YAN_Interim_Left_End
+					has_completed_focus = YAN_Interim_Right_End
+				}				
+			}
+		}
+	}
+	focus = {
+		id = YAN_Interim_Right_End
+		icon = GFX_goal_unknown
+		x = 5
+		y = 6
+		cost = 2
+	}
+	# ===========================================
+	# Extra Endings Focuses
+	# ===========================================
+	focus = {
+		id = YAN_Interim_South_Zone_Win
+		icon = GFX_goal_unknown
+		x = 2
+		y = 6
+		cost = 2
+		allow_branch = {
+			AND = {
+				has_completed_focus = YAN_Interim_Left_Right_1
+				has_completed_focus	= YAN_Interim_Centre_Left_1
+				has_completed_focus	= YAN_Interim_Centre_Right_1
+				has_completed_focus	= YAN_Interim_Right_Left_1
+			}
+			
+		}
+		available = {
+			NOT = {
+				OR = {
+					has_completed_focus = YAN_Interim_Left_End
+					has_completed_focus = YAN_Interim_Right_End
+				}				
+			}
+		}
+	}
+	focus = {
+		id = YAN_Interim_South_Zone_And_Cuban_Review
+		icon = GFX_goal_unknown
+		x = 0
+		y = 8
+		cost = 2
+		allow_branch = {
+			AND = {
+				has_completed_focus = YAN_Interim_Left_Right_1
+				has_completed_focus	= YAN_Interim_Centre_Left_1
+				has_completed_focus	= YAN_Interim_Centre_Right_1
+				has_completed_focus	= YAN_Interim_Right_Left_1
+			}
+			
+		}
+		available = {
+			NOT = {
+				OR = {
+					has_completed_focus = YAN_Interim_Left_End
+					has_completed_focus = YAN_Interim_Right_End
+				}				
+			}
+		}
+	}
+	# ============================================
+	# Final focuses
+	# ============================================
+	focus = { # 
+		id = YAN_Interim_Tree_Ending_Left_Wing
+		icon = GFX_goal_unknown
+		x = -3
+		y = 7
+		cost = 2
+	}
+	focus = { 
+		id = YAN_Interim_Tree_Ending_Centrist_Cringe
+		icon = GFX_goal_unknown
+		x = 0
+		y = 6
+		cost = 2
+	}
+	focus = { 
+		id = YAN_Interim_Tree_Ending_Right_Wing
+		icon = GFX_goal_unknown
+		x = 3
+		y = 7
+		cost = 2
+	}
+}

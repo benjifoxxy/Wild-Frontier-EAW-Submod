@@ -1,0 +1,21 @@
+add_namespace = YANterim
+
+country_event = {
+	id = YANterim.1
+	title = YANterim.1.t
+	desc = YANterim.1.desc
+	picture = GFX_report_event_generic
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		load_focus_tree = YAN_Interim_Phase_One_Tree
+		mark_focus_tree_layout_dirty = yes
+	}
+	option = {
+		name = YANterim.1.a
+		custom_effect_tooltip = yanterim_option_1_effect_tt
+		hidden_effect = {
+			complete_focus = YAN_Interim_Start_Focus
+		}
+	}
+}
