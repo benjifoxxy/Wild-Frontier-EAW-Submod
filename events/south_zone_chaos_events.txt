@@ -15,7 +15,7 @@ country_event = {
 		}
 		trigger = {
 			NOT = {
-				has_global_flag = South_Zone_Crisis_Resolved
+				has_global_flag = South_Zone_Crisis_Resolved_Won
 			}
 		}
 		custom_effect_tooltip = VOC_CW_Start_Tooltip_1_tt
@@ -178,7 +178,7 @@ country_event = {
 			factor = 1
 		}
 		trigger = {
-			has_global_flag = South_Zone_Crisis_Resolved
+			has_global_flag = South_Zone_Crisis_Resolved_Won
 		}
 	}
 }

@@ -103,7 +103,7 @@ YAN_Debug_Decisions = {
 			original_tag = YAN
 		}
 		complete_effect = {
-			set_global_flag = South_Zone_Crisis_Resolved
+			set_global_flag = South_Zone_Crisis_Resolved_Won
 		}
 	}
 	debug_add_light_stash = {

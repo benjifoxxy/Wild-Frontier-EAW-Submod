@@ -21,10 +21,13 @@ focus_tree = {
 	# ============================================
 	focus = {
 		id = YAN_Interim_Start_Focus
-		icon = GFX_goal_unknown
+		icon = GFX_Focus_Beakavian_Fire_Crisis
 		x = 0
 		y = 1
 		cost = 20
+		available = {
+			always = no
+		}
 		completion_reward = {
 		}
 	}
@@ -33,7 +36,7 @@ focus_tree = {
 	# ============================================
 	focus = {
 		id = YAN_Interim_Left_Start
-		icon = GFX_goal_unknown
+		icon = GFX_Focus_VOC_Lib
 		x = -5
 		y = 2
 		cost = 3
@@ -45,7 +48,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Interim_Centre_Start
-		icon = GFX_goal_unknown
+		icon = GFX_Focus_VOC_Dutch
 		x = 0
 		y = 2
 		cost = 3
@@ -57,7 +60,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Interim_Right_Start
-		icon = GFX_goal_unknown
+		icon = GFX_Focus_VOC_Chud
 		x = 5
 		y = 2
 		cost = 3
@@ -282,7 +285,7 @@ focus_tree = {
 	focus = {
 		# 
 		id = YAN_Interim_Tree_Ending_Left_Wing
-		icon = GFX_goal_unknown
+		icon = GFX_Focus_VOC_Lib
 		x = -3
 		y = 7
 		cost = 2
@@ -294,7 +297,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Interim_Tree_Ending_Centrist_Centrist
-		icon = GFX_goal_unknown
+		icon = GFX_Focus_VOC_Combined
 		x = 0
 		y = 7
 		cost = 2
@@ -330,7 +333,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Interim_Tree_Ending_Right_Wing
-		icon = GFX_goal_unknown
+		icon = GFX_Focus_VOC_Chud
 		x = 3
 		y = 7
 		cost = 2
@@ -353,6 +356,7 @@ focus_tree = {
 				has_completed_focus = YAN_Interim_Centre_Left_1
 				has_completed_focus = YAN_Interim_Centre_Right_1
 				has_completed_focus = YAN_Interim_Right_Left_1
+				has_global_flag = South_Zone_Crisis_Resolved_Won
 			}
 		}
 		available = {
@@ -382,6 +386,7 @@ focus_tree = {
 				has_completed_focus = YAN_Interim_Centre_Left_1
 				has_completed_focus = YAN_Interim_Centre_Right_1
 				has_completed_focus = YAN_Interim_Right_Left_1
+				has_global_flag = South_Zone_Crisis_Resolved_Won
 			}
 		}
 		available = {
@@ -411,6 +416,7 @@ focus_tree = {
 				has_completed_focus = YAN_Interim_Centre_Left_1
 				has_completed_focus = YAN_Interim_Centre_Right_1
 				has_completed_focus = YAN_Interim_Right_Left_1
+				has_global_flag = South_Zone_Crisis_Resolved_Won
 			}
 		}
 		available = {

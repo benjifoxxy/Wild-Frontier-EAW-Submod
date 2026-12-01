@@ -49,7 +49,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Day_Beakavia
-		icon = GFX_goal_factory_complex
+		icon = GFX_Focus_Beakavian_Shield
 		x = 2
 		y = 1
 		cost = 1
@@ -87,7 +87,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Out_West
-		icon = GFX_Focus_west_pinkie
+		icon = GFX_Focus_Pinkie_West
 		x = 0
 		y = 1
 		cost = 2
@@ -146,7 +146,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Observe_East
-		icon = GFX_Focus_trixie
+		icon = GFX_Focus_Trixie_East
 		x = 4
 		y = 1
 		cost = 2

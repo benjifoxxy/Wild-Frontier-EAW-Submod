@@ -19,5 +19,25 @@ spriteTypes = {
 		name = GFX_Focus_VOC_Chud
 		texturefile = "gfx/interface/goals/voc_chud.dds"
 	}
+	spriteType = {
+		name = GFX_Focus_VOC_Combined
+		texturefile = "gfx\interface\goals\VOC_Together.dds"
+	}
+	spriteType = {
+		name = GFX_Focus_Beakavian_Shield
+		texturefile = "gfx\interface\goals\Beakavian_Shield_Plain.dds"
+	}
+	spriteType = {
+		name = GFX_Focus_Beakavian_Fire_Crisis
+		texturefile = "gfx\interface\goals\beakavian_crisis_fire.dds"
+	}
+	spriteType = {
+		name = GFX_Focus_Pinkie_West
+		texturefile = "gfx\interface\goals\pinkiepie_west.dds"
+	}
+	spriteType = {
+		name = GFX_Focus_Trixie_East
+		texturefile = "gfx\interface\goals\trixie_east.dds"
+	}
 
 }

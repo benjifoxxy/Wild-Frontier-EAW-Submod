@@ -173,7 +173,7 @@ South_Zone_Investment_Decisions = {
 			IF = {
 				limit = {
 					NOT = {
-						has_global_flag = South_Zone_Crisis_Resolved
+						has_global_flag = South_Zone_Crisis_Resolved_Won
 					}
 				}
 				activate_mission = South_Zone_Tourism_Locked_At_5
@@ -764,7 +764,7 @@ South_Zone_Investment_Decisions = {
 		complete_effect = {
 			custom_effect_tooltip = Complete_SK_CW_Category_tt
 			hidden_effect = {
-				set_global_flag = South_Zone_Crisis_Resolved
+				set_global_flag = South_Zone_Crisis_Resolved_Won
 			}
 		}
 	}
