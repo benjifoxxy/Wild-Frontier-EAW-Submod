@@ -5,6 +5,7 @@ interim_inlay = {
 		original_tag = YAN
 		has_completed_focus = YAN_Interim_Start_Focus
 	}
+
 	scripted_progressbars = {
 		progress_bar_1 = {
 			progress = VOC_Left_Wing_STR
@@ -14,23 +15,6 @@ interim_inlay = {
 		}
 		progress_bar_3 = {
 			progress = VOC_Right_Wing_STR
-		}
-	}
-	scripted_images = {
-		status_icon_1 = {
-			GFX_high_icon = {
-				check_variable = {
-					var = VOC_Left_Wing_STR
-					value = 10
-				}
-			}
-			GFX_medium_icon = {
-				check_variable = {
-					var = VOC_Left_Wing_STR
-					value = 5
-				}
-			}
-			GFX_low_icon = yes
 		}
 	}
 }
