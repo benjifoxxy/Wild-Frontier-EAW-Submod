@@ -1,4 +1,40 @@
 YAN_Debug_Decisions = {
+	Debug_Starter_Tree = {
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		complete_effect = {
+			load_focus_tree = YAN_Beginning_Tree
+		}
+	}
+	Debug_Interim_Tree = {
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		complete_effect = {
+			load_focus_tree = YAN_Interim_Phase_One_Tree
+			Interim_Tree_South_Zone_Completed = yes
+			set_global_flag = South_Zone_Crisis_Resolved_Won
+			clamp_variable = {
+				var = VOC_Left_Wing_STR
+				min = 1
+				max = 10
+			}
+			clamp_variable = {
+				var = VOC_Centre_Wing_STR
+				min = 1
+				max = 10
+			}
+			clamp_variable = {
+				var = VOC_Right_Wing_STR
+				min = 1
+				max = 10
+			}
+			complete_focus = YAN_Interim_Start_Focus
+		}
+	}
 	Debug_Active_Enable_All_Flags = {
 		icon = generic_civil_war
 		cost = 0
@@ -177,26 +213,6 @@ YAN_Debug_Decisions = {
 				var = Cuban_Anger
 				value = 10
 			}
-		}
-	}
-	Debug_Starter_Tree = {
-		cost = 0
-		allowed = {
-			original_tag = YAN
-		}
-		complete_effect = {
-			load_focus_tree = YAN_Beginning_Tree
-		}
-	}
-	Debug_Beakavian_Emergency_Tree = {
-		cost = 0
-		allowed = {
-			original_tag = YAN
-		}
-		complete_effect = {
-			load_focus_tree = YAN_Interim_Phase_One_Tree
-			Interim_Tree_South_Zone_Completed = yes
-			set_global_flag = South_Zone_Crisis_Resolved_Won
 		}
 	}
 }
