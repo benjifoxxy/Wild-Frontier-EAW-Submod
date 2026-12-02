@@ -1,99 +1,64 @@
 guiTypes = {
 	containerWindowType = {
-		id = interim_inlay_1_gui
-		name = "YAN_Interim_Phase_One_Tree_GUI"
-		size = {
-			x = 400
-			y = 400
-		}
+		name = "interim_inlay_1_gui" 
+		size = { width = 400 height = 400 }
 		moveable = no
 
 		iconType = {
 			name = "background"
-			spriteType = "GFX_interim_inlay_background"
-			position = {
-				x = 0
-				y = 0
-			}
-			size = {
-				x = 400
-				y = 400
-			}
+			spriteType = "GFX_interim_inlay_background" 
+			position = { x = 0 y = 0 }
+			size = { width = 400 height = 400 }
 		}
+
 		iconType = {
 			name = "progress_bar_1"
 			spriteType = "GFX_interim_inlay_progress_bar"
-			position = {
-				x = 50
-				y = 50
-			}
-			size = {
-				x = 300
-				y = 20
-			}
+			position = { x = 50 y = 50 }
+			size = { width = 300 height = 20 }
 		}
 		iconType = {
 			name = "progress_bar_2"
 			spriteType = "GFX_interim_inlay_progress_bar"
-			position = {
-				x = 50
-				y = 100
-			}
-			size = {
-				x = 300
-				y = 20
-			}
+			position = { x = 50 y = 100 }
+			size = { width = 300 height = 20 }
 		}
 		iconType = {
 			name = "progress_bar_3"
 			spriteType = "GFX_interim_inlay_progress_bar"
-			position = {
-				x = 50
-				y = 150
-			}
-			size = {
-				x = 300
-				y = 20
-			}
+			position = { x = 50 y = 150 }
+			size = { width = 300 height = 20 }
+		}
+
+		instantTextboxType = {
+			name = "var1_text"
+			position = { x = 20 y = 200 }
+			font = "hoi_18b"
+			text = "Interim_Inlay_1_loc"
+			format = left
+			maxwidth = 360
 		}
 		instantTextboxType = {
-			name = "status_icon_1"
-			position = {
-				x = 50
-				y = 200
-			}
-			size = {
-				x = 20
-				y = 20
-			}
-			text = "inlay_var_LeftWing_STR_loc"
+			name = "var2_text"
+			position = { x = 20 y = 250 }
 			font = "hoi_18b"
+			text = "Interim_Inlay_2_loc"
+			format = left
+			maxwidth = 360
 		}
 		instantTextboxType = {
-			name = "status_icon_2"
-			position = {
-				x = 50
-				y = 250
-			}
-			size = {
-				x = 20
-				y = 20
-			}
-			text = "inlay_var_CentreWing_STR_loc"
+			name = "var3_text"
+			position = { x = 20 y = 300 }
 			font = "hoi_18b"
+			text = "Interim_Inlay_3_loc"
+			format = left
+			maxwidth = 360
 		}
-		instantTextboxType = {
-			name = "status_icon_3"
-			position = {
-				x = 50
-				y = 300
-			}
-			size = {
-				x = 20
-				y = 20
-			}
-			text = "inlay_var_RightWing_STR_loc"
-			font = "hoi_18b"
+		iconType = {
+			name = "background"
+			spriteType = "GFX_interim_inlay_background"
+			position = { x = 0 y = 0 }
+			size = { width = 400 height = 400 }
 		}
 	}
 }
