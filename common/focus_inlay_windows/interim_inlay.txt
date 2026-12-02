@@ -8,13 +8,13 @@ interim_inlay = {
 
 	scripted_progressbars = {
 		progress_bar_1 = {
-			progress = VOC_Left_Wing_STR
+			progress = VOC_Left_Wing_Bar # 0 to 1, see VOC_Update_Interim_Bars
 		}
 		progress_bar_2 = {
-			progress = VOC_Centre_Wing_STR
+			progress = VOC_Centre_Wing_Bar # 0 to 1, see VOC_Update_Interim_Bars
 		}
 		progress_bar_3 = {
-			progress = VOC_Right_Wing_STR
+			progress = VOC_Right_Wing_Bar # 0 to 1, see VOC_Update_Interim_Bars
 		}
 	}
 }

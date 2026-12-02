@@ -1,30 +1,28 @@
 spriteTypes = {
+	# progressbartype takes exactly two textures:
+	#   texturefile1 = the FULL image, texturefile2 = the EMPTY image.
+	# horizontal = no makes the bar fill vertically.
+	# size should match the real image size so it is not stretched.
 	progressbartype = {
-		name = "GFX_interim_inlay_progress_bar_right_wing"
-		texturefile1 = "gfx/interface/interim/VOC_Right_Wing_10.dds"
-		texurefile2 = "gfx/interface/interim/VOC_Right_Wing_7.dds"
-		texturefile3 = "gfx/interface/interim/VOC_Right_Wing_3.dds"  
-		texturefile4 = "gfx/interface/interim/VOC_Right_Wing_0.dds"
-		size = { x = 125 y = 400 }
-		vertical = yes
+		name = "GFX_interim_inlay_progress_bar_left_wing"
+		texturefile1 = "gfx/interface/interim/VOC_Left_Wing_10.dds"
+		texturefile2 = "gfx/interface/interim/VOC_Left_Wing_0.dds"
+		size = { x = 126 y = 367 }
+		horizontal = no
 	}
 	progressbartype = {
 		name = "GFX_interim_inlay_progress_bar_centre_wing"
 		texturefile1 = "gfx/interface/interim/VOC_Centre_Wing_10.dds"
-		texurefile2 = "gfx/interface/interim/VOC_Centre_Wing_7.dds"
-		texturefile3 = "gfx/interface/interim/VOC_Centre_Wing_3.dds"  
-		texturefile4 = "gfx/interface/interim/VOC_Centre_Wing_0.dds"
-		size = { x = 125 y = 400 }
-		vertical = yes
+		texturefile2 = "gfx/interface/interim/VOC_Centre_Wing_0.dds"
+		size = { x = 128 y = 382 }
+		horizontal = no
 	}
 	progressbartype = {
-		name = "GFX_interim_inlay_progress_bar_left_wing"
-		texturefile1 = "gfx/interface/interim/VOC_Left_Wing_10.dds"
-		texurefile2 = "gfx/interface/interim/VOC_Left_Wing_7.dds"
-		texturefile3 = "gfx/interface/interim/VOC_Left_Wing_3.dds"  
-		texturefile4 = "gfx/interface/interim/VOC_Left_Wing_0.dds"
-		size = { x = 125 y = 400 }
-		vertical = yes
+		name = "GFX_interim_inlay_progress_bar_right_wing"
+		texturefile1 = "gfx/interface/interim/VOC_Right_Wing_10.dds"
+		texturefile2 = "gfx/interface/interim/VOC_Right_Wing_0.dds"
+		size = { x = 128 y = 362 }
+		horizontal = no
 	}
 	spriteType = {
 		name = "GFX_interim_inlay_background"

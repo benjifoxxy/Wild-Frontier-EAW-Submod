@@ -12,42 +12,42 @@ guiTypes = {
 		progressbarType = {
 			name = "progress_bar_1"
 			spriteType = "GFX_interim_inlay_progress_bar_left_wing"
-			position = { x = 125 y = 0 }
+			position = { x = 9 y = 16 }
 		}
 		progressbarType = {
 			name = "progress_bar_2"
 			spriteType = "GFX_interim_inlay_progress_bar_centre_wing"
-			position = { x = 250 y = 0 }
+			position = { x = 135 y = 9 }
 		}
 		progressbarType = {
 			name = "progress_bar_3"
 			spriteType = "GFX_interim_inlay_progress_bar_right_wing"
-			position = { x = 375 y = 0 }
+			position = { x = 263 y = 19 }
 		}
 
 		instantTextboxType = {
 			name = "var1_text"
-			position = { x = 20 y = 125 }
+			position = { x = 9 y = 190 }
 			font = "hoi_18b"
 			text = "Interim_Inlay_1_loc"
-			format = left
-			maxwidth = 360
+			format = centre
+			maxwidth = 126
 		}
 		instantTextboxType = {
 			name = "var2_text"
-			position = { x = 20 y = 250 }
+			position = { x = 135 y = 190 }
 			font = "hoi_18b"
 			text = "Interim_Inlay_2_loc"
-			format = left
-			maxwidth = 360
+			format = centre
+			maxwidth = 126
 		}
 		instantTextboxType = {
 			name = "var3_text"
-			position = { x = 20 y = 375 }
+			position = { x = 263 y = 190 }
 			font = "hoi_18b"
 			text = "Interim_Inlay_3_loc"
-			format = left
-			maxwidth = 360
+			format = centre
+			maxwidth = 126
 		}
 	}
 }

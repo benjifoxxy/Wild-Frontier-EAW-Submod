@@ -1,0 +1,11 @@
+# Converts the 0-10 wing strength variables into 0-1 values for the
+# Interim inlay progress bars (scripted_progressbars only read 0 to 1).
+# Call this after anything that changes a VOC_*_Wing_STR variable.
+VOC_Update_Interim_Bars = {
+	set_variable = { VOC_Left_Wing_Bar = VOC_Left_Wing_STR }
+	divide_variable = { VOC_Left_Wing_Bar = 10 }
+	set_variable = { VOC_Centre_Wing_Bar = VOC_Centre_Wing_STR }
+	divide_variable = { VOC_Centre_Wing_Bar = 10 }
+	set_variable = { VOC_Right_Wing_Bar = VOC_Right_Wing_STR }
+	divide_variable = { VOC_Right_Wing_Bar = 10 }
+}

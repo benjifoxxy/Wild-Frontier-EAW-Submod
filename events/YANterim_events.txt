@@ -21,5 +21,6 @@ country_event = {
 		set_variable = {
 			VOC_Right_Wing_STR = 5
 		}
+		VOC_Update_Interim_Bars = yes
 	}
 }

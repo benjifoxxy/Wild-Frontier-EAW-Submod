@@ -187,6 +187,6 @@
 
     ### Interim Inlay
 
-    Interim_Inlay_1_loc:0 "Var 1: [VOC_Left_Wing_STR]"
-    Interim_Inlay_2_loc:0 "Var 2: [VOC_Centre_Wing_STR]"
-    Interim_Inlay_3_loc:0 "Var 3: [VOC_Right_Wing_STR]"
+    Interim_Inlay_1_loc:0 "[?VOC_Left_Wing_STR|0]"
+    Interim_Inlay_2_loc:0 "[?VOC_Centre_Wing_STR|0]"
+    Interim_Inlay_3_loc:0 "[?VOC_Right_Wing_STR|0]"
