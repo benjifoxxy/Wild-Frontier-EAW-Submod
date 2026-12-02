@@ -5,16 +5,60 @@ interim_inlay = {
 		original_tag = YAN
 		has_completed_focus = YAN_Interim_Start_Focus
 	}
-
-	scripted_progressbars = {
-		progress_bar_1 = {
-			progress = VOC_Left_Wing_Bar # 0 to 1, see VOC_Update_Interim_Bars
+	scripted_images = {
+		left_wing_icon = {
+			GFX_VOC_Left_Wing_10 = {
+				check_variable = {
+					VOC_Left_Wing_STR > 9
+				}
+			}
+			GFX_VOC_Left_Wing_7 = {
+				check_variable = {
+					VOC_Left_Wing_STR > 6
+				}
+			}
+			GFX_VOC_Left_Wing_3 = {
+				check_variable = {
+					VOC_Left_Wing_STR > 2
+				}
+			}
+			GFX_VOC_Left_Wing_0 = yes
 		}
-		progress_bar_2 = {
-			progress = VOC_Centre_Wing_Bar # 0 to 1, see VOC_Update_Interim_Bars
+		centre_wing_icon = {
+			GFX_VOC_Centre_Wing_10 = {
+				check_variable = {
+					VOC_Centre_Wing_STR > 9
+				}
+			}
+			GFX_VOC_Centre_Wing_7 = {
+				check_variable = {
+					VOC_Centre_Wing_STR > 6
+				}
+			}
+			GFX_VOC_Centre_Wing_3 = {
+				check_variable = {
+					VOC_Centre_Wing_STR > 2
+				}
+			}
+			GFX_VOC_Centre_Wing_0 = yes
 		}
-		progress_bar_3 = {
-			progress = VOC_Right_Wing_Bar # 0 to 1, see VOC_Update_Interim_Bars
+		right_wing_icon = {
+			GFX_VOC_Right_Wing_10 = {
+				check_variable = {
+					VOC_Right_Wing_STR > 9
+				}
+			}
+			GFX_VOC_Right_Wing_7 = {
+				check_variable = {
+					VOC_Right_Wing_STR > 6
+				}
+			}
+			GFX_VOC_Right_Wing_3 = {
+				check_variable = {
+					VOC_Right_Wing_STR > 2
+				}
+			}
+			GFX_VOC_Right_Wing_0 = yes
 		}
 	}
 }

@@ -1,4 +1,52 @@
 YAN_Debug_Decisions = {
+	Debug_Interim_Tree = {
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		complete_effect = {
+			hidden_effect = {
+				country_event = { id = YANterim.2 }
+			}
+			
+		}
+	}
+	Debug_Add_Left_Wing_STR_Secondary_Tree = {
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = VOC_Left_Wing_STR
+				value = 1
+			}
+		}
+	}
+	Debug_Add_Centre_Wing_STR_Secondary_Tree = {
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = VOC_Centre_Wing_STR
+				value = 1
+			}
+		}
+	}
+	Debug_Add_Right_Wing_STR_Secondary_Tree = {
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = VOC_Right_Wing_STR
+				value = 1
+			}
+		}
+	}
 	Debug_Starter_Tree = {
 		cost = 0
 		allowed = {
@@ -8,15 +56,7 @@ YAN_Debug_Decisions = {
 			load_focus_tree = YAN_Beginning_Tree
 		}
 	}
-	Debug_Interim_Tree = {
-		cost = 0
-		allowed = {
-			original_tag = YAN
-		}
-		complete_effect = {
-			country_event = { id = YANterim.1 }
-		}
-	}
+	
 	Debug_Active_Enable_All_Flags = {
 		icon = generic_civil_war
 		cost = 0

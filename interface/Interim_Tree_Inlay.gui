@@ -2,52 +2,29 @@ guiTypes = {
 	containerWindowType = {
 		name = "interim_inlay_1_gui"
 		size = { width = 400 height = 400 }
+		position = { x = 0 y = 0 }
 		moveable = no
+		clipping = no
 
-		background = {
-			name = "bg"
+		iconType = {
+			name = "interim_background"
 			spriteType = "GFX_interim_inlay_background"
+			position = { x = 0 y = 0 }
 		}
-
-		progressbarType = {
-			name = "progress_bar_1"
-			spriteType = "GFX_interim_inlay_progress_bar_left_wing"
-			position = { x = 9 y = 16 }
+		iconType = {
+			name = "left_wing_icon"
+			spriteType = "GFX_VOC_Left_Wing_0"
+			position = { x = 9 y = 15 }
 		}
-		progressbarType = {
-			name = "progress_bar_2"
-			spriteType = "GFX_interim_inlay_progress_bar_centre_wing"
+		iconType = {
+			name = "centre_wing_icon"
+			spriteType = "GFX_VOC_Centre_Wing_0"
 			position = { x = 135 y = 9 }
 		}
-		progressbarType = {
-			name = "progress_bar_3"
-			spriteType = "GFX_interim_inlay_progress_bar_right_wing"
+		iconType = {
+			name = "right_wing_icon"
+			spriteType = "GFX_VOC_Right_Wing_0"
 			position = { x = 263 y = 19 }
-		}
-
-		instantTextboxType = {
-			name = "var1_text"
-			position = { x = 9 y = 190 }
-			font = "hoi_18b"
-			text = "Interim_Inlay_1_loc"
-			format = centre
-			maxwidth = 126
-		}
-		instantTextboxType = {
-			name = "var2_text"
-			position = { x = 135 y = 190 }
-			font = "hoi_18b"
-			text = "Interim_Inlay_2_loc"
-			format = centre
-			maxwidth = 126
-		}
-		instantTextboxType = {
-			name = "var3_text"
-			position = { x = 263 y = 190 }
-			font = "hoi_18b"
-			text = "Interim_Inlay_3_loc"
-			format = centre
-			maxwidth = 126
 		}
 	}
 }
