@@ -1,6 +1,6 @@
 add_namespace = chisimbi_crisis
 add_namespace = chisimbi_intel
-add_namespace = chisimbi_zeba
+add_namespace = chisimbi_zebu
 add_namespace = chisimbi_hyegif
 add_namespace = chisimbi_complete
 add_namespace = chisimbi_notcomplete
@@ -615,14 +615,14 @@ country_event = {
 
 # # # # # ZEBLU CHISIMBI CRISIS EVENTS # # # # #
 country_event = {
-	id = chisimbi_zeba.1
-	title = chisimbi_zeba.1.t
-	desc = chisimbi_zeba.1.desc
+	id = chisimbi_zebu.1
+	title = chisimbi_zebu.1.t
+	desc = chisimbi_zebu.1.desc
 	picture = GFX_report_event_generic
 	is_triggered_only = yes
 	option = {
 		# Directly incite the Zeblu into war with Roam
-		name = chisimbi_zeba.1.a
+		name = chisimbi_zebu.1.a
 		trigger = {
 			ROA = {
 				exists = yes
@@ -638,7 +638,7 @@ country_event = {
 	}
 	option = {
 		# Directly incite the Zeblu into war with Zongo
-		name = chisimbi_zeba.1.b
+		name = chisimbi_zebu.1.b
 		trigger = {
 			ZOO = {
 				exists = yes
@@ -654,7 +654,7 @@ country_event = {
 	}
 	option = {
 		# Invade Zeblu Directly.
-		name = chisimbi_zeba.1.c
+		name = chisimbi_zebu.1.c
 		trigger = {
 			GFS = {
 				is_subject_of = YAN
@@ -677,7 +677,7 @@ country_event = {
 	}
 	option = {
 		# Incite the Zeblu to War with both Zongo and Roam. But will make Zeblu stronger
-		name = chisimbi_zeba.1.d
+		name = chisimbi_zebu.1.d
 		trigger = {
 			ROA = {
 				exists = yes

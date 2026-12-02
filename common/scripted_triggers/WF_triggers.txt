@@ -31,3 +31,17 @@ Interim_Tree_South_Zone_Completed = {
 		}
 	}
 }
+
+YAN_Starting_Subjects_Stub_Tree = {
+	custom_trigger_tooltip = {
+		tooltip = YAN_Starting_Subjects_Stub_Tree_tt
+		hidden_trigger = {
+			tag = CER
+			tag = MIZ
+			tag = PUL
+			tag = WAD
+			tag = UBE
+			tag = VOC
+		}
+	}
+}

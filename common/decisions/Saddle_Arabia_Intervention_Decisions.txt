@@ -5,7 +5,6 @@
 ### Localization Keys - [Y] ###
 ### Localization Final Pass - [N] ###
 ####################################################################
-
 Saddle_Arabia_Investment_Decisions = {
 	# TAG - SDL - Grand Prince Faisal ibn Sai'del
 	Saddle_Arabia_Intelligence_Report_Decision = {
@@ -130,13 +129,9 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 		remove_effect = {
-			targeted_modifier = {
-				tag = SDL
-				send_volunteers_tension = -1
-				send_volunteer_divisions_required = -1
-				send_volunteer_size = 3
-			}
+			custom_effect_tooltip = YAN_Volunteers_Saddle_Arabia_tt
 			hidden_effect = {
+				add_ideas = YAN_Volunteers_Saddle_Arabia
 				set_country_flag = Sent_Volunteers_to_SA_CW_Flag
 				add_to_variable = {
 					var = Faisal_CW_Happiness
@@ -215,7 +210,7 @@ Saddle_Arabia_Investment_Decisions = {
 				NOT = {
 					check_variable = {
 						var = Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons
-						value 5
+						value = 5
 						compare = greater_than_or_equals
 					}
 				}
@@ -292,14 +287,14 @@ Saddle_Arabia_Investment_Decisions = {
 		visible = {
 			AND = {
 				AND = {
-						has_country_flag = Arabia_Dec_1_Taken
-						has_country_flag = Arabia_Dec_2_Taken
-						check_variable = {
-							var = Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons
-							value = 2
-							compare = greater_than_or_equals
-						}
+					has_country_flag = Arabia_Dec_1_Taken
+					has_country_flag = Arabia_Dec_2_Taken
+					check_variable = {
+						var = Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons
+						value = 2
+						compare = greater_than_or_equals
 					}
+				}
 			}
 		}
 		remove_effect = {

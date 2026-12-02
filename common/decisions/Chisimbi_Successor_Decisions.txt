@@ -5,7 +5,6 @@
 ### Localization Keys - [Y] ###
 ### Localization Final Pass - [N] ###
 ####################################################################
-
 Chisimbi_Crisis_Investment_Decisions = {
 	# TAG - GFS - Mukoza Taredna
 	Chisimbi_Auldergriff_Influence_Mission = {
@@ -172,14 +171,12 @@ Chisimbi_Crisis_Investment_Decisions = {
 				}
 			}
 		}
-		days_remove = 3
+		days_remove = 1
 		days_re_enable = 21000
 		remove_effect = {
-			targeted_modifier = {
-				tag = GFS
-				send_volunteers_tension = -1
-				send_volunteer_divisions_required = -1
-				send_volunteer_size = 3
+			custom_effect_tooltip = YAN_Volunteers_Chisimbi_tt
+			hidden_effect = {
+				add_ideas = YAN_Volunteers_Chisimbi
 			}
 		}
 	}
@@ -251,26 +248,25 @@ Chisimbi_Crisis_Investment_Decisions = {
 				has_country_flag = GFS_Griffons_Met_Flag
 			}
 			NOT = {
-						has_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
-					}
+				has_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
+			}
 		}
 		available = {
-				AND = {
-					custom_trigger_tooltip = {
-						tooltip = Have_Met_Chisimbi_Zebras_Flag
-						has_country_flag = GFS_Prince_Met_Flag
-					}
-					custom_trigger_tooltip = {
-						tooltip = Have_Met_Auldergriffs_tt
-						has_country_flag = GFS_Griffons_Met_Flag
-					}
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
+					has_country_flag = GFS_Prince_Met_Flag
 				}
-				YAN = {
-					has_equipment = {
-						infantry_equipment > 999
-					}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
+					has_country_flag = GFS_Griffons_Met_Flag
 				}
-			
+			}
+			YAN = {
+				has_equipment = {
+					infantry_equipment > 999
+				}
+			}
 		}
 		days_re_enable = 21
 		complete_effect = {
@@ -309,21 +305,21 @@ Chisimbi_Crisis_Investment_Decisions = {
 		}
 		visible = {
 			AND = {
-					has_country_flag = GFS_Prince_Met_Flag
-					has_country_flag = GFS_Griffons_Met_Flag
-				}
+				has_country_flag = GFS_Prince_Met_Flag
+				has_country_flag = GFS_Griffons_Met_Flag
+			}
 		}
 		available = {
 			AND = {
-					custom_trigger_tooltip = {
-						tooltip = Have_Met_Chisimbi_Zebras_Flag
-						has_country_flag = GFS_Prince_Met_Flag
-					}
-					custom_trigger_tooltip = {
-						tooltip = Have_Met_Auldergriffs_tt
-						has_country_flag = GFS_Griffons_Met_Flag
-					}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
+					has_country_flag = GFS_Prince_Met_Flag
 				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
+					has_country_flag = GFS_Griffons_Met_Flag
+				}
+			}
 		}
 		days_remove = 75
 		days_re_enable = 75
@@ -417,15 +413,15 @@ Chisimbi_Crisis_Investment_Decisions = {
 		}
 		visible = {
 			AND = {
-					custom_trigger_tooltip = {
-						tooltip = Have_Met_Chisimbi_Zebras_Flag
-						has_country_flag = GFS_Prince_Met_Flag
-					}
-					custom_trigger_tooltip = {
-						tooltip = Have_Met_Auldergriffs_tt
-						has_country_flag = GFS_Griffons_Met_Flag
-					}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
+					has_country_flag = GFS_Prince_Met_Flag
 				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
+					has_country_flag = GFS_Griffons_Met_Flag
+				}
+			}
 			NOT = {
 				has_country_flag = Zeblu_Incite_Begin_YAN
 			}
@@ -435,15 +431,15 @@ Chisimbi_Crisis_Investment_Decisions = {
 		}
 		available = {
 			AND = {
-					custom_trigger_tooltip = {
-						tooltip = Have_Met_Chisimbi_Zebras_Flag
-						has_country_flag = GFS_Prince_Met_Flag
-					}
-					custom_trigger_tooltip = {
-						tooltip = Have_Met_Auldergriffs_tt
-						has_country_flag = GFS_Griffons_Met_Flag
-					}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
+					has_country_flag = GFS_Prince_Met_Flag
 				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
+					has_country_flag = GFS_Griffons_Met_Flag
+				}
+			}
 			NOT = {
 				has_idea = YAN_Funding_Giraffes_Revolt
 				has_idea = YAN_Joint_Mil_Ops_GIF
@@ -455,7 +451,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 			hidden_effect = {
 				set_country_flag = Zeblu_Incite_Begin_YAN
 				country_event = {
-					id = chisimbi_zeba.1
+					id = chisimbi_zebu.1
 				}
 			}
 		}

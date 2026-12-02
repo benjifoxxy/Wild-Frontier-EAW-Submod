@@ -397,7 +397,7 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = VOC_Right_Wing_Above_6_Trigger_tt
 				check_variable = {
-					VOC_Right_Wing_Strength > 5
+					VOC_Right_Wing_STR > 5
 				}
 			}
 		}
@@ -453,7 +453,7 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = VOC_Centre_Wing_Above_8_trigger_tt
 				check_variable = {
-					VOC_Centre_Wing_Strength > 7
+					VOC_Centre_Wing_STR > 7
 				}
 				AND = {
 					NOT = {
@@ -462,7 +462,7 @@ focus_tree = {
 								VOC_Left_Wing_STR < 3
 							}
 							check_variable = {
-								VOC_Right_Wing_Strength < 3
+								VOC_Right_Wing_STR < 3
 							}
 						}
 					}
@@ -532,6 +532,9 @@ focus_tree = {
 				}
 			}
 		}
+		mutually_exclusive = {
+			focus = YAN_Interim_South_Zone_Loss
+		}
 		completion_reward = {
 		}
 	}
@@ -575,10 +578,10 @@ focus_tree = {
 						VOC_Left_Wing_STR > 4
 					}
 					check_variable = {
-						VOC_Centre_Wing_Strength > 4
+						VOC_Centre_Wing_STR > 4
 					}
 					check_variable = {
-						VOC_Right_Wing_Strength > 4
+						VOC_Right_Wing_STR > 4
 					}
 				}
 			}

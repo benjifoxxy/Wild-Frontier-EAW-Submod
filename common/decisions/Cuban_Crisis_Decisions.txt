@@ -35,98 +35,58 @@ Cubanacan_Anger_Decisions = {
 		}
 	}
 	Cuban_Build_In_Cuban_Decision = {
-		# build in cubanacan
-		cost = 60
-		allowed = {
-			original_tag = YAN
-		}
-		days_remove = 25
-		days_re_enable = 120
-		visible = {
-			check_variable = {
-				Cuban_Actions > 3
-			}
-			check_variable = {
-				Cuban_Anger > 50
-			}
-		}
-		remove_effect = {
-			custom_effect_tooltip = Cuban_Build_In_Cuban_Decision_tt
-			hidden_effect = {
-				ROOT = {
+	# build in cubanacan
+	cost = 80
+	allowed = {
+		original_tag = YAN
+	}
+	days_remove = 25
+	days_re_enable = 120
+	visible = {
+		check_variable = { Cuban_Actions > 3 }
+		check_variable = { Cuban_Anger > 50 }
+	}
+	remove_effect = {
+		custom_effect_tooltip = Cuban_Build_In_Cuban_Decision_tt
+		hidden_effect = {
+			random_list = {
+				33 = {
 					1160 = {
-						random_list = {
-							33 = {
-								add_extra_state_shared_building_slots = 1
-								add_building_construction = {
-									type = industrial_complex
-									level = 1
-									instant_build = yes
-								}
-								subtract_from_variable = {
-									Cuban_Anger = 10
-								}
-								add_to_variable = {
-									Cuban_Actions = 1
-								}
-							}
-							33 = {
-								add_extra_state_shared_building_slots = 1
-								add_building_construction = {
-									type = arms_factory
-									level = 1
-									instant_build = yes
-								}
-								subtract_from_variable = {
-									Cuban_Anger = 10
-								}
-								add_to_variable = {
-									Cuban_Actions = 1
-								}
-							}
-							33 = {
-								add_building_construction = {
-									type = infrastructure
-									level = 1
-									instant_build = yes
-								}
-								subtract_from_variable = {
-									Cuban_Anger = 10
-								}
-								add_to_variable = {
-									Cuban_Actions = 1
-								}
-							}
-							1 = {
-								add_extra_state_shared_building_slots = 2
-								add_building_construction = {
-									type = industrial_complex
-									level = 1
-									instant_build = yes
-								}
-								add_building_construction = {
-									type = arms_factory
-									level = 1
-									instant_build = yes
-								}
-								add_building_construction = {
-									type = infrastructure
-									level = 1
-									instant_build = yes
-								}
-								subtract_from_variable = {
-									Cuban_Anger = 20
-								}
-								add_to_variable = {
-									Cuban_Actions = 3
-								}
-							}
-						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
 					}
+					subtract_from_variable = { Cuban_Anger = 10 }
+					add_to_variable = { Cuban_Actions = 1 }
+				}
+				33 = {
+					1160 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+					}
+					subtract_from_variable = { Cuban_Anger = 10 }
+					add_to_variable = { Cuban_Actions = 1 }
+				}
+				33 = {
+					1160 = {
+						add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+					}
+					subtract_from_variable = { Cuban_Anger = 10 }
+					add_to_variable = { Cuban_Actions = 1 }
+				}
+				7 = {
+					1160 = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+						add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+						add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+					}
+					subtract_from_variable = { Cuban_Anger = 25 }
+					add_to_variable = { Cuban_Actions = 3 }
 				}
 			}
 		}
 	}
+}
 	Cuban_Meet_With_Cleo_Decision = {
 		# meet with cleo
 		cost = 0

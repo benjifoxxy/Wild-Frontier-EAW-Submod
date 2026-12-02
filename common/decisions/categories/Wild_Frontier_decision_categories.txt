@@ -19,7 +19,7 @@ Cubanacan_Anger_Decisions = {
 		AND = {
 			has_country_flag = Cubanacan_Anger_Decisions_Enable
 			NOT = {
-				has_country_flag = Cubanacan_Anger_Decisions_Complete
+				has_country_flag = Cubanacan_Anger_Decisions_Completed
 			}
 		}
 	}

@@ -333,7 +333,7 @@ country_event = {
 		hidden_effect = {
 			set_country_flag = South_Zone_Corruption_Option_A_Taken
 			country_event = {
-				id = Storm_Zone_Crisis_Corruption.1
+				id = South_Zone_Crisis_Corruption.1
 				days = 21
 			}
 		}
@@ -353,7 +353,7 @@ country_event = {
 		hidden_effect = {
 			set_country_flag = South_Zone_Corruption_Option_B_Taken
 			country_event = {
-				id = Storm_Zone_Crisis_Corruption.2
+				id = South_Zone_Crisis_Corruption.2
 				days = 21
 			}
 		}
@@ -542,9 +542,9 @@ country_event = {
 			min = 3
 			max = 5
 		}
-		option = {
-			name = South_Zone_Tourism.6.a
-		}
+	}
+	option = {
+		name = South_Zone_Tourism.6.a
 	}
 }
 
