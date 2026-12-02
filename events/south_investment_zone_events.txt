@@ -11,6 +11,7 @@ country_event = {
 	option = {
 		name = South_Zone_Crisis.1.a
 	}
+	is_triggered_only = yes
 	immediate = {
 		set_country_flag = South_Zone_Intelligence_Report_Gained
 	}
@@ -418,6 +419,9 @@ country_event = {
 			}
 		}
 		custom_effect_tooltip = South_Zone_Event_9_Effect_F_tt
+		hidden_effect = {
+			set_country_flag = South_Zone_Corruption_Option_F_Taken
+		}
 	}
 	option = {
 		# air supply is high, heli invest completed merc strength high , zebra strength low, tourism safety high

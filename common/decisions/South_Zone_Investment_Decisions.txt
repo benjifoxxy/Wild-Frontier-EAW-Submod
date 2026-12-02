@@ -762,7 +762,7 @@ South_Zone_Investment_Decisions = {
 		}
 		fire_only_once = no
 		complete_effect = {
-			custom_effect_tooltip = Complete_SK_CW_Category_tt
+			custom_effect_tooltip = Complete_SZ_CW_Category_tt
 			hidden_effect = {
 				set_global_flag = South_Zone_Crisis_Resolved_Won
 			}

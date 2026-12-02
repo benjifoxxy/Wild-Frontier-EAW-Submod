@@ -15,7 +15,7 @@ country_event = {
 }
 
 country_event = {
-	# Cuban Re integration with Beakavia
+	# cuban Re integration with Beakavia
 	id = cuban.2
 	title = cuban.2.t
 	desc = cuban.2.desc

@@ -1034,7 +1034,7 @@ Chisimbi_Crisis_Investment_Decisions = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = Complete_SK_CW_Category_tt
+			custom_effect_tooltip = Complete_CS_CW_Category_tt
 			hidden_effect = {
 				set_global_flag = Chisimbi_Crisis_Resolved
 			}

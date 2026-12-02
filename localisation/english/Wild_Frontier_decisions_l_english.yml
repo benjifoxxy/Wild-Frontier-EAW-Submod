@@ -75,6 +75,8 @@
 
  Chisimbi_Crisis_Copmplete_Category:0 "complete chisimbi category todo"
 
+ Complete_CS_CW_Category_tt:0 "Complete_CS_CW_Category_tt todo"
+
   #### South Zone Decision Category Localisation
 
  South_Zone_Decision_Map_Area_tt:0 "Click to jump to §7Mexikstadt§!"
@@ -137,7 +139,7 @@
 
  South_Zone_Category_Complete:0 " South_Zone_Category_Complete todo"
  Started_Sit_Ground_Zone_Corrupt_Corrupt_Chain_custom_tt:0 "Started_Sit_Ground_Zone_Corrupt_Corrupt_Chain_custom_tt todo"
- Complete_SK_CW_Category_tt:0 "Complete_SK_CW_Category_tt todo"
+ Complete_SZ_CW_Category_tt:0 "Complete_SZ_CW_Category_tt todo"
 
  #### Storm Regency Intervention Decisions ####
 
@@ -228,7 +230,7 @@
  
  YAN_Arabia_Unified_tt:0 "§RSaddle Arabia has United the Peninsula.§!"
 
- Complete_SK_CW_Category_tt:0 "The Saddle Arabian Category will disappear and Faisal will be in our debt."
+ Complete_SA_CW_Category_tt:0 "The Saddle Arabian Category will disappear and Faisal will be in our debt."
 
  ### Cubanacan Crisis Decisions
 
@@ -245,7 +247,7 @@
 
  Cuban_Food_Aid_Decision:0 "Provide Food Security for the Cubanacani Zebras"
  
- Cuban_Anger_Custom_1_tt:0 "This will give us 1 Action Completed and Reduce Cuban Anger by 10."
+ Cuban_Anger_Custom_1_tt:0 "This will give us 1 Action Completed and Reduce cuban Anger by 10."
 
  Cuban_Reparations_Decision:0 "Provide Relief to the Survivors of the Massacre"
 

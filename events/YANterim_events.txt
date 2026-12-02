@@ -11,7 +11,7 @@ country_event = {
 	}
 	option = {
 		name = YANterim.1.a
-		complete_focus = YAN_Interim_Start_Focus
+		complete_national_focus = YAN_Interim_Start_Focus
 		set_variable = {
 			VOC_Left_Wing_STR = 5
 		}

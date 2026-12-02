@@ -270,7 +270,7 @@ focus_tree = {
 			focus = YAN_Interim_Centre_Start
 		}
 		mutually_exclusive = {
-			focus = YAN_Interim_Left_155
+			focus = YAN_Interim_Mobile_Warfare_1
 			focus = YAN_Interim_Grand_Battleplan_1
 			focus = YAN_Interim_Superior_Firepower_1
 		}
@@ -378,7 +378,7 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = VOC_Left_Wing_Above_6_Trigger_tt
 				check_variable = {
-					VOC_Left_Wing_Strength > 5
+					VOC_Left_Wing_STR > 5
 				}
 			}
 		}
@@ -459,7 +459,7 @@ focus_tree = {
 					NOT = {
 						OR = {
 							check_variable = {
-								VOC_Left_Wing_Strength < 3
+								VOC_Left_Wing_STR < 3
 							}
 							check_variable = {
 								VOC_Right_Wing_Strength < 3
@@ -532,9 +532,6 @@ focus_tree = {
 				}
 			}
 		}
-		mutually_exclusive = {
-			focus = YAN_Interim_Tree_Ending_Triumvirate
-		}
 		completion_reward = {
 		}
 	}
@@ -575,7 +572,7 @@ focus_tree = {
 				tooltip = Interim_Triumvirate_Prereqs_tt
 				AND = {
 					check_variable = {
-						VOC_Left_Wing_Strength > 4
+						VOC_Left_Wing_STR > 4
 					}
 					check_variable = {
 						VOC_Centre_Wing_Strength > 4

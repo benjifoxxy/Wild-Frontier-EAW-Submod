@@ -147,7 +147,7 @@
     SZ_Corruption_95:0 "Corruption is 95% Investigated"
     SZ_Corruption_100:0 "Corruption is 100% Investigated"
 
-    ### Cuban Anger loc keys
+    ### cuban Anger loc keys
 
     Cuban_Angry_0:0 "The Cubanacan are accepting of our Rule. (0%)"
     Cuban_Angry_5:0 "The Cubanacan are accepting of our Rule. (5%)"
@@ -171,7 +171,7 @@
     Cuban_Angry_95:0 "The Cubanacan are ready to revolt. (95%)"
     Cuban_Angry_100:0 "The Cubanacan are ready to revolt. (100%)"
 
-    ### Cuban Actions loc keys
+    ### cuban Actions loc keys
 
     Cuban_Actions_0:0 "We have taken §9(0/10)§! Actions to appease the Cubanacan."
     Cuban_Actions_1:0 "We have taken §9(1/10)§! Actions to appease the Cubanacan."

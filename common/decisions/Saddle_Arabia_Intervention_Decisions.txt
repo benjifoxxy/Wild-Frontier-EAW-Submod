@@ -215,7 +215,8 @@ Saddle_Arabia_Investment_Decisions = {
 				NOT = {
 					check_variable = {
 						var = Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons
-						value >= 5
+						value 5
+						compare = greater_than_or_equals
 					}
 				}
 			}
@@ -258,7 +259,8 @@ Saddle_Arabia_Investment_Decisions = {
 			NOT = {
 				check_variable = {
 					var = Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles
-					value >= 5
+					value = 5
+					compare = greater_than_or_equals
 				}
 			}
 		}
@@ -294,7 +296,8 @@ Saddle_Arabia_Investment_Decisions = {
 						has_country_flag = Arabia_Dec_2_Taken
 						check_variable = {
 							var = Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons
-							value >= 2
+							value = 2
+							compare = greater_than_or_equals
 						}
 					}
 			}
@@ -702,7 +705,7 @@ Saddle_Arabia_Investment_Decisions = {
 			}
 		}
 		complete_effect = {
-			custom_effect_tooltip = Complete_SK_CW_Category_tt
+			custom_effect_tooltip = Complete_SA_CW_Category_tt
 			set_global_flag = Saddle_Arabia_Crisis_Resolved
 		}
 	}

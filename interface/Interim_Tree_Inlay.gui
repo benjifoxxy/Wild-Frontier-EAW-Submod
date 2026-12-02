@@ -1,33 +1,28 @@
 guiTypes = {
 	containerWindowType = {
 		name = "interim_inlay_1_gui"
-		size = { x = 400 y = 400 }
+		size = { width = 400 height = 400 }
 		moveable = no
 
-		iconType = {
-			name = "background"
+		background = {
+			name = "bg"
 			spriteType = "GFX_interim_inlay_background"
-			position = { x = 0 y = 0 }
-			size = { x = 400 y = 400 }
 		}
 
-		iconType = {
+		progressbarType = {
 			name = "progress_bar_1"
 			spriteType = "GFX_interim_inlay_progress_bar"
 			position = { x = 50 y = 50 }
-			size = { x = 300 y = 20 }
 		}
-		iconType = {
+		progressbarType = {
 			name = "progress_bar_2"
 			spriteType = "GFX_interim_inlay_progress_bar"
 			position = { x = 50 y = 100 }
-			size = { x = 300 y = 20 }
 		}
-		iconType = {
+		progressbarType = {
 			name = "progress_bar_3"
 			spriteType = "GFX_interim_inlay_progress_bar"
 			position = { x = 50 y = 150 }
-			size = { x = 300 y = 20 }
 		}
 
 		instantTextboxType = {
