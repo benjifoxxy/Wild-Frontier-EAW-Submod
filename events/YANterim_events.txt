@@ -12,24 +12,15 @@ country_event = {
 	}
 	option = {
 		name = YANterim.1.a
-		custom_effect_tooltip = yanterim_option_1_effect_tt
-		hidden_effect = {
-			complete_focus = YAN_Interim_Start_Focus
-			clamp_variable = {
-				var = VOC_Left_Wing_STR
-				min = 1
-				max = 10
-			}
-			clamp_variable = {
-				var = VOC_Centre_Wing_STR
-				min = 1
-				max = 10
-			}
-			clamp_variable = {
-				var = VOC_Right_Wing_STR
-				min = 1
-				max = 10
-			}
+		complete_focus = YAN_Interim_Start_Focus
+		set_variable = {
+			VOC_Left_Wing_STR = 5
+		}
+		set_variable = {
+			VOC_Centre_Wing_STR = 5
+		}
+		set_variable = {
+			VOC_Right_Wing_STR = 5
 		}
 	}
 }
