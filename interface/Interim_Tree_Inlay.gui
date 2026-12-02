@@ -1,12 +1,12 @@
 guiTypes = {
 	containerWindowType = {
-		name = "interim_inlay_1_gui" 
+		name = "interim_inlay_1_gui"
 		size = { width = 400 height = 400 }
 		moveable = no
 
 		iconType = {
 			name = "background"
-			spriteType = "GFX_interim_inlay_background" 
+			spriteType = "GFX_interim_inlay_background"
 			position = { x = 0 y = 0 }
 			size = { width = 400 height = 400 }
 		}
@@ -53,12 +53,6 @@ guiTypes = {
 			text = "Interim_Inlay_3_loc"
 			format = left
 			maxwidth = 360
-		}
-		iconType = {
-			name = "background"
-			spriteType = "GFX_interim_inlay_background"
-			position = { x = 0 y = 0 }
-			size = { width = 400 height = 400 }
 		}
 	}
 }

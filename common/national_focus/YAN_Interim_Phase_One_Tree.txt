@@ -17,7 +17,7 @@ focus_tree = {
 		y = 2
 	}
 	inlay_window = {
-		id = interim_inlay_1_gui
+		id = interim_inlay
 		position = {
 			x = 1500
 			y = 500
