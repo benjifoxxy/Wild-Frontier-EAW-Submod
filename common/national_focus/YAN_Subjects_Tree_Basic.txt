@@ -18,7 +18,7 @@ focus_tree = {
 			always = no
 		}
 		completion_reward = {
-			custom_effect_tooltip = nocontenyetfocus
+			custom_effect_tooltip = nocontentyetfocus
 		}
 	}
 }
