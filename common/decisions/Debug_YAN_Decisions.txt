@@ -194,34 +194,9 @@ YAN_Debug_Decisions = {
 			original_tag = YAN
 		}
 		complete_effect = {
-			load_focus_tree = beakavian_emergency_tree_hoorst
-		}
-	}
-	Debug_Corpo_Chud_Tree = {
-		cost = 0
-		allowed = {
-			original_tag = YAN
-		}
-		complete_effect = {
-			load_focus_tree = corpo_chud
-		}
-	}
-	Debug_hoorst_tree_2_tree = {
-		cost = 0
-		allowed = {
-			original_tag = YAN
-		}
-		complete_effect = {
-			load_focus_tree = hoorst_tree_2
-		}
-	}
-	Debug_VOC_Radical_Tree = {
-		cost = 0
-		allowed = {
-			original_tag = YAN
-		}
-		complete_effect = {
-			load_focus_tree = VOC_Radical_Tree
+			load_focus_tree = YAN_Interim_Phase_One_Tree
+			Interim_Tree_South_Zone_Completed = yes
+			set_global_flag = South_Zone_Crisis_Resolved_Won
 		}
 	}
 }

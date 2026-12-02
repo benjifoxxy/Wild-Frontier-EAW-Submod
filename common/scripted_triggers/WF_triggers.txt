@@ -11,3 +11,19 @@ all_original_cores_owned_by_PREV = { # copied from eaw_triggers , thanks jpg for
 		}
 	}
 }
+Interim_Tree_South_Zone_Completed = {
+	custom_trigger_tooltip = {
+		tooltip = Interim_Tree_South_Zone_Completed_tt
+		hidden_trigger = {
+			AND = {
+				has_completed_focus = YAN_Interim_Left_Right_1
+				has_completed_focus = YAN_Interim_Mobile_Warfare_1
+				has_completed_focus = YAN_Interim_Superior_Firepower_1
+				has_completed_focus = YAN_Interim_Grand_Battleplan_1
+				has_completed_focus = YAN_Interim_Mass_Assault_1
+				has_completed_focus = YAN_Interim_Right_Left_1
+				has_global_flag = South_Zone_Crisis_Resolved_Won
+			}
+		}
+	}
+}

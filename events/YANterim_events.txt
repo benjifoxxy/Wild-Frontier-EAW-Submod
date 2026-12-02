@@ -16,19 +16,19 @@ country_event = {
 		hidden_effect = {
 			complete_focus = YAN_Interim_Start_Focus
 			clamp_variable = {
-				var = VOC_Left_Wing_Strength
+				var = VOC_Left_Wing_STR
 				min = 1
-				max = 6
+				max = 10
 			}
 			clamp_variable = {
-				var = VOC_Centre_Wing_Strength
+				var = VOC_Centre_Wing_STR
 				min = 1
-				max = 8
+				max = 10
 			}
 			clamp_variable = {
-				var = VOC_Right_Wing_Strength
+				var = VOC_Right_Wing_STR
 				min = 1
-				max = 6
+				max = 10
 			}
 		}
 	}

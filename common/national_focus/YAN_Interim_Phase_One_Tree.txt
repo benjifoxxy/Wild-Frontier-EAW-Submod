@@ -9,12 +9,19 @@ focus_tree = {
 	}
 	default = no
 	continuous_focus_position = {
-		x = 350
-		y = 1350
+		x = 1600
+		y = 1600
 	}
 	initial_show_position = {
 		x = 0
-		y = 1
+		y = 2
+	}
+	inlay_window = {
+		id = interim_inlay_1_gui
+		position = {
+			x = 0
+			y = 0
+		}
 	}
 	# ============================================
 	# STARTING FOCUS
@@ -37,7 +44,7 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Left_Start
 		icon = GFX_Focus_VOC_Lib
-		x = -5
+		x = -6
 		y = 2
 		cost = 3
 		prerequisite = {
@@ -61,7 +68,7 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Right_Start
 		icon = GFX_Focus_VOC_Chud
-		x = 5
+		x = 6
 		y = 2
 		cost = 3
 		prerequisite = {
@@ -76,7 +83,7 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Left_Left_1
 		icon = GFX_goal_unknown
-		x = -6
+		x = -7
 		y = 3
 		cost = 2
 		prerequisite = {
@@ -86,7 +93,7 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Left_Left_2
 		icon = GFX_goal_unknown
-		x = -6
+		x = -7
 		y = 4
 		cost = 2
 		prerequisite = {
@@ -96,7 +103,7 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Left_Left_3
 		icon = GFX_goal_unknown
-		x = -6
+		x = -7
 		y = 5
 		cost = 2
 		prerequisite = {
@@ -109,7 +116,7 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Left_Right_1
 		icon = GFX_goal_unknown
-		x = -4
+		x = -5
 		y = 3
 		cost = 2
 		prerequisite = {
@@ -119,7 +126,7 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Left_Right_2
 		icon = GFX_goal_unknown
-		x = -4
+		x = -5
 		y = 4
 		cost = 2
 		prerequisite = {
@@ -129,7 +136,7 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Left_Right_3
 		icon = GFX_goal_unknown
-		x = -4
+		x = -5
 		y = 5
 		cost = 2
 		prerequisite = {
@@ -137,58 +144,156 @@ focus_tree = {
 		}
 	}
 	# ============================================
-	# CENTRE LEFT
+	# CENTRE DOCTRINE 1 - MOBILE WARFARE DOCTRINE FOCUSES
 	# ============================================
 	focus = {
-		id = YAN_Interim_Centre_Left_1
+		id = YAN_Interim_Mobile_Warfare_1
+		icon = GFX_goal_unknown
+		x = -3
+		y = 3
+		cost = 2
+		prerequisite = {
+			focus = YAN_Interim_Centre_Start
+		}
+		mutually_exclusive = {
+			focus = YAN_Interim_Superior_Firepower_1
+			focus = YAN_Interim_Grand_Battleplan_1
+			focus = YAN_Interim_Mass_Assault_1
+		}
+	}
+	focus = {
+		id = YAN_Interim_Mobile_Warfare_2
+		icon = GFX_goal_unknown
+		x = -3
+		y = 4
+		cost = 2
+		prerequisite = {
+			focus = YAN_Interim_Mobile_Warfare_1
+		}
+	}
+	focus = {
+		id = YAN_Interim_Mobile_Warfare_3
+		icon = GFX_goal_unknown
+		x = -3
+		y = 5
+		cost = 2
+		prerequisite = {
+			focus = YAN_Interim_Mobile_Warfare_2
+		}
+	}
+	# ============================================
+	# CENTRE DOCTRINE 2 - SUPERIOR FIREPOWER DOCTRINE FOCUSES
+	# ============================================
+	focus = {
+		id = YAN_Interim_Superior_Firepower_1
 		icon = GFX_goal_unknown
 		x = -1
 		y = 3
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Centre_Start }
+		prerequisite = {
+			focus = YAN_Interim_Centre_Start
+		}
+		mutually_exclusive = {
+			focus = YAN_Interim_Mobile_Warfare_1
+			focus = YAN_Interim_Grand_Battleplan_1
+			focus = YAN_Interim_Mass_Assault_1
+		}
 	}
 	focus = {
-		id = YAN_Interim_Centre_Left_2
+		id = YAN_Interim_Superior_Firepower_2
 		icon = GFX_goal_unknown
 		x = -1
 		y = 4
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Centre_Left_1 }
+		prerequisite = {
+			focus = YAN_Interim_Superior_Firepower_1
+		}
 	}
 	focus = {
-		id = YAN_Interim_Centre_Left_3
+		id = YAN_Interim_Superior_Firepower_3
 		icon = GFX_goal_unknown
 		x = -1
 		y = 5
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Centre_Left_2 }
+		prerequisite = {
+			focus = YAN_Interim_Superior_Firepower_2
+		}
 	}
 	# ============================================
-	# CENTRE RIGHT
+	# CENTRE DOCTRINE 3 - GRAND BATTELPLAN FOCUS DOCTRINE
 	# ============================================
 	focus = {
-		id = YAN_Interim_Centre_Right_1
+		id = YAN_Interim_Grand_Battleplan_1
 		icon = GFX_goal_unknown
 		x = 1
 		y = 3
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Centre_Start }
+		prerequisite = {
+			focus = YAN_Interim_Centre_Start
+		}
+		mutually_exclusive = {
+			focus = YAN_Interim_Mobile_Warfare_1
+			focus = YAN_Interim_Superior_Firepower_1
+			focus = YAN_Interim_Mass_Assault_1
+		}
 	}
 	focus = {
-		id = YAN_Interim_Centre_Right_2
+		id = YAN_Interim_Grand_Battleplan_2
 		icon = GFX_goal_unknown
 		x = 1
 		y = 4
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Centre_Right_1 }
+		prerequisite = {
+			focus = YAN_Interim_Grand_Battleplan_1
+		}
 	}
 	focus = {
-		id = YAN_Interim_Centre_Right_3
+		id = YAN_Interim_Grand_Battleplan_3
 		icon = GFX_goal_unknown
 		x = 1
 		y = 5
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Centre_Right_2 }
+		prerequisite = {
+			focus = YAN_Interim_Grand_Battleplan_2
+		}
+	}
+	# ============================================
+	# CENTRE DOCTRINE 4 - MASS ASSAULT DOCTRINE FOCUS
+	# ============================================
+	focus = {
+		id = YAN_Interim_Mass_Assault_1
+		icon = GFX_goal_unknown
+		x = 3
+		y = 3
+		cost = 2
+		prerequisite = {
+			focus = YAN_Interim_Centre_Start
+		}
+		mutually_exclusive = {
+			focus = YAN_Interim_Left_155
+			focus = YAN_Interim_Grand_Battleplan_1
+			focus = YAN_Interim_Superior_Firepower_1
+		}
+	}
+	focus = {
+		id = YAN_Interim_Mass_Assault_2
+		icon = GFX_goal_unknown
+		x = 3
+		y = 4
+		cost = 2
+		prerequisite = {
+			focus = YAN_Interim_Mass_Assault_1
+		}
+	}
+	focus = {
+		id = YAN_Interim_Mass_Assault_3
+		icon = GFX_goal_unknown
+		x = 3
+		y = 5
+		cost = 2
+		prerequisite = {
+			focus = YAN_Interim_Mass_Assault_2
+		}
 	}
 	# ============================================
 	# RIGHT LEFT
@@ -196,26 +301,32 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Right_Left_1
 		icon = GFX_goal_unknown
-		x = 4
+		x = 5
 		y = 3
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Right_Start }
+		prerequisite = {
+			focus = YAN_Interim_Right_Start
+		}
 	}
 	focus = {
 		id = YAN_Interim_Right_Left_2
 		icon = GFX_goal_unknown
-		x = 4
+		x = 5
 		y = 4
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Right_Left_1 }
+		prerequisite = {
+			focus = YAN_Interim_Right_Left_1
+		}
 	}
 	focus = {
 		id = YAN_Interim_Right_Left_3
 		icon = GFX_goal_unknown
-		x = 4
+		x = 5
 		y = 5
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Right_Left_2 }
+		prerequisite = {
+			focus = YAN_Interim_Right_Left_2
+		}
 	}
 	# ============================================
 	# RIGHT RIGHT
@@ -223,26 +334,32 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Right_Right_1
 		icon = GFX_goal_unknown
-		x = 6
+		x = 7
 		y = 3
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Right_Start }
+		prerequisite = {
+			focus = YAN_Interim_Right_Start
+		}
 	}
 	focus = {
 		id = YAN_Interim_Right_Right_2
 		icon = GFX_goal_unknown
-		x = 6
+		x = 7
 		y = 4
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Right_Right_1 }
+		prerequisite = {
+			focus = YAN_Interim_Right_Right_1
+		}
 	}
 	focus = {
 		id = YAN_Interim_Right_Right_3
 		icon = GFX_goal_unknown
-		x = 6
+		x = 7
 		y = 5
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Right_Right_2 }
+		prerequisite = {
+			focus = YAN_Interim_Right_Right_2
+		}
 	}
 	# ============================================
 	# branch finals
@@ -250,7 +367,7 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Left_End
 		icon = GFX_goal_unknown
-		x = -5
+		x = -6
 		y = 6
 		cost = 2
 		prerequisite = {
@@ -259,23 +376,29 @@ focus_tree = {
 		}
 		available = {
 			custom_trigger_tooltip = {
-				tooltip = VOC_Left_Wing_Above_6_trigger_tt
-				check_variable = { VOC_Left_Wing_Strength > 5 }
+				tooltip = VOC_Left_Wing_Above_6_Trigger_tt
+				check_variable = {
+					VOC_Left_Wing_Strength > 5
+				}
 			}
 		}
 	}
-	
 	focus = {
 		id = YAN_Interim_Right_End
 		icon = GFX_goal_unknown
-		x = 5
+		x = 6
 		y = 6
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Right_Left_3 focus = YAN_Interim_Right_Right_3 }
+		prerequisite = {
+			focus = YAN_Interim_Right_Left_3
+			focus = YAN_Interim_Right_Right_3
+		}
 		available = {
 			custom_trigger_tooltip = {
-				tooltip = VOC_Right_Wing_Above_6_trigger_tt
-				check_variable = { VOC_Right_Wing_Strength > 5 }
+				tooltip = VOC_Right_Wing_Above_6_Trigger_tt
+				check_variable = {
+					VOC_Right_Wing_Strength > 5
+				}
 			}
 		}
 	}
@@ -292,8 +415,15 @@ focus_tree = {
 		prerequisite = {
 			focus = YAN_Interim_Left_End
 		}
-		mutually_exclusive = { focus = YAN_Interim_Tree_Ending_Centrist_Centrist }
-		mutually_exclusive = { focus = YAN_Interim_Tree_Ending_Right_Wing }
+		prerequisite = {
+			focus = YAN_Interim_Superior_Firepower_3
+		}
+		mutually_exclusive = {
+			focus = YAN_Interim_Tree_Ending_Centrist_Centrist
+		}
+		mutually_exclusive = {
+			focus = YAN_Interim_Tree_Ending_Right_Wing
+		}
 	}
 	focus = {
 		id = YAN_Interim_Tree_Ending_Centrist_Centrist
@@ -305,41 +435,59 @@ focus_tree = {
 			focus = YAN_Interim_Left_Right_3
 		}
 		prerequisite = {
-			focus = YAN_Interim_Centre_Left_3
-		}
-		prerequisite = {
-			focus = YAN_Interim_Centre_Right_3
+			focus = YAN_Interim_Mobile_Warfare_3
+			focus = YAN_Interim_Superior_Firepower_3
+			focus = YAN_Interim_Grand_Battleplan_3
+			focus = YAN_Interim_Mass_Assault_3
 		}
 		prerequisite = {
 			focus = YAN_Interim_Right_Left_3
 		}
-		mutually_exclusive = { focus = YAN_Interim_Tree_Ending_Left_Wing }
-		mutually_exclusive = { focus = YAN_Interim_Tree_Ending_Right_Wing }
+		mutually_exclusive = {
+			focus = YAN_Interim_Tree_Ending_Left_Wing
+		}
+		mutually_exclusive = {
+			focus = YAN_Interim_Tree_Ending_Right_Wing
+		}
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = VOC_Centre_Wing_Above_8_trigger_tt
-				check_variable = { VOC_Centre_Wing_Strength > 7 }
+				check_variable = {
+					VOC_Centre_Wing_Strength > 7
+				}
 				AND = {
 					NOT = {
 						OR = {
-							check_variable = { VOC_Left_Wing_Strength < 3 }
-							check_variable = { VOC_Right_Wing_Strength < 3 }
+							check_variable = {
+								VOC_Left_Wing_Strength < 3
+							}
+							check_variable = {
+								VOC_Right_Wing_Strength < 3
+							}
 						}
 					}
 				}
 			}
-			
 		}
 	}
 	focus = {
 		id = YAN_Interim_Tree_Ending_Right_Wing
 		icon = GFX_Focus_VOC_Chud
-		x = 3
+		x = 4
 		y = 7
 		cost = 2
-		prerequisite = { focus = YAN_Interim_Right_End }
-		mutually_exclusive = { focus = YAN_Interim_Tree_Ending_Left_Wing }
-		mutually_exclusive = { focus = YAN_Interim_Tree_Ending_Centrist_Centrist }
+		prerequisite = {
+			focus = YAN_Interim_Grand_Battleplan_3
+		}
+		prerequisite = {
+			focus = YAN_Interim_Right_End
+		}
+		mutually_exclusive = {
+			focus = YAN_Interim_Tree_Ending_Left_Wing
+		}
+		mutually_exclusive = {
+			focus = YAN_Interim_Tree_Ending_Centrist_Centrist
+		}
 	}
 	# ============================================
 	# Bonus Focuses
@@ -351,13 +499,7 @@ focus_tree = {
 		y = 8
 		cost = 2
 		allow_branch = {
-			AND = {
-				has_completed_focus = YAN_Interim_Left_Right_1
-				has_completed_focus = YAN_Interim_Centre_Left_1
-				has_completed_focus = YAN_Interim_Centre_Right_1
-				has_completed_focus = YAN_Interim_Right_Left_1
-				has_global_flag = South_Zone_Crisis_Resolved_Won
-			}
+			Interim_Tree_South_Zone_Completed = yes
 		}
 		available = {
 			NOT = {
@@ -371,7 +513,6 @@ focus_tree = {
 			focus = YAN_Interim_South_Zone_Win
 		}
 		completion_reward = {
-			
 		}
 	}
 	focus = {
@@ -381,13 +522,7 @@ focus_tree = {
 		y = 8
 		cost = 2
 		allow_branch = {
-			AND = {
-				has_completed_focus = YAN_Interim_Left_Right_1
-				has_completed_focus = YAN_Interim_Centre_Left_1
-				has_completed_focus = YAN_Interim_Centre_Right_1
-				has_completed_focus = YAN_Interim_Right_Left_1
-				has_global_flag = South_Zone_Crisis_Resolved_Won
-			}
+			Interim_Tree_South_Zone_Completed = yes
 		}
 		available = {
 			NOT = {
@@ -401,7 +536,6 @@ focus_tree = {
 			focus = YAN_Interim_Tree_Ending_Triumvirate
 		}
 		completion_reward = {
-			
 		}
 	}
 	focus = {
@@ -411,13 +545,7 @@ focus_tree = {
 		y = 9
 		cost = 2
 		allow_branch = {
-			AND = {
-				has_completed_focus = YAN_Interim_Left_Right_1
-				has_completed_focus = YAN_Interim_Centre_Left_1
-				has_completed_focus = YAN_Interim_Centre_Right_1
-				has_completed_focus = YAN_Interim_Right_Left_1
-				has_global_flag = South_Zone_Crisis_Resolved_Won
-			}
+			Interim_Tree_South_Zone_Completed = yes
 		}
 		available = {
 			NOT = {
@@ -431,7 +559,6 @@ focus_tree = {
 			focus = YAN_Interim_South_Zone_Loss
 		}
 		completion_reward = {
-			
 		}
 	}
 	focus = {
@@ -447,14 +574,19 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = Interim_Triumvirate_Prereqs_tt
 				AND = {
-					check_variable = { VOC_Left_Wing_Strength > 4 }
-					check_variable = { VOC_Centre_Wing_Strength > 4 }
-					check_variable = { VOC_Right_Wing_Strength > 4 }
+					check_variable = {
+						VOC_Left_Wing_Strength > 4
+					}
+					check_variable = {
+						VOC_Centre_Wing_Strength > 4
+					}
+					check_variable = {
+						VOC_Right_Wing_Strength > 4
+					}
 				}
 			}
 		}
 		completion_reward = {
-			
 		}
 	}
 }

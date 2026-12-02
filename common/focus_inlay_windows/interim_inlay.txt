@@ -1,0 +1,72 @@
+interim_inlay = {
+	window_name = interim_inlay_1_gui
+	internal = yes
+	visible = {
+		original_tag = YAN
+		has_completed_focus = YAN_Interim_Start_Focus
+
+		scripted_progressbars = {
+			progress_bar_1 = {
+				progress = VOC_Left_Wing_STR
+			}
+			progress_bar_2 = {
+				progress = VOC_Centre_Wing_STR
+			}
+			progress_bar_3 = {
+				progress = VOC_Right_Wing_STR
+			}
+		}
+		instantTextboxType = {
+			name = "var1_text"
+			text = "Interim_Inlay_1_loc"
+			position = {
+				x = 20
+				y = 20
+			}
+			font = "hoi_18b"
+
+		}
+		instantTextboxType = {
+			name = "var2_text"
+			text = "Interim_Inlay_2_loc"
+			position = {
+				x = 20
+				y = 70
+			}
+			font = "hoi_18b"
+
+		}
+		instantTextboxType = {
+			name = "var3_text"
+			text = "Interim_Inlay_3_loc"
+			position = {
+				x = 20
+				y = 120
+			}
+			font = "hoi_18b"
+
+		}
+	}
+	scripted_images = { 
+		status_icon_1 = { 
+			icon_high = {
+				check_variable = {
+					var = VOC_Left_Wing_STR
+					value = 10
+				}
+			}
+			icon_medium = {
+				check_variable = {
+					var = VOC_Left_Wing_STR
+					value = 5
+				}
+			}
+			icon_low = {
+				check_variable = {
+					var = VOC_Left_Wing_STR
+					value = 1
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,12 @@
+spriteTypes = {
+	progressbartype = {
+		name = "GFX_interim_inlay_progress_bar"
+		texturefile1 = "gfx/interface/interim/interim_progressbar_full.dds"
+		texturefile2 = "gfx/interface/interim/interim_progressbar_empty.dds"
+		size = {
+			x = 300
+			y = 20
+		}
+		horizontal = yes
+	}
+}
