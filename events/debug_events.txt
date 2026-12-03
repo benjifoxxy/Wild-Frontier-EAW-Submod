@@ -15,6 +15,8 @@ country_event = {
 			change_tag_from = ROOT
 		}
 		set_global_flag = debugFlagStartup
+		country_event = { id = debug_Wild_Frontier_Startup.2 }
+		country_event = { id = debug_Wild_Frontier_Startup.3 days = 30}
 	}
 	hidden = yes
 }
@@ -34,12 +36,12 @@ country_event = {
 	option = {
 		name = debug_Wild_Frontier_Startup.2.a
 		custom_effect_tooltip = Startup_Explanation_tt
-		custom_effect_tooltip = Player_Force_Switched_To_YAN
 		trigger = {
 			NOT = {
 				has_global_flag = debugFlagStartup
 			}
 		}
+		add_political_power = 1
 	}
 	option = {
 		name = debug_Wild_Frontier_Startup.2.b
@@ -48,6 +50,7 @@ country_event = {
 		trigger = {
 			has_global_flag = debugFlagStartup
 		}
+		add_political_power = 1
 	}
 }
 

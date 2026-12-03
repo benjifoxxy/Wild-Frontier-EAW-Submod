@@ -141,7 +141,7 @@ focus_tree = {
 	# ============================================
 	focus = {
 		id = YAN_Interim_Mobile_Warfare_1
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_truck
 		x = -3
 		y = 4
 		cost = 2
@@ -156,7 +156,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Interim_Mobile_Warfare_2
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_armored_air_support
 		x = -3
 		y = 5
 		cost = 2
@@ -166,7 +166,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Interim_Mobile_Warfare_3
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_amphibious_assault
 		x = -3
 		y = 6
 		cost = 2
@@ -179,7 +179,7 @@ focus_tree = {
 	# ============================================
 	focus = {
 		id = YAN_Interim_Superior_Firepower_1
-		icon = GFX_goal_unknown
+		icon = GFX_CTL_V_STEEL
 		x = -1
 		y = 4
 		cost = 2
@@ -194,7 +194,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Interim_Superior_Firepower_2
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_anti_tank_guns
 		x = -1
 		y = 5
 		cost = 2
@@ -204,7 +204,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Interim_Superior_Firepower_3
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_central_planning
 		x = -1
 		y = 6
 		cost = 2
@@ -359,7 +359,7 @@ focus_tree = {
 	# ============================================
 	focus = {
 		id = YAN_Interim_Left_End
-		icon = GFX_goal_unknown
+		icon = GFX_goal_document
 		x = -6
 		y = 7
 		cost = 2
@@ -378,7 +378,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YAN_Interim_Right_End
-		icon = GFX_goal_unknown
+		icon = GFX_goal_document
 		x = 6
 		y = 7
 		cost = 2
