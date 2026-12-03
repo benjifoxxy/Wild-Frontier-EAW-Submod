@@ -1,105 +1,310 @@
 ﻿l_english:
 
- interim_bottom_line:0 "The Bottom Line"
+ # # # YAN_BEGINNING_TREE # # #
 
- interim_bottom_line_desc:0 "Describe this focus."
+ # # #
+ YAN_jewel_south:0 "Jewel of the Orient"
 
+ YAN_jewel_south_desc:0 "Describe this focus."
 
- interim_grand_speech:0 "The Grand Speech"
-
- interim_grand_speech_desc:0 "Describe this focus."
-
-
- interim_hoorst_clique:0 "The Hoorst Clique"
-
- interim_hoorst_clique_desc:0 "Describe this focus."
-
-
- interim_slash_spending:0 "Slash Government Spending"
-
- interim_slash_spending_desc:0 "Describe this focus."
-
-
- YAN_Anarchy_Beakavia:0 "Chaos in Beakavia"
-
- YAN_Anarchy_Beakavia_desc:0 "Describe this focus."
-
+ # # #
 
  YAN_Burea:0 "A Day at the Office"
 
  YAN_Burea_desc:0 "Describe this focus."
 
+ # # #
 
  YAN_Compromise:0 "The Compromise of 1004"
 
  YAN_Compromise_desc:0 "Describe this focus."
 
+ # # #
 
  YAN_Day_Beakavia:0 "The Beakavian Grand Ball"
 
  YAN_Day_Beakavia_desc:0 "Describe this focus."
 
+ # # #
 
  YAN_Disjointed_Government:0 "An Empire in Mourning"
 
  YAN_Disjointed_Government_desc:0 "Describe this focus."
 
+ # # #
 
  YAN_Expand_BSF:0 "Annual KSP Review"
 
  YAN_Expand_BSF_desc:0 "todo - Koloniale Sicherheitspolizei Beakavia"
 
+ # # #
 
  YAN_Fragrance_Connection:0 "The Kirian Connection"
 
  YAN_Fragrance_Connection_desc:0 "Describe this focus."
 
-
- YAN_jewel_south:0 "Jewel of the Orient"
-
- YAN_jewel_south_desc:0 "Describe this focus."
-
-
+ # # #
+ 
  YAN_Observe_East:0 "...Observing the East"
 
  YAN_Observe_East_desc:0 "Describe this focus."
 
+ # # #
 
  YAN_Out_West:0 "Out to the West..."
 
  YAN_Out_West_desc:0 "Describe this focus."
 
+ # # #
 
  YAN_Pay_Our_Respects:0 "§RIt all Comes to Nothing.§!"
 
  YAN_Pay_Our_Respects_desc:0 "Describe this focus."
 
+ # # #
 
  YAN_Royal_Visit:0 "Grover V's Royal Address"
 
  YAN_Royal_Visit_desc:0 "Describe this focus."
 
+ # # #
 
  YAN_Sambovato1:0 "The Sambovato Affair"
 
  YAN_Sambovato1_desc:0 "Describe this focus."
-
-
- YAN_VOC_Bailout:0 "The VOC to the Rescue!"
-
- YAN_VOC_Bailout_desc:0 "Describe this focus."
-
-
- YAN_VOC_Commies:0 "Side with the Liberals"
-
- YAN_VOC_Commies_desc:0 "Describe this focus."
-
-
- YAN_VOC_Moderates:0 "Compromise with the Moderates"
-
- YAN_VOC_Moderates_desc:0 "Describe this focus."
-
+ 
+ # # #
 
  YAN_Zeb_Volk:0 "De Zebrikaaner Volk"
 
  YAN_Zeb_Volk_desc:0 "Describe this focus."
+
+ # # #
+
+ # # # YAN INTERIM SECONDARY TREE # # #
+
+ YAN_Interim_Start_Focus:0 "A Shattered Dream"
+
+ YAN_Interim_Start_Focus_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Left_Start:0 "The Left Wing"
+
+ YAN_Interim_Left_Start_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Centre_Start:0 "The Roots of a New Order"
+
+ YAN_Interim_Centre_Start_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Right_Start:0 "The Right Wing"
+
+ YAN_Interim_Right_Start_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Left_Left_1:0 "TODO"
+
+ YAN_Interim_Left_Left_1_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Left_Left_2:0 "TODO"
+
+ YAN_Interim_Left_Left_2_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Left_Left_3:0 "TODO"
+
+ YAN_Interim_Left_Left_3_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Left_Right_1:0 "TODO"
+
+ YAN_Interim_Left_Right_1_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Left_Right_2:0 "TODO"
+
+ YAN_Interim_Left_Right_2_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Left_Right_3:0 "TODO"
+
+ YAN_Interim_Left_Right_3_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Mobile_Warfare_1:0 "TODO"
+
+ YAN_Interim_Mobile_Warfare_1_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Mobile_Warfare_2:0 "TODO"
+
+ YAN_Interim_Mobile_Warfare_2_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Mobile_Warfare_3:0 "TODO"
+
+ YAN_Interim_Mobile_Warfare_3_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Superior_Firepower_1:0 "TODO"
+
+ YAN_Interim_Superior_Firepower_1_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Superior_Firepower_2:0 "TODO"
+
+ YAN_Interim_Superior_Firepower_2_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Superior_Firepower_3:0 "TODO"
+
+ YAN_Interim_Superior_Firepower_3_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Grand_Battleplan_1:0 "TODO"
+
+ YAN_Interim_Grand_Battleplan_1_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Grand_Battleplan_2:0 "TODO"
+
+ YAN_Interim_Grand_Battleplan_2_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Grand_Battleplan_3:0 "TODO"
+
+ YAN_Interim_Grand_Battleplan_3_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Mass_Assault_1:0 "TODO"
+
+ YAN_Interim_Mass_Assault_1_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Mass_Assault_2:0 "TODO"
+
+ YAN_Interim_Mass_Assault_2_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Mass_Assault_3:0 "TODO"
+
+ YAN_Interim_Mass_Assault_3_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Right_Left_1:0 "TODO"
+
+ YAN_Interim_Right_Left_1_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Right_Left_2:0 "TODO"
+
+ YAN_Interim_Right_Left_2_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Right_Left_3:0 "TODO"
+
+ YAN_Interim_Right_Left_3_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Right_Right_1:0 "TODO"
+
+ YAN_Interim_Right_Right_1_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Right_Right_2:0 "TODO"
+
+ YAN_Interim_Right_Right_2_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Right_Right_3:0 "TODO"
+
+ YAN_Interim_Right_Right_3_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Left_End:0 "A Bill of Rights"
+
+ YAN_Interim_Left_End_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Right_End:0 "Die Radikale Partei"
+
+ YAN_Interim_Right_End_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Tree_Ending_Left_Wing:0 "A Future for All Creaturekind"
+
+ YAN_Interim_Tree_Ending_Left_Wing_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Tree_Ending_Centrist_Centrist:0 "An Eye for An Eye..."
+
+ YAN_Interim_Tree_Ending_Centrist_Centrist_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Tree_Ending_Right_Wing:0 "Flame of Boreas"
+
+ YAN_Interim_Tree_Ending_Right_Wing_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_South_Zone_Loss:0 "Loss For All Griffonkind"
+
+ YAN_Interim_South_Zone_Loss_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_South_Zone_Win:0 "Der Süden Lebt Weiter!"
+
+ YAN_Interim_South_Zone_Win_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_South_Zone_And_Cuban_Review:0 "Vote of No Confidence"
+
+ YAN_Interim_South_Zone_And_Cuban_Review_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Tree_Ending_Tschimbi:0 "todo"
+
+ YAN_Interim_Tree_Ending_Tschimbi_desc:0 "TODO"
+
+ # # #
+
+ YAN_Interim_Tree_Ending_Triumvirate:0 "Establish the Triumvirate"
+
+ YAN_Interim_Tree_Ending_Triumvirate_desc:0 "TODO"
