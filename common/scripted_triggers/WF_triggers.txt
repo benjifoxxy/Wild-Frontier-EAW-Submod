@@ -36,12 +36,14 @@ YAN_Starting_Subjects_Stub_Tree = {
 	custom_trigger_tooltip = {
 		tooltip = YAN_Starting_Subjects_Stub_Tree_tt
 		hidden_trigger = {
-			tag = CER
-			tag = MIZ
-			tag = PUL
-			tag = WAD
-			tag = UBE
-			tag = VOC
+			OR = {
+				tag = CER
+				tag = MIZ
+				tag = PUL
+				tag = WAD
+				tag = UBE
+				tag = VOC
+			}
 		}
 	}
 }
