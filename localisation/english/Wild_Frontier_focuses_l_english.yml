@@ -89,55 +89,55 @@
 
  # # #
 
- YAN_Interim_Left_Start:0 "The Left Wing"
+ YAN_Interim_Left_Start:0 "A Guiding Claw"
 
  YAN_Interim_Left_Start_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Centre_Start:0 "The Roots of a New Order"
+ YAN_Interim_Centre_Start:0 "Corporate Military Complex"
 
  YAN_Interim_Centre_Start_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Right_Start:0 "The Right Wing"
+ YAN_Interim_Right_Start:0 "Exploitation Above All"
 
  YAN_Interim_Right_Start_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Left_Left_1:0 "TODO"
+ YAN_Interim_Left_Left_1:0 "Freedom for the Yanoeans"
 
  YAN_Interim_Left_Left_1_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Left_Left_2:0 "TODO"
+ YAN_Interim_Left_Left_2:0 "Indirect Profiteering"
 
  YAN_Interim_Left_Left_2_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Left_Left_3:0 "TODO"
+ YAN_Interim_Left_Left_3:0 "Equal Infrastructure Models"
 
  YAN_Interim_Left_Left_3_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Left_Right_1:0 "TODO"
+ YAN_Interim_Left_Right_1:0 "Banking Protections"
 
  YAN_Interim_Left_Right_1_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Left_Right_2:0 "TODO"
+ YAN_Interim_Left_Right_2:0 "Housing Incentives"
 
  YAN_Interim_Left_Right_2_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Left_Right_3:0 "TODO"
+ YAN_Interim_Left_Right_3:0 "Elders into Representatives"
 
  YAN_Interim_Left_Right_3_desc:0 "TODO"
 
@@ -149,7 +149,7 @@
 
  # # #
 
- YAN_Interim_Mobile_Warfare_2:0 "Creative Licensing"
+ YAN_Interim_Mobile_Warfare_2:0 "Creative Licensing Strategies"
 
  YAN_Interim_Mobile_Warfare_2_desc:0 "TODO"
 
@@ -215,19 +215,19 @@
 
  # # #
 
- YAN_Interim_Right_Left_1:0 "TODO"
+ YAN_Interim_Right_Left_1:0 "To the Highest Bidder"
 
  YAN_Interim_Right_Left_1_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Right_Left_2:0 "TODO"
+ YAN_Interim_Right_Left_2:0 "Plug The Gaps"
 
  YAN_Interim_Right_Left_2_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Right_Left_3:0 "TODO"
+ YAN_Interim_Right_Left_3:0 "Loan Entrapment"
 
  YAN_Interim_Right_Left_3_desc:0 "TODO"
 
@@ -251,19 +251,19 @@
 
  # # #
 
- YAN_Interim_Left_End:0 "A Bill of Rights"
+ YAN_Interim_Left_End:0 "Bureau of Public Welfare"
 
  YAN_Interim_Left_End_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Right_End:0 "Die Radikale Partei"
+ YAN_Interim_Right_End:0 "Slavery in All But Name"
 
  YAN_Interim_Right_End_desc:0 "TODO"
 
  # # #
 
- YAN_Interim_Tree_Ending_Left_Wing:0 "A Future for All Creaturekind"
+ YAN_Interim_Tree_Ending_Left_Wing:0 "Into the Future, Together"
 
  YAN_Interim_Tree_Ending_Left_Wing_desc:0 "TODO"
 
@@ -275,7 +275,7 @@
 
  # # #
 
- YAN_Interim_Tree_Ending_Right_Wing:0 "Flame of Boreas"
+ YAN_Interim_Tree_Ending_Right_Wing:0 "The Griffon Right To Rule"
 
  YAN_Interim_Tree_Ending_Right_Wing_desc:0 "TODO"
 
