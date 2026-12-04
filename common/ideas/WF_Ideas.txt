@@ -68,12 +68,6 @@ ideas = {
 				}
 			}
 		}
-		Bribe_Ewal_Idea = {
-			picture = gfx
-			modifier = {
-				political_power_factor = -0.05
-			}
-		}
 		YAN_STM_Loans_Granted_Idea = {
 			picture = gfx
 			modifier = {
@@ -184,46 +178,6 @@ ideas = {
 				political_power_factor = -0.2
 			}
 		}
-		YAN_Hoorst_Grand_Speech_1_Cheap = {
-			picture = GFX_idea_NOR_printing_money
-			allowed = {
-				always = yes
-			}
-			modifier = {
-				stability_weekly = 0.01
-				political_power_gain = 1
-			}
-		}
-		YAN_Hoorst_Grand_Speech_1_Navy = {
-			picture = GFX_goal_radio
-			allowed = {
-				always = yes
-			}
-			modifier = {
-				stability_weekly = 0.01
-				political_power_gain = 1
-			}
-		}
-		YAN_Hoorst_Grand_Speech_1_Air = {
-			picture = GFX_goal_radio
-			allowed = {
-				always = yes
-			}
-			modifier = {
-				stability_weekly = 0.01
-				political_power_gain = 1
-			}
-		}
-		YAN_Hoorst_Grand_Speech_1_Cultural = {
-			picture = GFX_goal_radio
-			allowed = {
-				always = yes
-			}
-			modifier = {
-				stability_weekly = 0.01
-				political_power_gain = 1
-			}
-		}
 		YAN_Radar_Array_Construction_Effort = {
 			picture = JER_legacy_of_coltbert
 			allowed = {
@@ -242,38 +196,8 @@ ideas = {
 			modifier = {
 			}
 		}
-		YAN_Griffische_Culture_Idea = {
-			picture = GFX_goal_griffon_books
-			allowed = {
-				always = yes
-			}
-		}
-		YAN_Zebrikaaner_Culture_Idea = {
-			picture = GFX_idea_EQC_griffon_minorities1
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
-		YAN_Sudzebra_Culture_Idea = {
-			picture = GFX_idea_GRW_war_of_liberation
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
 		YAN_Open_Defiance_Idea = {
 			picture = HUN_the_rakosi_battalion_idea
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
-		YAN_Der_Kulturkampf_Idea = {
-			picture = GFX_goal_navy_hat_ships
 			allowed = {
 				always = yes
 			}
@@ -353,54 +277,6 @@ ideas = {
 			modifier = {
 			}
 		}
-		YAN_Colonial_Administration_Idea = {
-			picture = RAJ_external_investments
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
-		YAN_Warlord_Administration_Idea = {
-			picture = SIA_bloodlusted_irredentism
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
-		YAN_Benign_Administration_Idea = {
-			picture = generic_agrarian_society
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
-		YAN_Naval_Administration_Idea = {
-			picture = generic_coastal_defense_ships
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
-		YAN_Local_Administration_Idea = {
-			picture = HUN_secret_rearmament
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
-		YAN_Corporate_Administration_Idea = {
-			picture = GFX_goal_bag_of_money_pony_griffon
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
 		YAN_Wild_Frontier_Idea = {
 			picture = isolation
 			allowed = {
@@ -417,22 +293,6 @@ ideas = {
 			modifier = {
 			}
 		}
-		YAN_Ignored_Slavery_Idea = {
-			picture = GFX_goal_PENAL
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
-		YAN_Status_Quo_Idea = {
-			picture = hol_aloof_neutrality
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
 		YAN_Clique_Diplomacy = {
 			picture = MAN_garrison_shortcomings_lvl_1
 			allowed = {
@@ -443,14 +303,6 @@ ideas = {
 		}
 		YAN_War_Tourism_Idea = {
 			picture = CES_jungle_acclimatization
-			allowed = {
-				always = yes
-			}
-			modifier = {
-			}
-		}
-		YAN_Hoorst_Martial_Law_CW = {
-			picture = GFX
 			allowed = {
 				always = yes
 			}

@@ -375,6 +375,7 @@ focus_tree = {
 				}
 			}
 		}
+		mutually_exclusive = { focus = YAN_Interim_Right_End }
 	}
 	focus = {
 		id = YAN_Interim_Right_End
@@ -394,6 +395,7 @@ focus_tree = {
 				}
 			}
 		}
+		mutually_exclusive = { focus = YAN_Interim_Left_End }
 	}
 	# ============================================
 	# Tree Endings
@@ -466,7 +468,7 @@ focus_tree = {
 	focus = {
 		id = YAN_Interim_Tree_Ending_Right_Wing
 		icon = GFX_Focus_VOC_Chud
-		x = 4
+		x = 3
 		y = 8
 		cost = 2
 		prerequisite = {

@@ -21,16 +21,12 @@ set_technology = {
 	marines = 1
 }
 actually_fix_weapon_techs = yes
-add_ideas = { 
-    
+add_ideas = {     
     tribal_society 
     poor_science_base 
     lack_of_scientists 
     primitive_economy 
     closed_economy 
-    YAN_Sudzebra_Culture_Idea
-    YAN_Naval_Administration_Idea
-
 }
 
 set_cosmetic_tag = MIZ_cosmetic
