@@ -689,7 +689,7 @@ country_event = {
 				exists = yes
 			}
 		}
-		activate_mission = Chisimbi_Zeblu_Aggression_Mission
+		activate_mission = Chisimbi_Zeblu_Invade_ZOO_and_ROA
 		hidden_effect = {
 			set_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
 			clamp_variable = {

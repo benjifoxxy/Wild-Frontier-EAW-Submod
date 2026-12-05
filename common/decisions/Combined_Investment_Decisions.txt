@@ -526,7 +526,33 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 	}
-	Chisimbi_Zeblu_Invade_Direct_Mission_1 = {
+	Chisimbi_Zeblu_Invade_ZOO_and_ROA = {
+		icon = generic_civil_war
+		selectable_mission = no
+		days_mission_timeout = 250
+		activation = {
+			always = no
+		}
+		allowed = {
+			original_tag = YAN
+		}
+		ZLU = {
+			war_with_on_timeout = ZOO
+		}
+		timeout_effect = {
+			ZLU = {
+				declare_war_on = {
+					target = ZOO
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = ROA
+					type = annex_everything
+				}
+			}
+		}
+	}
+	Chisimbi_Zeblu_Invade_Direct_Mission_1 = { # Countdown to War
 		# invasion begin
 		icon = generic_civil_war
 		selectable_mission = no
@@ -544,7 +570,7 @@ Investment_Decisions_Combined_Category = {
 			custom_effect_tooltip = YAN_Declare_On_Zeblu_Direct_tt
 		}
 	}
-	Chisimbi_Zeblu_Invade_Direct_Mission_2 = {
+	Chisimbi_Zeblu_Invade_Direct_Mission_2 = { # Timeout while at War
 		# invasion mission timeout
 		icon = generic_civil_war
 		selectable_mission = no
@@ -560,7 +586,7 @@ Investment_Decisions_Combined_Category = {
 		}
 	}
 	# # # # # -- Zeblu Monster of the East Missions --- # # # # # 
-	Chisimbi_Zeblu_Schizophrenia_Mission = {
+	Chisimbi_Zeblu_Anger_Check_Mission = {
 		icon = generic_civil_war
 		selectable_mission = no
 		days_mission_timeout = 200
@@ -580,7 +606,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 	}
-	Chisimbi_Zeblu_Schizo_Decision_1 = {
+	Chisimbi_Zeblu_Anger_Decision_1 = {
 		# costs infantry equipment
 		custom_cost_trigger = {
 			has_equipment = {
@@ -613,7 +639,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 	}
-	Chisimbi_Zeblu_Schizo_Decision_2 = {
+	Chisimbi_Zeblu_Anger_Decision_2 = {
 		# costs command power
 		custom_cost_trigger = {
 			has_command_power > 34
@@ -641,7 +667,7 @@ Investment_Decisions_Combined_Category = {
 			add_command_power = -35
 		}
 	}
-	Chisimbi_Zeblu_Schizo_Decision_3 = {
+	Chisimbi_Zeblu_Anger_Decision_3 = {
 		# costs political power
 		custom_cost_trigger = {
 			has_political_power > 74
@@ -669,7 +695,7 @@ Investment_Decisions_Combined_Category = {
 			add_political_power = -75
 		}
 	}
-	Chisimbi_Zeblu_Schizo_Decision_4 = {
+	Chisimbi_Zeblu_Anger_Decision_4 = {
 		# costs land experience and manpower
 		custom_cost_trigger = {
 			has_army_experience > 34
@@ -702,7 +728,7 @@ Investment_Decisions_Combined_Category = {
 			add_manpower = -2500
 		}
 	}
-	Chisimbi_Zeblu_Schizo_Decision_5 = {
+	Chisimbi_Zeblu_Anger_Decision_5 = {
 		# transport planes
 		custom_cost_trigger = {
 			has_equipment = {
@@ -1950,7 +1976,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 	}
-	Tourism_Bonus_Explainer = {
+	South_Zone_Tourism_Bonus_Explainer = {
 		# all the bonuses explained.
 		visible = {
 			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
