@@ -1,192 +1,527 @@
-﻿    l_english:
+﻿l_english:
 
-    # Zeblu "Monster of the East" loc
+ ### Zeblu "Monster of the East" loc
 
-    Zeblu_C_S_0:0 "The Zeblu Warbands are ill-equipped. (0/5)"
-    Zeblu_C_S_1:0 "The Zeblu Warbands are sparsely equipped. (1/5)"
-    Zeblu_C_S_2:0 "The Zeblu Warbands are beginning to organize into §9Structured Formations§!. (2/5)"
-    Zeblu_C_S_3:0 "The Zeblu Warbands are now organized into §9Disciplined Formations§!. (3/5)"
-    Zeblu_C_S_4:0 "The ZLA (§tZeblu Liberation Army§!) are forming §1Ideological Detachments§!. §8We should think carefully about funding them any further§!. (4/5)"
-    Zeblu_C_S_5:0 "§RYou just had to stick your Beak in, didn't you?§!"    
+ Zeblu_C_S_0:0 "The Zeblu Warbands are ill-equipped. (0/5)"
 
-    # Light Weapon Stash Scripted Loc for Saddle Arabia CW
+ Zeblu_C_S_1:0 "The Zeblu Warbands are sparsely equipped. (1/5)"
 
-    SA_CW_LW_Stash_0:0 "§REmpty§!"
-    SA_CW_LW_Stash_1:0 "1 Thousand Rifles (20% Full)"
-    SA_CW_LW_Stash_2:0 "2 Thousand Rifles (40% Full)"
-    SA_CW_LW_Stash_3:0 "3 Thousand Rifles (60% Full)"
-    SA_CW_LW_Stash_4:0 "4 Thousand Rifles (80% Full)"
-    SA_CW_LW_Stash_5:0 "5 Thousand Rifles (§C100%§! Full)"
+ Zeblu_C_S_2:0 "The Zeblu Warbands are beginning to organize into §9Structured Formations§!. (2/5)"
 
-    # Heavy Weapon Stash Scripted Loc for Saddle Arabia CW
+ Zeblu_C_S_3:0 "The Zeblu Warbands are now organized into §9Disciplined Formations§!. (3/5)"
 
-    SA_CW_HW_Stash_0:0 "§REmpty§!"
-    SA_CW_HW_Stash_1:0 "25 Artillery Cannons (20% Full)"
-    SA_CW_HW_Stash_2:0 "50 Artillery Cannons (40% Full)"
-    SA_CW_HW_Stash_3:0 "75 Artillery Cannons (60% Full)"
-    SA_CW_HW_Stash_4:0 "100 Artillery Cannons (80% Full)"
-    SA_CW_HW_Stash_5:0 "125 Artillery Cannons (§C100%§! Full)"
+ Zeblu_C_S_4:0 "The ZLA (§tZeblu Liberation Army§!) are forming §1Ideological Detachments§!. §8We should think carefully about funding them any further§!. (4/5)"
 
-    # Light Vehicles Stash Scripted Loc for Saddle Arabia CW
+ Zeblu_C_S_5:0 "§RYou just had to stick your Beak in, didn't you?§!"
 
-    SA_CW_LV_Stash_0:0 "§REmpty§!"
-    SA_CW_LV_Stash_1:0 "10 Light Armoured Vehicles (20% Full)"
-    SA_CW_LV_Stash_2:0 "20 Light Armoured Vehicles (40% Full)"
-    SA_CW_LV_Stash_3:0 "30 Light Armoured Vehicles (60% Full)"
-    SA_CW_LV_Stash_4:0 "40 Light Armoured Vehicles (80% Full)"
-    SA_CW_LV_Stash_5:0 "50 Light Armoured Vehicles (§C100%§! Full)"
+ ### Light Weapon Stash Scripted Loc for Saddle Arabia CW
 
-    ### Stormland Decision - Ikvus Happiness
+ SA_CW_LW_Stash_0:0 "§REmpty§!"
 
-    Ikvus_Happiness_0:0 "Ikvus Happy 0"
-    Ikvus_Happiness_1:0 "Ikvus Happy 1"
-    Ikvus_Happiness_2:0 "Ikvus Happy 2"
-    Ikvus_Happiness_3:0 "Ikvus Happy 3"
-    Ikvus_Happiness_4:0 "Ikvus Happy 4"
-    Ikvus_Happiness_5:0 "Ikvus Happy 5"
-    Ikvus_Happiness_6:0 "Ikvus Happy 6"
-    Ikvus_Happiness_7:0 "Ikvus Happy 7"
-    Ikvus_Happiness_8:0 "Ikvus Happy 8"
-    Ikvus_Happiness_9:0 "Ikvus Happy 9"
-    Ikvus_Happiness_10:0 "Ikvus Happy 10"
+ SA_CW_LW_Stash_1:0 "1 Thousand Rifles (20% Full)"
 
-    ### Saddle Arabia - Faisal Happiness
+ SA_CW_LW_Stash_2:0 "2 Thousand Rifles (40% Full)"
 
-    Faisal_Happiness_0:0 "Faisal Happy 0"
-    Faisal_Happiness_1:0 "Faisal Happy 1"
-    Faisal_Happiness_2:0 "Faisal Happy 2"
-    Faisal_Happiness_3:0 "Faisal Happy 3"
-    Faisal_Happiness_4:0 "Faisal Happy 4"
-    Faisal_Happiness_5:0 "Faisal Happy 5"
-    Faisal_Happiness_6:0 "Faisal Happy 6"
-    Faisal_Happiness_7:0 "Faisal Happy 7"
-    Faisal_Happiness_8:0 "Faisal Happy 8"
-    Faisal_Happiness_9:0 "Faisal Happy 9"
-    Faisal_Happiness_10:0 "Faisal Happy 10"
+ SA_CW_LW_Stash_3:0 "3 Thousand Rifles (60% Full)"
 
-    ### Imba Zaru Zebra Prince Happiness
+ SA_CW_LW_Stash_4:0 "4 Thousand Rifles (80% Full)"
 
-    Prince_Happiness_0:0 "Prince CW Happiness Influence 0"
-    Prince_Happiness_1:0 "Prince CW Happiness Influence 1"
-    Prince_Happiness_2:0 "Prince CW Happiness Influence 2"
-    Prince_Happiness_3:0 "Prince CW Happiness Influence 3"
-    Prince_Happiness_4:0 "Prince CW Happiness Influence 4"
-    Prince_Happiness_5:0 "Prince CW Happiness Influence 5"
+ SA_CW_LW_Stash_5:0 "5 Thousand Rifles (§C100%§! Full)"
 
-    ### Imba Zaru Griffon Council Happiness
+ ### Heavy Weapon Stash Scripted Loc for Saddle Arabia CW
 
-    Griff_CW_Happiness_0:0 "Griff CW Happiness Influence 0"
-    Griff_CW_Happiness_1:0 "Griff CW Happiness Influence 1"
-    Griff_CW_Happiness_2:0 "Griff CW Happiness Influence 2"
-    Griff_CW_Happiness_3:0 "Griff CW Happiness Influence 3"
-    Griff_CW_Happiness_4:0 "Griff CW Happiness Influence 4"
-    Griff_CW_Happiness_5:0 "Griff CW Happiness Influence 5"
+ SA_CW_HW_Stash_0:0 "§REmpty§!"
 
-    ### South Zone Strengths
+ SA_CW_HW_Stash_1:0 "25 Artillery Cannons (20% Full)"
 
-    SZ_Merc_Strength_0:0 "Non-Existant (0)"
-    SZ_Merc_Strength_1:0 "Small Bands of Looters (1)"
-    SZ_Merc_Strength_2:0 "Methodical Banditry (2)"
-    SZ_Merc_Strength_3:0 "Attractive Prospect (3)"
-    SZ_Merc_Strength_4:0 "Disciplined Formations (4)"
-    SZ_Merc_Strength_5:0 "Modern Military Equipped (5)"
+ SA_CW_HW_Stash_2:0 "50 Artillery Cannons (40% Full)"
 
-    SZ_Zebra_Strength_0:0 "Scorched Earth (0)"
-    SZ_Zebra_Strength_1:0 "Loose Settlements (1)"
-    SZ_Zebra_Strength_2:0 "Logistic Raids (2)"
-    SZ_Zebra_Strength_3:0 "Religious Fantacisicm (3)"
-    SZ_Zebra_Strength_4:0 "Creating Weapon Caches (4)"
-    SZ_Zebra_Strength_5:0 "Dare to Die Corps (5)"
+ SA_CW_HW_Stash_3:0 "75 Artillery Cannons (60% Full)"
 
-    ### South Zone Heli Investment
+ SA_CW_HW_Stash_4:0 "100 Artillery Cannons (80% Full)"
 
-    South_Zone_Heli_Invest_0:0 "Helicopter Development has not begun in the South Zone. (0/3)"
-    South_Zone_Heli_Invest_1:0 "Helicopter Development is it's early stages in the South Zone. (1/3)"
-    South_Zone_Heli_Invest_2:0 "Helicopter Development is in the testing phases and is nearly ready for implementation. (2/3)"
-    South_Zone_Heli_Invest_3:0 "Helicopter Development is Complete and research has been shared with the Troops of Mexikstadt. (3/3)"
+ SA_CW_HW_Stash_5:0 "125 Artillery Cannons (§C100%§! Full)"
 
-    ### South Zone Air Supply
+ ### Light Vehicles Stash Scripted Loc for Saddle Arabia CW
 
-    SZ_Air_Supply_0:0 "Air Supply in the South Zone is at Level 0"
-    SZ_Air_Supply_1:0 "Air Supply in the South Zone is at Level 1"
-    SZ_Air_Supply_2:0 "Air Supply in the South Zone is at Level 2"
-    SZ_Air_Supply_3:0 "Air Supply in the South Zone is at Level 3"
-    SZ_Air_Supply_4:0 "Air Supply in the South Zone is at Level 4"
-    SZ_Air_Supply_5:0 "Air Supply in the South Zone is at Level 5"
+ SA_CW_LV_Stash_0:0 "§REmpty§!"
 
-    ### South Zone Tourism
+ SA_CW_LV_Stash_1:0 "10 Light Armoured Vehicles (20% Full)"
 
-    SZ_Tourism_Crisis_0:0 "Completely Unsafe for Tourism (0)"
-    SZ_Tourism_Crisis_1:0 "Only the Most Daring (1)"
-    SZ_Tourism_Crisis_2:0 "Dangerous but Doable (2)"
-    SZ_Tourism_Crisis_3:0 "Generally Okay (3)"
-    SZ_Tourism_Crisis_4:0 "Complete Safety (4)"
-    SZ_Tourism_Crisis_5:0 "So Safe it's Boring (5)"
+ SA_CW_LV_Stash_2:0 "20 Light Armoured Vehicles (40% Full)"
 
-    ### South Zone Corruption loc keys
+ SA_CW_LV_Stash_3:0 "30 Light Armoured Vehicles (60% Full)"
 
-    SZ_Corruption_0:0 "Corruption is 0% Investigated"
-    SZ_Corruption_5:0 "Corruption is 5% Investigated"
-    SZ_Corruption_10:0 "Corruption is 10% Investigated"
-    SZ_Corruption_15:0 "Corruption is 15% Investigated"
-    SZ_Corruption_20:0 "Corruption is 20% Investigated"
-    SZ_Corruption_25:0 "Corruption is 25% Investigated"
-    SZ_Corruption_30:0 "Corruption is 30% Investigated"
-    SZ_Corruption_35:0 "Corruption is 35% Investigated"
-    SZ_Corruption_40:0 "Corruption is 40% Investigated"
-    SZ_Corruption_45:0 "Corruption is 45% Investigated"
-    SZ_Corruption_50:0 "Corruption is 50% Investigated"
-    SZ_Corruption_55:0 "Corruption is 55% Investigated"
-    SZ_Corruption_60:0 "Corruption is 60% Investigated"
-    SZ_Corruption_65:0 "Corruption is 65% Investigated"
-    SZ_Corruption_70:0 "Corruption is 70% Investigated"
-    SZ_Corruption_75:0 "Corruption is 75% Investigated"
-    SZ_Corruption_80:0 "Corruption is 80% Investigated"
-    SZ_Corruption_85:0 "Corruption is 85% Investigated"
-    SZ_Corruption_90:0 "Corruption is 90% Investigated"
-    SZ_Corruption_95:0 "Corruption is 95% Investigated"
-    SZ_Corruption_100:0 "Corruption is 100% Investigated"
+ SA_CW_LV_Stash_4:0 "40 Light Armoured Vehicles (80% Full)"
 
-    ### cuban Anger loc keys
+ SA_CW_LV_Stash_5:0 "50 Light Armoured Vehicles (§C100%§! Full)"
 
-    Cuban_Angry_0:0 "The Cubanacan are accepting of our Rule. (0%)"
-    Cuban_Angry_5:0 "The Cubanacan are accepting of our Rule. (5%)"
-    Cuban_Angry_10:0 "The Cubanacan are content with our Rule. (10%)"
-    Cuban_Angry_15:0 "The Cubanacan are content with our Rule. (15%)"
-    Cuban_Angry_20:0 "The Cubanacan are ambivalent to our Rule. (20%)"
-    Cuban_Angry_25:0 "The Cubanacan are ambivalent to our Rule. (25%)"
-    Cuban_Angry_30:0 "The Cubanacan are suspicious of our Rule. (30%)"
-    Cuban_Angry_35:0 "The Cubanacan are suspicious of our Rule. (35%)"
-    Cuban_Angry_40:0 "The Cubanacan are upset with our Rule. (40%)"
-    Cuban_Angry_45:0 "The Cubanacan are upset with our Rule. (45%)"
-    Cuban_Angry_50:0 "The Cubanacan are upset with our Rule. (50%)"
-    Cuban_Angry_55:0 "The Cubanacan are upset with our Rule. (55%)"
-    Cuban_Angry_60:0 "The Cubanacan are angry with our Rule. (60%)"
-    Cuban_Angry_65:0 "The Cubanacan are angry with our Rule. (65%)"
-    Cuban_Angry_70:0 "The Cubanacan are resistant to our Rule. (70%)"
-    Cuban_Angry_75:0 "The Cubanacan are resistant to our Rule. (75%)"
-    Cuban_Angry_80:0 "The Cubanacan are militant against our Rule. (80%)"
-    Cuban_Angry_85:0 "The Cubanacan are militant against our Rule. (85%)"
-    Cuban_Angry_90:0 "The Cubanacan are militant against our Rule. (90%)"
-    Cuban_Angry_95:0 "The Cubanacan are ready to revolt. (95%)"
-    Cuban_Angry_100:0 "The Cubanacan are ready to revolt. (100%)"
+ ### Stormland Decision - Ikvus Happiness
 
-    ### cuban Actions loc keys
+ Ikvus_Happiness_0:0 "Ikvus Happy 0"
 
-    Cuban_Actions_0:0 "We have taken §9(0/10)§! Actions to appease the Cubanacan."
-    Cuban_Actions_1:0 "We have taken §9(1/10)§! Actions to appease the Cubanacan."
-    Cuban_Actions_2:0 "We have taken §9(2/10)§! Actions to appease the Cubanacan."
-    Cuban_Actions_3:0 "We have taken §9(3/10)§! Actions to appease the Cubanacan."
-    Cuban_Actions_4:0 "We have taken §9(4/10)§! Actions to appease the Cubanacan."
-    Cuban_Actions_5:0 "We have taken §9(5/10)§! Actions to appease the Cubanacan."
-    Cuban_Actions_6:0 "We have taken §9(6/10)§! Actions to appease the Cubanacan."
-    Cuban_Actions_7:0 "We have taken §9(7/10)§! Actions to appease the Cubanacan."
-    Cuban_Actions_8:0 "We have taken §9(8/10)§! Actions to appease the Cubanacan."
-    Cuban_Actions_9:0 "We have taken §9(9/10)§! Actions to appease the Cubanacan."
-    Cuban_Actions_10:0 "We have taken §9(10/10)§! Actions to appease the Cubanacan."
+ Ikvus_Happiness_1:0 "Ikvus Happy 1"
 
-    ### Interim Inlay experiments
+ Ikvus_Happiness_2:0 "Ikvus Happy 2"
 
-    Interim_Inlay_1_loc:0 "[?VOC_Left_Wing_STR|0]"
-    Interim_Inlay_2_loc:0 "[?VOC_Centre_Wing_STR|0]"
-    Interim_Inlay_3_loc:0 "[?VOC_Right_Wing_STR|0]"
+ Ikvus_Happiness_3:0 "Ikvus Happy 3"
+
+ Ikvus_Happiness_4:0 "Ikvus Happy 4"
+
+ Ikvus_Happiness_5:0 "Ikvus Happy 5"
+
+ Ikvus_Happiness_6:0 "Ikvus Happy 6"
+
+ Ikvus_Happiness_7:0 "Ikvus Happy 7"
+
+ Ikvus_Happiness_8:0 "Ikvus Happy 8"
+
+ Ikvus_Happiness_9:0 "Ikvus Happy 9"
+
+ Ikvus_Happiness_10:0 "Ikvus Happy 10"
+
+ ### Saddle Arabia - Faisal Happiness
+
+ Faisal_Happiness_0:0 "Faisal Happy 0"
+
+ Faisal_Happiness_1:0 "Faisal Happy 1"
+
+ Faisal_Happiness_2:0 "Faisal Happy 2"
+
+ Faisal_Happiness_3:0 "Faisal Happy 3"
+
+ Faisal_Happiness_4:0 "Faisal Happy 4"
+
+ Faisal_Happiness_5:0 "Faisal Happy 5"
+
+ Faisal_Happiness_6:0 "Faisal Happy 6"
+
+ Faisal_Happiness_7:0 "Faisal Happy 7"
+
+ Faisal_Happiness_8:0 "Faisal Happy 8"
+
+ Faisal_Happiness_9:0 "Faisal Happy 9"
+
+ Faisal_Happiness_10:0 "Faisal Happy 10"
+
+ ### Imba Zaru Zebra Prince Happiness
+
+ Prince_Happiness_0:0 "Prince CW Happiness Influence 0"
+
+ Prince_Happiness_1:0 "Prince CW Happiness Influence 1"
+
+ Prince_Happiness_2:0 "Prince CW Happiness Influence 2"
+
+ Prince_Happiness_3:0 "Prince CW Happiness Influence 3"
+
+ Prince_Happiness_4:0 "Prince CW Happiness Influence 4"
+
+ Prince_Happiness_5:0 "Prince CW Happiness Influence 5"
+
+ ### Imba Zaru Griffon Council Happiness
+
+ Griff_CW_Happiness_0:0 "Griff CW Happiness Influence 0"
+
+ Griff_CW_Happiness_1:0 "Griff CW Happiness Influence 1"
+
+ Griff_CW_Happiness_2:0 "Griff CW Happiness Influence 2"
+
+ Griff_CW_Happiness_3:0 "Griff CW Happiness Influence 3"
+
+ Griff_CW_Happiness_4:0 "Griff CW Happiness Influence 4"
+
+ Griff_CW_Happiness_5:0 "Griff CW Happiness Influence 5"
+
+ ### South Zone Strengths
+
+ SZ_Merc_Strength_0:0 "Non-Existent (0)"
+
+ SZ_Merc_Strength_1:0 "Small Bands of Looters (1)"
+
+ SZ_Merc_Strength_2:0 "Methodical Banditry (2)"
+
+ SZ_Merc_Strength_3:0 "Attractive Prospect (3)"
+
+ SZ_Merc_Strength_4:0 "Disciplined Formations (4)"
+
+ SZ_Merc_Strength_5:0 "Modern Military Equipped (5)"
+
+ SZ_Zebra_Strength_0:0 "Scorched Earth (0)"
+
+ SZ_Zebra_Strength_1:0 "Loose Settlements (1)"
+
+ SZ_Zebra_Strength_2:0 "Logistic Raids (2)"
+
+ SZ_Zebra_Strength_3:0 "Religious Fanaticism (3)"
+
+ SZ_Zebra_Strength_4:0 "Creating Weapon Caches (4)"
+
+ SZ_Zebra_Strength_5:0 "Dare to Die Corps (5)"
+
+ ### South Zone Heli Investment
+
+ South_Zone_Heli_Invest_0:0 "Helicopter Development has not begun in the South Zone. (0/3)"
+
+ South_Zone_Heli_Invest_1:0 "Helicopter Development is in its early stages in the South Zone. (1/3)"
+
+ South_Zone_Heli_Invest_2:0 "Helicopter Development is in the testing phases and is nearly ready for implementation. (2/3)"
+
+ South_Zone_Heli_Invest_3:0 "Helicopter Development is Complete and research has been shared with the Troops of Mexikstadt. (3/3)"
+
+ ### South Zone Air Supply
+
+ SZ_Air_Supply_0:0 "Air Supply in the South Zone is at Level 0"
+
+ SZ_Air_Supply_1:0 "Air Supply in the South Zone is at Level 1"
+
+ SZ_Air_Supply_2:0 "Air Supply in the South Zone is at Level 2"
+
+ SZ_Air_Supply_3:0 "Air Supply in the South Zone is at Level 3"
+
+ SZ_Air_Supply_4:0 "Air Supply in the South Zone is at Level 4"
+
+ SZ_Air_Supply_5:0 "Air Supply in the South Zone is at Level 5"
+
+ ### South Zone Tourism
+
+ SZ_Tourism_Crisis_0:0 "Completely Unsafe for Tourism (0)"
+
+ SZ_Tourism_Crisis_1:0 "Only the Most Daring (1)"
+
+ SZ_Tourism_Crisis_2:0 "Dangerous but Doable (2)"
+
+ SZ_Tourism_Crisis_3:0 "Generally Okay (3)"
+
+ SZ_Tourism_Crisis_4:0 "Complete Safety (4)"
+
+ SZ_Tourism_Crisis_5:0 "So Safe it's Boring (5)"
+
+ ### South Zone Corruption loc keys
+
+ SZ_Corruption_0:0 "Corruption is 0% Investigated"
+
+ SZ_Corruption_5:0 "Corruption is 5% Investigated"
+
+ SZ_Corruption_10:0 "Corruption is 10% Investigated"
+
+ SZ_Corruption_15:0 "Corruption is 15% Investigated"
+
+ SZ_Corruption_20:0 "Corruption is 20% Investigated"
+
+ SZ_Corruption_25:0 "Corruption is 25% Investigated"
+
+ SZ_Corruption_30:0 "Corruption is 30% Investigated"
+
+ SZ_Corruption_35:0 "Corruption is 35% Investigated"
+
+ SZ_Corruption_40:0 "Corruption is 40% Investigated"
+
+ SZ_Corruption_45:0 "Corruption is 45% Investigated"
+
+ SZ_Corruption_50:0 "Corruption is 50% Investigated"
+
+ SZ_Corruption_55:0 "Corruption is 55% Investigated"
+
+ SZ_Corruption_60:0 "Corruption is 60% Investigated"
+
+ SZ_Corruption_65:0 "Corruption is 65% Investigated"
+
+ SZ_Corruption_70:0 "Corruption is 70% Investigated"
+
+ SZ_Corruption_75:0 "Corruption is 75% Investigated"
+
+ SZ_Corruption_80:0 "Corruption is 80% Investigated"
+
+ SZ_Corruption_85:0 "Corruption is 85% Investigated"
+
+ SZ_Corruption_90:0 "Corruption is 90% Investigated"
+
+ SZ_Corruption_95:0 "Corruption is 95% Investigated"
+
+ SZ_Corruption_100:0 "Corruption is 100% Investigated"
+
+ ### Cuban Anger loc keys
+
+ Cuban_Angry_0:0 "The Cubanacan are accepting of our Rule. (0%)"
+
+ Cuban_Angry_5:0 "The Cubanacan are accepting of our Rule. (5%)"
+
+ Cuban_Angry_10:0 "The Cubanacan are content with our Rule. (10%)"
+
+ Cuban_Angry_15:0 "The Cubanacan are content with our Rule. (15%)"
+
+ Cuban_Angry_20:0 "The Cubanacan are ambivalent to our Rule. (20%)"
+
+ Cuban_Angry_25:0 "The Cubanacan are ambivalent to our Rule. (25%)"
+
+ Cuban_Angry_30:0 "The Cubanacan are suspicious of our Rule. (30%)"
+
+ Cuban_Angry_35:0 "The Cubanacan are suspicious of our Rule. (35%)"
+
+ Cuban_Angry_40:0 "The Cubanacan are upset with our Rule. (40%)"
+
+ Cuban_Angry_45:0 "The Cubanacan are upset with our Rule. (45%)"
+
+ Cuban_Angry_50:0 "The Cubanacan are upset with our Rule. (50%)"
+
+ Cuban_Angry_55:0 "The Cubanacan are upset with our Rule. (55%)"
+
+ Cuban_Angry_60:0 "The Cubanacan are angry with our Rule. (60%)"
+
+ Cuban_Angry_65:0 "The Cubanacan are angry with our Rule. (65%)"
+
+ Cuban_Angry_70:0 "The Cubanacan are resistant to our Rule. (70%)"
+
+ Cuban_Angry_75:0 "The Cubanacan are resistant to our Rule. (75%)"
+
+ Cuban_Angry_80:0 "The Cubanacan are militant against our Rule. (80%)"
+
+ Cuban_Angry_85:0 "The Cubanacan are militant against our Rule. (85%)"
+
+ Cuban_Angry_90:0 "The Cubanacan are militant against our Rule. (90%)"
+
+ Cuban_Angry_95:0 "The Cubanacan are ready to revolt. (95%)"
+
+ Cuban_Angry_100:0 "The Cubanacan are ready to revolt. (100%)"
+
+ ### Cuban Actions loc keys
+
+ Cuban_Actions_0:0 "We have taken §9(0/10)§! Actions to appease the Cubanacan."
+
+ Cuban_Actions_1:0 "We have taken §9(1/10)§! Actions to appease the Cubanacan."
+
+ Cuban_Actions_2:0 "We have taken §9(2/10)§! Actions to appease the Cubanacan."
+
+ Cuban_Actions_3:0 "We have taken §9(3/10)§! Actions to appease the Cubanacan."
+
+ Cuban_Actions_4:0 "We have taken §9(4/10)§! Actions to appease the Cubanacan."
+
+ Cuban_Actions_5:0 "We have taken §9(5/10)§! Actions to appease the Cubanacan."
+
+ Cuban_Actions_6:0 "We have taken §9(6/10)§! Actions to appease the Cubanacan."
+
+ Cuban_Actions_7:0 "We have taken §9(7/10)§! Actions to appease the Cubanacan."
+
+ Cuban_Actions_8:0 "We have taken §9(8/10)§! Actions to appease the Cubanacan."
+
+ Cuban_Actions_9:0 "We have taken §9(9/10)§! Actions to appease the Cubanacan."
+
+ Cuban_Actions_10:0 "We have taken §9(10/10)§! Actions to appease the Cubanacan."
+
+ ### Interim Inlay experiments
+
+ Interim_Inlay_1_loc:0 "[?VOC_Left_Wing_STR|0]"
+
+ Interim_Inlay_2_loc:0 "[?VOC_Centre_Wing_STR|0]"
+
+ Interim_Inlay_3_loc:0 "[?VOC_Right_Wing_STR|0]"
+
+ ### Show/Hide Scripted Keys
+
+ YAN_show_hide_chisimbi_investments_hide:0 "Show Decisions in the Chisimbi Investment Section"
+
+ YAN_show_hide_chisimbi_investments_show:0 "Hide Decisions in the Chisimbi Investment Section"
+
+ YAN_show_hide_saddle_arabia_investments_hide:0 "Show Decisions in the Saddle Arabia Investment Section"
+
+ YAN_show_hide_saddle_arabia_investments_show:0 "Hide Decisions in the Saddle Arabia Investment Section"
+
+ YAN_show_hide_south_zone_investments_hide:0 "Show Decisions in the South Zone Investment Section"
+
+ YAN_show_hide_south_zone_investments_show:0 "Hide Decisions in the South Zone Investment Section"
+
+ YAN_show_hide_storm_king_successor_investments_hide:0 "Show Decisions in the Storm King Successor Investment Section"
+
+ YAN_show_hide_storm_king_successor_investments_show:0 "Hide Decisions in the Storm King Successor Investment Section"
+
+ YAN_show_hide_zaikiria_investments_hide:0 "Show Decisions in the Zaikiria Investment Section"
+
+ YAN_show_hide_zaikiria_investments_show:0 "Hide Decisions in the Zaikiria Investment Section"
+
+ YAN_show_hide_north_kiria_investments_hide:0 "Show Decisions in the North Kiria Investment Section"
+
+ YAN_show_hide_north_kiria_investments_show:0 "Hide Decisions in the North Kiria Investment Section"
+
+ YAN_show_hide_central_kiria_investments_hide:0 "Show Decisions in the Central Kiria Investment Section"
+
+ YAN_show_hide_central_kiria_investments_show:0 "Hide Decisions in the Central Kiria Investment Section"
+
+ YAN_show_hide_western_kiria_investments_hide:0 "Show Decisions in the Western Kiria Investment Section"
+
+ YAN_show_hide_western_kiria_investments_show:0 "Hide Decisions in the Western Kiria Investment Section"
+
+ YAN_show_hide_gargoyles_investments_hide:0 "Show Decisions in the Gargoyles Investment Section"
+
+ YAN_show_hide_gargoyles_investments_show:0 "Hide Decisions in the Gargoyles Investment Section"
+
+ YAN_show_hide_centaur_investments_hide:0 "Show Decisions in the Centaur Investment Section"
+
+ YAN_show_hide_centaur_investments_show:0 "Hide Decisions in the Centaur Investment Section"
+
+ YAN_show_hide_karkad_investments_hide:0 "Show Decisions in the Karkad Investment Section"
+
+ YAN_show_hide_karkad_investments_show:0 "Hide Decisions in the Karkad Investment Section"
+
+ YAN_show_hide_north_hindia_investments_hide:0 "Show Decisions in the North Hindia Investment Section"
+
+ YAN_show_hide_north_hindia_investments_show:0 "Hide Decisions in the North Hindia Investment Section"
+
+ YAN_show_hide_west_hindia_investments_hide:0 "Show Decisions in the West Hindia Investment Section"
+
+ YAN_show_hide_west_hindia_investments_show:0 "Hide Decisions in the West Hindia Investment Section"
+
+ YAN_show_hide_south_hindia_investments_hide:0 "Show Decisions in the South Hindia Investment Section"
+
+ YAN_show_hide_south_hindia_investments_show:0 "Hide Decisions in the South Hindia Investment Section"
+
+ YAN_show_hide_central_hindia_investments_hide:0 "Show Decisions in the Central Hindia Investment Section"
+
+ YAN_show_hide_central_hindia_investments_show:0 "Hide Decisions in the Central Hindia Investment Section"
+
+ YAN_show_hide_macawia_investments_hide:0 "Show Decisions in the Macawia Investment Section"
+
+ YAN_show_hide_macawia_investments_show:0 "Hide Decisions in the Macawia Investment Section"
+
+ YAN_show_hide_pengaia_investments_hide:0 "Show Decisions in the Pengaia Investment Section"
+
+ YAN_show_hide_pengaia_investments_show:0 "Hide Decisions in the Pengaia Investment Section"
+
+ YAN_show_hide_azir_investments_hide:0 "Show Decisions in the Azir Investment Section"
+
+ YAN_show_hide_azir_investments_show:0 "Hide Decisions in the Azir Investment Section"
+
+ YAN_show_hide_maregypt_investments_hide:0 "Show Decisions in the Maregypt Investment Section"
+
+ YAN_show_hide_maregypt_investments_show:0 "Hide Decisions in the Maregypt Investment Section"
+
+ YAN_show_hide_abyssinia_investments_hide:0 "Show Decisions in the Abyssinia Investment Section"
+
+ YAN_show_hide_abyssinia_investments_show:0 "Hide Decisions in the Abyssinia Investment Section"
+
+ YAN_show_hide_anseruk_investments_hide:0 "Show Decisions in the Anseruk Investment Section"
+
+ YAN_show_hide_anseruk_investments_show:0 "Hide Decisions in the Anseruk Investment Section"
+
+ YAN_show_hide_great_lakes_investments_hide:0 "Show Decisions in the Great Lakes Investment Section"
+
+ YAN_show_hide_great_lakes_investments_show:0 "Hide Decisions in the Great Lakes Investment Section"
+
+ YAN_show_hide_chiropterra_investments_hide:0 "Show Decisions in the Chiropterra Investment Section"
+
+ YAN_show_hide_chiropterra_investments_show:0 "Hide Decisions in the Chiropterra Investment Section"
+
+ YAN_show_hide_warzena_and_zumidia_investments_hide:0 "Show Decisions in the Warzena and Zumidia Investment Section"
+
+ YAN_show_hide_warzena_and_zumidia_investments_show:0 "Hide Decisions in the Warzena and Zumidia Investment Section"
+
+ YAN_show_hide_tobuck_investments_hide:0 "Show Decisions in the Tobuck Investment Section"
+
+ YAN_show_hide_tobuck_investments_show:0 "Hide Decisions in the Tobuck Investment Section"
+
+ YAN_show_hide_zarantia_investments_hide:0 "Show Decisions in the Zarantia Investment Section"
+
+ YAN_show_hide_zarantia_investments_show:0 "Hide Decisions in the Zarantia Investment Section"
+
+ YAN_show_hide_western_colthage_investments_hide:0 "Show Decisions in the Western Colthage Investment Section"
+
+ YAN_show_hide_western_colthage_investments_show:0 "Hide Decisions in the Western Colthage Investment Section"
+
+ YAN_show_hide_central_colthage_investments_hide:0 "Show Decisions in the Central Colthage Investment Section"
+
+ YAN_show_hide_central_colthage_investments_show:0 "Hide Decisions in the Central Colthage Investment Section"
+
+ YAN_show_hide_eastern_colthage_investments_hide:0 "Show Decisions in the Eastern Colthage Investment Section"
+
+ YAN_show_hide_eastern_colthage_investments_show:0 "Hide Decisions in the Eastern Colthage Investment Section"
+
+ YAN_show_hide_boltria_investments_hide:0 "Show Decisions in the Boltria Investment Section"
+
+ YAN_show_hide_boltria_investments_show:0 "Hide Decisions in the Boltria Investment Section"
+
+ YAN_show_hide_quaggatai_investments_hide:0 "Show Decisions in the Quaggatai Investment Section"
+
+ YAN_show_hide_quaggatai_investments_show:0 "Hide Decisions in the Quaggatai Investment Section"
+
+ YAN_show_hide_hippogriffia_investments_hide:0 "Show Decisions in the Hippogriffia Investment Section"
+
+ YAN_show_hide_hippogriffia_investments_show:0 "Hide Decisions in the Hippogriffia Investment Section"
+
+ YAN_show_hide_llambet_investments_hide:0 "Show Decisions in the Llambet Investment Section"
+
+ YAN_show_hide_llambet_investments_show:0 "Hide Decisions in the Llambet Investment Section"
+
+ YAN_show_hide_auburn_isle_investments_hide:0 "Show Decisions in the Auburn Isle Investment Section"
+
+ YAN_show_hide_auburn_isle_investments_show:0 "Hide Decisions in the Auburn Isle Investment Section"
+
+ YAN_show_hide_squirrta_investments_hide:0 "Show Decisions in the Squirrta Investment Section"
+
+ YAN_show_hide_squirrta_investments_show:0 "Hide Decisions in the Squirrta Investment Section"
+
+ YAN_show_hide_western_isles_investments_hide:0 "Show Decisions in the Western Isles Investment Section"
+
+ YAN_show_hide_western_isles_investments_show:0 "Hide Decisions in the Western Isles Investment Section"
+
+ Show_And_Hide_Decision_Zaikiria_Investments:0 "[YAN_show_hide_zaikiria_investments_dynamic]"
+
+ Show_And_Hide_Decision_North_Kiria_Investments:0 "[YAN_show_hide_north_kiria_investments_dynamic]"
+
+ Show_And_Hide_Decision_Central_Kiria_Investments:0 "[YAN_show_hide_central_kiria_investments_dynamic]"
+
+ Show_And_Hide_Decision_Western_Kiria_Investments:0 "[YAN_show_hide_western_kiria_investments_dynamic]"
+
+ Show_And_Hide_Decision_Gargoyles_Investments:0 "[YAN_show_hide_gargoyles_investments_dynamic]"
+
+ Show_And_Hide_Decision_Centaur_Investments:0 "[YAN_show_hide_centaur_investments_dynamic]"
+
+ Show_And_Hide_Decision_Karkad_Investments:0 "[YAN_show_hide_karkad_investments_dynamic]"
+
+ Show_And_Hide_Decision_North_Hindia_Investments:0 "[YAN_show_hide_north_hindia_investments_dynamic]"
+
+ Show_And_Hide_Decision_West_Hindia_Investments:0 "[YAN_show_hide_west_hindia_investments_dynamic]"
+
+ Show_And_Hide_Decision_South_Hindia_Investments:0 "[YAN_show_hide_south_hindia_investments_dynamic]"
+
+ Show_And_Hide_Decision_Central_Hindia_Investments:0 "[YAN_show_hide_central_hindia_investments_dynamic]"
+
+ Show_And_Hide_Decision_Macawia_Investments:0 "[YAN_show_hide_macawia_investments_dynamic]"
+
+ Show_And_Hide_Decision_Pengaia_Investments:0 "[YAN_show_hide_pengaia_investments_dynamic]"
+
+ Show_And_Hide_Decision_Azir_Investments:0 "[YAN_show_hide_azir_investments_dynamic]"
+
+ Show_And_Hide_Decision_Maregypt_Investments:0 "[YAN_show_hide_maregypt_investments_dynamic]"
+
+ Show_And_Hide_Decision_Abyssinia_Investments:0 "[YAN_show_hide_abyssinia_investments_dynamic]"
+
+ Show_And_Hide_Decision_Anseruk_Investments:0 "[YAN_show_hide_anseruk_investments_dynamic]"
+
+ Show_And_Hide_Decision_Great_Lakes_Investments:0 "[YAN_show_hide_great_lakes_investments_dynamic]"
+
+ Show_And_Hide_Decision_Chiropterra_Investments:0 "[YAN_show_hide_chiropterra_investments_dynamic]"
+
+ Show_And_Hide_Decision_Warzena_And_Zumidia_Investments:0 "[YAN_show_hide_warzena_and_zumidia_investments_dynamic]"
+
+ Show_And_Hide_Decision_Tobuck_Investments:0 "[YAN_show_hide_tobuck_investments_dynamic]"
+
+ Show_And_Hide_Decision_Zarantia_Investments:0 "[YAN_show_hide_zarantia_investments_dynamic]"
+
+ Show_And_Hide_Decision_Western_Colthage_Investments:0 "[YAN_show_hide_western_colthage_investments_dynamic]"
+
+ Show_And_Hide_Decision_Central_Colthage_Investments:0 "[YAN_show_hide_central_colthage_investments_dynamic]"
+
+ Show_And_Hide_Decision_Eastern_Colthage_Investments:0 "[YAN_show_hide_eastern_colthage_investments_dynamic]"
+
+ Show_And_Hide_Decision_Boltria_Investments:0 "[YAN_show_hide_boltria_investments_dynamic]"
+
+ Show_And_Hide_Decision_Quaggatai_Investments:0 "[YAN_show_hide_quaggatai_investments_dynamic]"
+
+ Show_And_Hide_Decision_Hippogriffia_Investments:0 "[YAN_show_hide_hippogriffia_investments_dynamic]"
+
+ Show_And_Hide_Decision_Llambet_Investments:0 "[YAN_show_hide_llambet_investments_dynamic]"
+
+ Show_And_Hide_Decision_Auburn_Isle_Investments:0 "[YAN_show_hide_auburn_isle_investments_dynamic]"
+
+ Show_And_Hide_Decision_Squirrta_Investments:0 "[YAN_show_hide_squirrta_investments_dynamic]"
+
+ Show_And_Hide_Decision_Western_Isles_Investments:0 "[YAN_show_hide_western_isles_investments_dynamic]"

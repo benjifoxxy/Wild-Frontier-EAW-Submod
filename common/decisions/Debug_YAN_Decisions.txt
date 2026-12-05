@@ -65,12 +65,7 @@ YAN_Debug_Decisions = {
 		}
 		complete_effect = {
 			# all decision category activators are here, updated to include all country flags so this can sort of act as a repo for country flags for the mod. will be useful to keep some sort of area where they are kept in check.
-			set_country_flag = VOC_Mandate_Development_Decisions_Flag
-			set_country_flag = FZS_Civil_War_Cat_Enable
-			set_country_flag = SK_Invest_Decision_Cat_Activate
-			set_country_flag = SA_Invest_Decision_Cat_Activate
-			set_country_flag = CC_Invest_Decision_Cat_Activate
-			set_country_flag = SI_Invest_Decision_Cat_Activate
+			set_country_flag = Combined_Investment_Decisions_Category_Visible_Flag
 			set_country_flag = Cubanacan_Anger_Decisions_Enable
 			set_country_flag = South_Zone_Corruption_Chain_Started
 		}
@@ -213,7 +208,7 @@ YAN_Debug_Decisions = {
 			}
 		}
 	}
-	Debug_PUL_Anger_Add_10 = {
+	Debug_PUL_Cuban_Anger_Add_10 = {
 		cost = 0
 		allowed = {
 			original_tag = YAN
@@ -225,7 +220,7 @@ YAN_Debug_Decisions = {
 			}
 		}
 	}
-	Debug_PUL_Anger_Subtract_10 = {
+	Debug_PUL_Cuban_Anger_Subtract_10 = {
 		cost = 0
 		allowed = {
 			original_tag = YAN

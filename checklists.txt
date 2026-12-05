@@ -1,0 +1,7 @@
+####################################################################
+### --- CATEGORY CHECKLIST --- ###
+### Decisions Naming - [Y/N] ###
+### Decisions Coding - [Y/N] ###
+### Localization Keys - [Y/N] ###
+### Localization Final Pass - [Y/N] ###
+####################################################################

@@ -80,7 +80,7 @@ country_event = {
 	}
 	immediate = {
 		hidden_effect = {
-			clr_country_flag = CC_Invest_Decision_Cat_Activate
+			clr_country_flag = Combined_Investment_Decisions_Category_Visible_Flag
 			ZLU = {
 				set_cosmetic_tag = ZLU_Chisimbi_Monster
 			}

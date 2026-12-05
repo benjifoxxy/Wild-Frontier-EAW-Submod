@@ -359,142 +359,11 @@ country_event = {
 	trigger = {
 		original_tag = YAN
 	}
-	option = {
-		name = zebstart.9.a		# storm kingdom decision category
+		option = {
+		name = zebstart.9.a		# unlocks all investment decision categories
 		ai_chance = {
 			factor = 1
 		}
-		add_equipment_to_stockpile = {
-			type = infantry_equipment
-			amount = 2500
-		}
-		add_equipment_to_stockpile = {
-			type = support_equipment
-			amount = 200
-		}
-		add_equipment_to_stockpile = {
-			type = convoy
-			amount = 20
-		}
-		custom_effect_tooltip = New_Decisions_Unlocked_YAN
-		hidden_effect = {
-			set_country_flag = SK_Invest_Decision_Cat_Activate
-			set_variable = {
-				var = Ikvus_CW_Happiness
-				value = 0
-			}
-			set_country_flag = SI_Invest_Decision_Cat_Activate
-			set_variable = {
-				South_Zone_Tourism_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Merc_Strength_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Zebra_Tribes_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Crisis_Air_Supply = 0
-			}
-			set_variable = {
-				South_Zone_Helicopter_Investment = 0
-			}
-		}
-	}
-	option = {
-		name = zebstart.9.b		#Saddle Arabia decision category
-		ai_chance = {
-			factor = 1
-		}
-		add_equipment_to_stockpile = {
-			type = infantry_equipment
-			amount = 2500
-		}
-		add_equipment_to_stockpile = {
-			type = support_equipment
-			amount = 200
-		}
-		add_equipment_to_stockpile = {
-			type = convoy
-			amount = 20
-		}
-		custom_effect_tooltip = New_Decisions_Unlocked_YAN
-		hidden_effect = {
-			set_country_flag = SA_Invest_Decision_Cat_Activate
-			set_variable = {
-				var = Faisal_CW_Happiness
-				value = 0
-			}
-			set_country_flag = SI_Invest_Decision_Cat_Activate
-			set_variable = {
-				South_Zone_Tourism_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Merc_Strength_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Zebra_Tribes_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Crisis_Air_Supply = 0
-			}
-			set_variable = {
-				South_Zone_Helicopter_Investment = 0
-			}
-		}
-	}
-	option = {
-		name = zebstart.9.c		#Chisimbi Crisis Decision Category - possible future for secret ending
-		ai_chance = {
-			factor = 1
-		}
-		add_equipment_to_stockpile = {
-			type = infantry_equipment
-			amount = 2500
-		}
-		add_equipment_to_stockpile = {
-			type = support_equipment
-			amount = 200
-		}
-		add_equipment_to_stockpile = {
-			type = convoy
-			amount = 20
-		}
-		custom_effect_tooltip = New_Decisions_Unlocked_YAN
-		hidden_effect = {
-			set_country_flag = CC_Invest_Decision_Cat_Activate
-			set_variable = {
-				var = Prince_CW_Happiness
-				value = 0
-			}
-			set_variable = {
-				var = Griff_CW_Happiness
-				value = 0
-			}
-			set_country_flag = SI_Invest_Decision_Cat_Activate
-			set_variable = {
-				South_Zone_Tourism_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Merc_Strength_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Zebra_Tribes_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Crisis_Air_Supply = 0
-			}
-			set_variable = {
-				South_Zone_Helicopter_Investment = 0
-			}
-		}
-	}
-	option = {
-		name = zebstart.9.e		#fuck it we ball ALL OF THEM AT ONCE
-		ai_chance = {
-			factor = 1
-		}
-		#add_political_power = -250
 		add_equipment_to_stockpile = {
 			type = infantry_equipment
 			amount = 6000
@@ -508,7 +377,6 @@ country_event = {
 			amount = 80
 		}
 		custom_effect_tooltip = New_Decisions_Unlocked_YAN
-		custom_effect_tooltip = fuck_it_we_ball_tt
 		hidden_effect = {
 			IF = {
 				limit = {
@@ -521,37 +389,16 @@ country_event = {
 					days = 21
 				}
 			}
-			set_country_flag = SK_Invest_Decision_Cat_Activate
-			set_country_flag = SA_Invest_Decision_Cat_Activate
-			set_country_flag = CC_Invest_Decision_Cat_Activate
-			set_country_flag = SI_Invest_Decision_Cat_Activate
-			set_variable = {
-				var = Ikvus_CW_Happiness
-				value = 0
-			}
-			set_variable = {
-				var = Faisal_CW_Happiness
-				value = 0
-			}
-			set_variable = {
-				var = Prince_CW_Happiness
-				value = 0
-			}
-			set_variable = {
-				South_Zone_Tourism_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Merc_Strength_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Zebra_Tribes_Crisis = 0
-			}
-			set_variable = {
-				South_Zone_Crisis_Air_Supply = 0
-			}
-			set_variable = {
-				South_Zone_Helicopter_Investment = 0
-			}
+			set_country_flag = Combined_Investment_Decisions_Category_Visible_Flag
+			set_variable = { Ikvus_CW_Happiness = 0 }
+			set_variable = { Faisal_CW_Happiness = 0 }
+			set_variable = { Prince_CW_Happiness = 0 }
+			set_variable = { Griff_CW_Happiness = 0 }
+			set_variable = { South_Zone_Tourism_Crisis = 0 }
+			set_variable = { South_Zone_Merc_Strength_Crisis = 0 }
+			set_variable = { South_Zone_Zebra_Tribes_Crisis = 0 }
+			set_variable = { South_Zone_Crisis_Air_Supply = 0 }
+			set_variable = { South_Zone_Helicopter_Investment = 0 }
 		}
 	}
 }

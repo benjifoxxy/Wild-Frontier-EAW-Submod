@@ -1,0 +1,3328 @@
+####################################################################
+### --- CATEGORY CHECKLIST --- ###
+### Decisions Naming - [Y] ###
+### Decisions Coding - [Y] ###
+### Localization Keys - [N] ###
+### Localization Final Pass - [N] ###
+####################################################################
+Investment_Decisions_Combined_Category = {
+	Show_And_Hide_Decision_Chisimbi_Investments = {
+		cost = 0
+		complete_effect = {
+
+		}
+	}
+	Chisimbi_Auldergriff_Influence_Mission = {
+		# activated after both factions have been met. reactives itself
+		icon = generic_civil_war
+		allowed = {
+			always = no
+		}
+		days_mission_timeout = 60
+		selectable_mission = no
+		timeout_effect = {
+			hidden_effect = {
+				activate_mission = Chisimbi_Auldergriff_Influence_Mission
+				IF = {
+					limit = {
+						check_variable = {
+							Prince_CW_Happiness > 3
+						}
+					}
+					subtract_from_variable = {
+						Prince_CW_Happiness = 1
+					}
+				}
+				ELSE = {
+					add_to_variable = {
+						Prince_CW_Happiness = 1
+					}
+				}
+			}
+		}
+	}
+	Chisimbi_Zaru_Influence_Mission = {
+		# activated after both factions have been met. reactives itself
+		icon = generic_civil_war
+		allowed = {
+			always = no
+		}
+		days_mission_timeout = 60
+		selectable_mission = no
+		timeout_effect = {
+			hidden_effect = {
+				activate_mission = Chisimbi_Zaru_Influence_Mission
+				IF = {
+					limit = {
+						check_variable = {
+							Griff_CW_Happiness > 3
+						}
+					}
+					subtract_from_variable = {
+						Griff_CW_Happiness = 1
+					}
+				}
+				ELSE = {
+					add_to_variable = {
+						Griff_CW_Happiness = 1
+					}
+				}
+			}
+		}
+	}
+	Chisimbi_Crisis_Intel_Decision = {
+		# Intelligence Report on Chisimbi
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		days_remove = 7
+		days_re_enable = 19000
+		available = {
+			has_intelligence_agency = yes
+			network_strength = {
+				target = GFS
+				state = 912
+				value > 10
+			}
+		}
+		visible = {
+			has_dlc = "La Resistance"
+			NOT = {
+				has_country_flag = Chisimbi_Intelligence_Report_Taken
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = Intelligence_Report_Chisimbi_tt
+			hidden_effect = {
+				country_event = {
+					id = chisimbi_intel.1
+				}
+				set_country_flag = Chisimbi_Intelligence_Report_Taken
+			}
+		}
+	}
+	Chisimbi_Crisis_Meet_Zebra_Princes = {
+		# Meeting with Principality Directorate
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		days_remove = 7
+		days_re_enable = 19000
+		remove_effect = {
+			custom_effect_tooltip = Meet_Imba_Zaru_Leaders_tt
+			country_event = {
+				id = chisimbi_crisis.2
+			}
+			hidden_effect = {
+				clamp_variable = {
+					var = Prince_CW_Happiness
+					min = 0
+					max = 5
+				}
+				clamp_variable = {
+					var = Griff_CW_Happiness
+					min = 0
+					max = 5
+				}
+				IF = {
+					limit = {
+						has_dlc = "By Blood Alone"
+					}
+					GFS = {
+						generic_early_fighter = yes
+						set_technology = {
+							iw_small_airframe = 1
+							basic_small_airframe = 1
+							engines_1 = 1
+							aircraft_construction = 1
+							engines_2 = 1
+							aa_lmg = 1
+						}
+					}
+					ELSE = {
+						GFS = {
+							set_technology = {
+								fighter1 = 1
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	Chisimbi_Crisis_Volunteers_Decision = {
+		# volunteer decision
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = GFS_Prince_Met_Flag
+		}
+		available = {
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
+					has_country_flag = GFS_Prince_Met_Flag
+				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
+					has_country_flag = GFS_Griffons_Met_Flag
+				}
+			}
+		}
+		days_remove = 1
+		days_re_enable = 21000
+		remove_effect = {
+			custom_effect_tooltip = YAN_Volunteers_Chisimbi_tt
+			hidden_effect = {
+				add_ideas = YAN_Volunteers_Chisimbi
+			}
+		}
+	}
+	Chisimbi_Rifles_For_Auldergriffs_Decision = {
+		# rifles for influence to the griffs
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = GFS_Prince_Met_Flag
+		}
+		available = {
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
+					has_country_flag = GFS_Prince_Met_Flag
+				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
+					has_country_flag = GFS_Griffons_Met_Flag
+				}
+			}
+			YAN = {
+				has_equipment = {
+					infantry_equipment > 999
+				}
+			}
+		}
+		days_re_enable = 21
+		complete_effect = {
+			custom_effect_tooltip = Rifle_Influence_Increase_Griffs
+			hidden_effect = {
+				add_to_variable = {
+					var = Griff_CW_Happiness
+					value = 2
+				}
+				set_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
+				country_event = {
+					id = chisimbi_crisis.5
+					days = 21
+				}
+				GFS = {
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 1000
+					}
+				}
+				YAN = {
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = -1000
+					}
+				}
+			}
+		}
+	}
+	Chisimbi_Rifles_For_Zaru_Clans_Decision = {
+		# rifles for influence to the imba zaru
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			AND = {
+				has_country_flag = GFS_Prince_Met_Flag
+				has_country_flag = GFS_Griffons_Met_Flag
+			}
+			NOT = {
+				has_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
+			}
+		}
+		available = {
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
+					has_country_flag = GFS_Prince_Met_Flag
+				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
+					has_country_flag = GFS_Griffons_Met_Flag
+				}
+			}
+			YAN = {
+				has_equipment = {
+					infantry_equipment > 999
+				}
+			}
+		}
+		days_re_enable = 21
+		complete_effect = {
+			custom_effect_tooltip = Rifle_Influence_Increase_Zaru
+			hidden_effect = {
+				add_to_variable = {
+					var = Prince_CW_Happiness
+					value = 2
+				}
+				set_country_flag = Sent_Rifles_To_Imba_Zaru_YAN_Flag
+				country_event = {
+					id = chisimbi_crisis.5
+					days = 21
+				}
+				GFS = {
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 1000
+					}
+				}
+				YAN = {
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = -1000
+					}
+				}
+			}
+		}
+	}
+	Chisimbi_Crisis_Air_Volunteers_Decision = {
+		# air volunteers for chisimbi
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			AND = {
+				has_country_flag = GFS_Prince_Met_Flag
+				has_country_flag = GFS_Griffons_Met_Flag
+			}
+		}
+		available = {
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
+					has_country_flag = GFS_Prince_Met_Flag
+				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
+					has_country_flag = GFS_Griffons_Met_Flag
+				}
+			}
+		}
+		days_remove = 75
+		days_re_enable = 75
+		complete_effect = {
+			add_timed_idea = {
+				idea = YAN_Build_Air_For_Imba_Zaru
+				days = 75
+			}
+		}
+		# 911 Muromo Werizi
+		# 913 Ibellen
+		# 912 Grinhival
+		remove_effect = {
+			custom_effect_tooltip = Air_Vol_Chisimbi_CW_tt
+			hidden_effect = {
+				# Give planes to GFS
+				IF = {
+					limit = {
+						has_dlc = "By Blood Alone"
+					}
+					GFS = {
+						add_equipment_to_stockpile = {
+							type = small_plane_airframe_0
+							variant_name = "Early Fighter"
+							producer = YAN
+							amount = 50
+						}
+					}
+				}
+				ELSE = {
+					GFS = {
+						add_equipment_to_stockpile = {
+							type = fighter_equipment_1
+							producer = YAN
+							amount = 50
+						}
+					}
+				}
+				IF = {
+					limit = {
+						911 = {
+							air_base < 1
+						}
+					}
+					911 = {
+						add_building_construction = {
+							type = air_base
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				IF = {
+					limit = {
+						912 = {
+							air_base < 1
+						}
+					}
+					912 = {
+						add_building_construction = {
+							type = air_base
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+				IF = {
+					limit = {
+						913 = {
+							air_base < 1
+						}
+					}
+					913 = {
+						add_building_construction = {
+							type = air_base
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+			}
+		}
+	}
+	# # # # # ZEBLU MISSIONS # # # # #
+	Chisimbi_Incite_The_Zeblu_Decision = {
+		# incite the zeblu? - tag is ZLU.
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
+					has_country_flag = GFS_Prince_Met_Flag
+				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
+					has_country_flag = GFS_Griffons_Met_Flag
+				}
+			}
+			NOT = {
+				has_country_flag = Zeblu_Incite_Begin_YAN
+			}
+			ZLU = {
+				exists = yes
+			}
+		}
+		available = {
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Chisimbi_Zebras_Flag
+					has_country_flag = GFS_Prince_Met_Flag
+				}
+				custom_trigger_tooltip = {
+					tooltip = Have_Met_Auldergriffs_tt
+					has_country_flag = GFS_Griffons_Met_Flag
+				}
+			}
+			NOT = {
+				has_idea = YAN_Funding_Giraffes_Revolt
+				has_idea = YAN_Joint_Mil_Ops_GIF
+			}
+		}
+		days_remove = 21
+		remove_effect = {
+			custom_effect_tooltip = YAN_Incite_The_Zeblu_tt
+			hidden_effect = {
+				set_country_flag = Zeblu_Incite_Begin_YAN
+				country_event = {
+					id = chisimbi_zebu.1
+				}
+			}
+		}
+	}
+	Chisimbi_Zeblu_Invade_ROA_Mission = {
+		icon = generic_civil_war
+		selectable_mission = no
+		days_mission_timeout = 35
+		activation = {
+			always = no
+		}
+		allowed = {
+			original_tag = YAN
+		}
+		ZLU = {
+			war_with_on_timeout = ROA
+		}
+		timeout_effect = {
+			ZLU = {
+				declare_war_on = {
+					target = ROA
+					type = annex_everything
+				}
+			}
+		}
+	}
+	Chisimbi_Zeblu_Invade_ZOO_Mission = {
+		icon = generic_civil_war
+		selectable_mission = no
+		days_mission_timeout = 35
+		activation = {
+			always = no
+		}
+		allowed = {
+			original_tag = YAN
+		}
+		ZLU = {
+			war_with_on_timeout = ZOO
+		}
+		timeout_effect = {
+			ZLU = {
+				declare_war_on = {
+					target = ZOO
+					type = annex_everything
+				}
+			}
+		}
+	}
+	Chisimbi_Zeblu_Invade_Direct_Mission_1 = {
+		# invasion begin
+		icon = generic_civil_war
+		selectable_mission = no
+		days_mission_timeout = 35
+		activation = {
+			always = no
+		}
+		allowed = {
+			original_tag = YAN
+		}
+		ROOT = {
+			war_with_on_timeout = ZLU
+		}
+		timeout_effect = {
+			custom_effect_tooltip = YAN_Declare_On_Zeblu_Direct_tt
+		}
+	}
+	Chisimbi_Zeblu_Invade_Direct_Mission_2 = {
+		# invasion mission timeout
+		icon = generic_civil_war
+		selectable_mission = no
+		days_mission_timeout = 250
+		activation = {
+			always = no
+		}
+		allowed = {
+			original_tag = YAN
+		}
+		timeout_effect = {
+			custom_effect_tooltip = YAN_Declare_On_Zeblu_Direct_2_tt
+		}
+	}
+	# # # # # -- Zeblu Monster of the East Missions --- # # # # # 
+	Chisimbi_Zeblu_Schizophrenia_Mission = {
+		icon = generic_civil_war
+		selectable_mission = no
+		days_mission_timeout = 200
+		allowed = {
+			original_tag = YAN
+		}
+		activation = {
+			always = no
+		}
+		days_re_enable = 90000
+		timeout_effect = {
+			custom_effect_tooltip = Zeblu_Schizo_Strength_Variable_Explained_tt
+			hidden_effect = {
+				country_event = {
+					id = chisimbi_zebu.3
+				}
+			}
+		}
+	}
+	Chisimbi_Zeblu_Schizo_Decision_1 = {
+		# costs infantry equipment
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1499
+			}
+		}
+		icon = generic_civil_war
+		allowed = {
+			NOT = {
+				check_variable = {
+					Zeblu_Schizo_Strength = 5
+				}
+			}
+		}
+		visible = {
+			has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
+		}
+		days_remove = 10
+		days_re_enable = 90000
+		remove_effect = {
+			hidden_effect = {
+				add_to_variable = {
+					Zeblu_Schizo_Strength = 1
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1500
+			}
+		}
+	}
+	Chisimbi_Zeblu_Schizo_Decision_2 = {
+		# costs command power
+		custom_cost_trigger = {
+			has_command_power > 34
+		}
+		icon = generic_civil_war
+		allowed = {
+			NOT = {
+				check_variable = {
+					Zeblu_Schizo_Strength = 5
+				}
+			}
+		}
+		visible = {
+			has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
+		}
+		days_remove = 10
+		days_re_enable = 90000
+		remove_effect = {
+			hidden_effect = {
+				add_to_variable = {
+					Zeblu_Schizo_Strength = 1
+				}
+			}
+			add_command_power = -35
+		}
+	}
+	Chisimbi_Zeblu_Schizo_Decision_3 = {
+		# costs political power
+		custom_cost_trigger = {
+			has_political_power > 74
+		}
+		icon = generic_civil_war
+		allowed = {
+			NOT = {
+				check_variable = {
+					Zeblu_Schizo_Strength = 5
+				}
+			}
+		}
+		visible = {
+			has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
+		}
+		days_remove = 10
+		days_re_enable = 90000
+		remove_effect = {
+			hidden_effect = {
+				add_to_variable = {
+					Zeblu_Schizo_Strength = 1
+				}
+			}
+			add_political_power = -75
+		}
+	}
+	Chisimbi_Zeblu_Schizo_Decision_4 = {
+		# costs land experience and manpower
+		custom_cost_trigger = {
+			has_army_experience > 34
+			has_manpower > 2499
+		}
+		icon = generic_civil_war
+		allowed = {
+			has_variable = {
+				Zeblu_Schizo_Strength
+			}
+			NOT = {
+				check_variable = {
+					Zeblu_Schizo_Strength = 5
+				}
+			}
+		}
+		visible = {
+			has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
+		}
+		days_remove = 10
+		days_re_enable = 90000
+		remove_effect = {
+			hidden_effect = {
+				add_to_variable = {
+					Zeblu_Schizo_Strength = 1
+				}
+			}
+			add_army_experience = -35
+			add_manpower = -2500
+		}
+	}
+	Chisimbi_Zeblu_Schizo_Decision_5 = {
+		# transport planes
+		custom_cost_trigger = {
+			has_equipment = {
+				transport_plane_equipment > 9
+				fighter_equipment > 24
+			}
+		}
+		icon = generic_civil_war
+		allowed = {
+			NOT = {
+				check_variable = {
+					Zeblu_Schizo_Strength = 5
+				}
+			}
+		}
+		visible = {
+			has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
+		}
+		days_remove = 10
+		days_re_enable = 90000
+		remove_effect = {
+			hidden_effect = {
+				add_to_variable = {
+					Zeblu_Schizo_Strength = 1
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = transport_plane_equipment
+				amount = -10
+			}
+			add_equipment_to_stockpile = {
+				type = fighter_equipment
+				amount = -25
+			}
+		}
+	}
+	# # # # # END OF ZEBLU MISSIONS # # # # #
+	Chisimbi_Crisis_Force_Declare_On_the_North_Decision = {
+		# Force Imba Zaru to declare on nations in the North
+		icon = generic_civil_war
+		cost = 100
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			# roam cant exist, imba zaru has to be controlled by griffs, ibz and tsv still exist
+			AND = {
+				ROA = {
+					exists = no
+				}
+				GFS = {
+					owns_state = 909
+				}
+				OR = {
+					IBZ = {
+						exists = yes
+					}
+					TSV = {
+						exists = yes
+					}
+				}
+				GFS = {
+					has_government = fascism
+				}
+			}
+		}
+		days_remove = 90
+		days_re_enable = 90000
+		remove_effect = {
+			IF = {
+				limit = {
+					IBZ = {
+						exists = yes
+					}
+				}
+				GFS = {
+					declare_war_on = {
+						target = IBZ
+						type = annex_everything
+					}
+				}
+			}
+			IF = {
+				limit = {
+					TSV = {
+						exists = yes
+					}
+				}
+				GFS = {
+					declare_war_on = {
+						target = TSV
+						type = annex_everything
+					}
+				}
+			}
+		}
+	}
+	# # # # # GIF REVOLT DECISIONS # # # # #
+	Chisimbi_Crisis_Revolt_GIF_Decision = {
+		# incite slave revolt in tanganiyka?
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			AND = {
+				ROA = {
+					exists = no
+				}
+				GFS = {
+					owns_state = 909
+					has_government = fascism
+				}
+				NOT = {
+					has_country_flag = YAN_GIF_Revolt_Started
+				}
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = Chisimbi_Happiness_Above_3_tt
+				AND = {
+					has_country_flag = GFS_Prince_Met_Flag
+					has_country_flag = GFS_Griffons_Met_Flag
+					ROA = {
+						exists = no
+					}
+					check_variable = {
+						Griff_CW_Happiness > 2
+					}
+					check_variable = {
+						Prince_CW_Happiness > 2
+					}
+				}
+			}
+		}
+		complete_effect = {
+			country_event = {
+				id = chisimbi_hyegif.6
+				days = 2
+			}
+			set_country_flag = YAN_GIF_Revolt_Started
+		}
+	}
+	Chisimbi_GIF_Slave_Revolt_Mission_1 = {
+		# basic mission for -- GIF slave revolt
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		activation = {
+			always = no
+		}
+		selectable_mission = no
+		days_mission_timeout = 35
+		days_re_enable = 9000
+		war_with_on_timeout = GIF
+		timeout_effect = {
+			YAN = {
+				declare_war_on = {
+					target = GIF
+					type = annex_everything
+				}
+			}
+		}
+	}
+	Chisimbi_GIF_Slave_Revolt_Mission_2 = {
+		# Reward mission for ROA dealt with -- for GIF slave revolt
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		selectable_mission = no
+		activation = {
+			always = no
+		}
+		days_mission_timeout = 21
+		days_re_enable = 9000
+		war_with_on_timeout = GIF
+		timeout_effect = {
+			YAN = {
+				declare_war_on = {
+					target = GIF
+					type = annex_everything
+				}
+			}
+		}
+	}
+	Chisimbi_GIF_Slave_Revolt_Mission_3 = {
+		# Reward Mission for the rest of Chisimbi dealt with. -- for GIF slave revolt
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		selectable_mission = no
+		activation = {
+			always = no
+		}
+		days_mission_timeout = 14
+		days_re_enable = 9000
+		war_with_on_timeout = GIF
+		timeout_effect = {
+			YAN = {
+				declare_war_on = {
+					target = GIF
+					type = annex_everything
+				}
+			}
+		}
+	}
+	Chisimbi_GIF_Slave_Revolt_Mission_4 = {
+		# Direct Invasion timeout -- for GIF slave revolt
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		selectable_mission = no
+		activation = {
+			always = no
+		}
+		days_mission_timeout = 180
+		days_re_enable = 90000
+		is_good = yes
+		available = {
+			OR = {
+				YAN = {
+					GIF = {
+						all_cores_owned_by_ROOT_or_subject = yes
+					}
+				}
+				AND = {
+					GIF = {
+						has_war_with = YAN
+						surrender_progress > 0.7
+					}
+				}
+			}
+		}
+		cancel_trigger = {
+			GIF = {
+				exists = no
+			}
+		}
+		complete_effect = {
+			country_event = {
+				id = chisimbi_hyegif.15
+				hours = 6
+			}
+			add_stability = 0.1
+			add_political_power = 200
+		}
+		timeout_effect = {
+			add_stability = -0.25
+			add_political_power = -200
+			YAN = {
+				white_peace = {
+					tag = GIF
+				}
+			}
+			GFS = {
+				white_peace = {
+					tag = GIF
+				}
+			}
+			country_event = {
+				id = chisimbi_hyegif.16
+				hours = 6
+			}
+		}
+	}
+	Chisimbi_Crisis_Copmplete_Category = {
+		# Complete category of Chisimbi
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			always = yes
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = Chisimbi_United_YAN_tt
+				has_country_flag = GFS_Prince_Met_Flag
+				has_country_flag = GFS_Griffons_Met_Flag
+				OR = {
+					AND = {
+						# double check just to make sure.
+						ROA = {
+							all_cores_owned_by_ROOT_or_subject = yes
+						}
+						ZLU = {
+							all_cores_owned_by_ROOT_or_subject = yes
+						}
+						GIF = {
+							all_cores_owned_by_ROOT_or_subject = yes
+						}
+						IBZ = {
+							all_cores_owned_by_ROOT_or_subject = yes
+						}
+						GFS = {
+							all_cores_owned_by_ROOT_or_subject = yes
+						}
+						TSV = {
+							all_cores_owned_by_ROOT_or_subject = yes
+						}
+					}
+					AND = {
+						# imba zaru is direct subject of YAN and all of chisimbi is unified
+						GFS = {
+							is_subject_of = YAN
+							all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+						}
+						ROA = {
+							all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+						}
+						ZLU = {
+							all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+						}
+						GIF = {
+							all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+						}
+						IBZ = {
+							all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+						}
+						TSV = {
+							all_original_cores_owned_and_controlled_by_ROOT_or_ally = yes
+						}
+					}
+					AND = {
+						# imba zaru dead and YAN owns everything directly in chisiimbi
+						GFS = {
+							exists = no
+							all_original_cores_owned_by_ROOT = yes
+						}
+						ROA = {
+							all_original_cores_owned_by_ROOT = yes
+						}
+						ZLU = {
+							all_original_cores_owned_by_ROOT = yes
+						}
+						GIF = {
+							all_original_cores_owned_by_ROOT = yes
+						}
+						IBZ = {
+							all_original_cores_owned_by_ROOT = yes
+						}
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = Complete_CS_CW_Category_tt
+			hidden_effect = {
+				set_global_flag = Chisimbi_Crisis_Resolved
+			}
+			country_event = {
+				id = chisimbi_complete.1
+			}
+		}
+	}
+	Show_And_Hide_Decision_Saddle_Arabia_Investments = {
+	}
+	Saddle_Arabia_Intelligence_Report_Decision = {
+		# intelligence report on faisal
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_dlc = "La Resistance"
+			NOT = {
+				has_country_flag = Saddle_Arabia_Intelligence_Report_Decision_Taken
+			}
+		}
+		available = {
+			has_intelligence_agency = yes
+			network_strength = {
+				target = SDL
+				state = 868
+				value > 10
+			}
+		}
+		# no days_remove here, so the effect must be complete_effect (remove_effect never runs)
+		complete_effect = {
+			custom_effect_tooltip = Saddle_Arabica_Intelligence_Report_tt
+			hidden_effect = {
+				country_event = {
+					id = saddle_arabica.1
+				}
+				set_country_flag = Saddle_Arabia_Intelligence_Report_Decision_Taken
+			}
+		}
+	}
+	Saddle_Arabia_Meet_Faisal_Decision = {
+		# Meeting with Faisal
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			NOT = {
+				has_country_flag = Arabia_Dec_1_Taken
+			}
+		}
+		days_remove = 7
+		remove_effect = {
+			country_event = {
+				id = saddle_arabica.2
+			}
+			hidden_effect = {
+				set_country_flag = Arabia_Dec_1_Taken
+				set_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons
+					value = 0
+				}
+				set_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons
+					value = 0
+				}
+				set_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles
+					value = 0
+				}
+				SDL = {
+					diplomatic_relation = {
+						country = YAN
+						relation = docking_rights
+						active = yes
+					}
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Establish_HQ_Decision = {
+		# Headquarters in Saddle Arabia event chain
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_1_Taken
+		}
+		days_remove = 3
+		remove_effect = {
+			hidden_effect = {
+				set_country_flag = Arabia_Dec_2_Taken
+				country_event = {
+					id = saddle_arabica.3
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Volunteer_Decision = {
+		# decision to send more volunteers to faisal
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_2_Taken
+			NOT = {
+				has_country_flag = Sent_Volunteers_to_SA_CW_Flag
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = We_Have_Established_HQ_In_Saddle_Arabia_tt
+				has_country_flag = HQ_in_SA_Established
+			}
+		}
+		days_remove = 3
+		remove_effect = {
+			custom_effect_tooltip = YAN_Volunteers_Saddle_Arabia_tt
+			hidden_effect = {
+				add_ideas = YAN_Volunteers_Saddle_Arabia
+				set_country_flag = Sent_Volunteers_to_SA_CW_Flag
+				add_to_variable = {
+					var = Faisal_CW_Happiness
+					value = 2
+				}
+				clamp_variable = {
+					var = Faisal_CW_Happiness
+					min = 0
+					max = 10
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Donate_Light_Weapons_Decision = {
+		# event where the player donates light weapons
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_2_Taken
+			has_country_flag = Sent_Volunteers_to_SA_CW_Flag
+		}
+		available = {
+			has_equipment = {
+				infantry_equipment > 999
+			}
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons < 5
+			}
+		}
+		days_remove = 7
+		days_re_enable = 14
+		complete_effect = {
+			# pay when the decision is taken, so the equipment can't be spent elsewhere during the 7 days
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = Give_SDL_Light_Weapons_Remove_Effect_tt
+			hidden_effect = {
+				add_to_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons
+					value = 1
+				}
+				clamp_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons
+					min = 0
+					max = 5
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Donate_Heavy_Weapons_Decision = {
+		# event where the player donates heavy weapons (artillery)
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_2_Taken
+			has_country_flag = Sent_Volunteers_to_SA_CW_Flag
+		}
+		available = {
+			has_equipment = {
+				artillery_equipment > 11
+			}
+			has_equipment = {
+				support_equipment > 11
+			}
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons < 5
+			}
+		}
+		days_remove = 7
+		days_re_enable = 21
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = -12
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = -12
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = Give_SDL_Heavy_Weapons_Remove_Effect_tt
+			hidden_effect = {
+				add_to_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons
+					value = 1
+				}
+				clamp_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons
+					min = 0
+					max = 5
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Donate_Light_Vehicles_Decision = {
+		# event where the player donates light vehicles (light tanks)
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_2_Taken
+			has_country_flag = Sent_Volunteers_to_SA_CW_Flag
+		}
+		available = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles < 5
+			}
+		}
+		days_remove = 21
+		days_re_enable = 7
+		# a decision's own modifier block applies for as long as the decision is active (the 21 days),
+		# so no separate timed idea is needed. This is the "cost" of funding the vehicles.
+		modifier = {
+			civilian_factory_use = 2
+		}
+		remove_effect = {
+			custom_effect_tooltip = Give_SDL_Light_Vehicles_Remove_Effect_tt
+			hidden_effect = {
+				add_to_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles
+					value = 1
+				}
+				clamp_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles
+					min = 0
+					max = 5
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Begin_Insurgency_Decision = {
+		# arm insurgency in the other cw countries
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_2_Taken
+		}
+		available = {
+			check_variable = {
+				Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons > 1
+			}
+		}
+		days_remove = 14
+		days_re_enable = 150
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+			hidden_effect = {
+				subtract_from_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons
+					value = 2
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = Insurgency_Explanation_Saddle_Arabia_tt
+			hidden_effect = {
+				add_to_variable = {
+					var = Faisal_CW_Happiness
+					value = 2
+				}
+				clamp_variable = {
+					var = Faisal_CW_Happiness
+					min = 0
+					max = 10
+				}
+				if = {
+					limit = {
+						country_exists = SDL
+					}
+					SDL = {
+						add_timed_idea = {
+							idea = YAN_SDL_Insurgency_Add_Bonus_CW
+							days = 120
+						}
+					}
+				}
+				if = {
+					limit = {
+						country_exists = SDC
+					}
+					SDC = {
+						add_timed_idea = {
+							idea = YAN_SDL_Insurgency_Subtract_Bonus_CW
+							days = 120
+						}
+					}
+				}
+				if = {
+					limit = {
+						country_exists = SDF
+					}
+					SDF = {
+						add_timed_idea = {
+							idea = YAN_SDL_Insurgency_Subtract_Bonus_CW
+							days = 120
+						}
+					}
+				}
+				if = {
+					limit = {
+						country_exists = SDS
+					}
+					SDS = {
+						add_timed_idea = {
+							idea = YAN_SDL_Insurgency_Subtract_Bonus_CW
+							days = 120
+						}
+					}
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Create_Militia_Divisons_Decision = {
+		# create militia divisions! for faisal
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_2_Taken
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = Create_Militia_Divisions_Faisal_CW_tt
+				check_variable = {
+					Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons > 1
+				}
+			}
+		}
+		days_remove = 14
+		days_re_enable = 90
+		complete_effect = {
+			# spend the stash up front so it can't be double-spent while this decision is running
+			hidden_effect = {
+				subtract_from_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons
+					value = 2
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = Create_Militia_Divisions_Faisal_CW_2_tt
+			hidden_effect = {
+				SDL = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Arab Militia Formation"
+							}
+						}
+						division_template = {
+							name = "Arab Militia Formation"
+							regiments = {
+								irregular_infantry = {
+									x = 0
+									y = 0
+								}
+								irregular_infantry = {
+									x = 0
+									y = 1
+								}
+								irregular_infantry = {
+									x = 0
+									y = 2
+								}
+								irregular_infantry = {
+									x = 0
+									y = 3
+								}
+							}
+						}
+					}
+				}
+				868 = {
+					create_unit = {
+						division = "name = "Arab Militia" division_template = "Arab Militia Formation" start_experience_factor = 0.6 start_equipment_factor = 1"
+						owner = SDL
+						count = 2
+					}
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Create_Infantry_Divisions_Decision = {
+		# create infantry divisions!
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_2_Taken
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = Create_Inf_Divisions_Faisal_CW_tt
+				check_variable = {
+					Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons > 2
+				}
+			}
+		}
+		days_remove = 21
+		days_re_enable = 120
+		complete_effect = {
+			hidden_effect = {
+				subtract_from_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons
+					value = 3
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = Create_Inf_Divisions_Faisal_CW_2_tt
+			hidden_effect = {
+				SDL = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Arab Organized Division"
+							}
+						}
+						division_template = {
+							name = "Arab Organized Division"
+							regiments = {
+								infantry = {
+									x = 0
+									y = 0
+								}
+								infantry = {
+									x = 0
+									y = 1
+								}
+								infantry = {
+									x = 0
+									y = 2
+								}
+								infantry = {
+									x = 1
+									y = 0
+								}
+								infantry = {
+									x = 1
+									y = 1
+								}
+								artillery = {
+									x = 2
+									y = 0
+								}
+							}
+							support = {
+								engineer = {
+									x = 0
+									y = 0
+								}
+							}
+						}
+					}
+				}
+				868 = {
+					create_unit = {
+						division = "name = "Arab Infantry Formation" division_template = "Arab Organized Division" start_experience_factor = 0.8 start_equipment_factor = 1"
+						owner = SDL
+						count = 3
+					}
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Create_Armoured_Divisions_Decision = {
+		# Create Armoured Division for Faisal
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_2_Taken
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = Faisal_Create_Armoured_Div_CW_tt
+				check_variable = {
+					Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons > 2
+				}
+				check_variable = {
+					Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons > 3
+				}
+				check_variable = {
+					Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles > 4
+				}
+			}
+		}
+		days_remove = 30
+		days_re_enable = 300
+		complete_effect = {
+			hidden_effect = {
+				subtract_from_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Light_Weapons
+					value = 3
+				}
+				subtract_from_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Heavy_Weapons
+					value = 4
+				}
+				subtract_from_variable = {
+					var = Saddle_Arabia_CW_Weapon_Stashes_Mobile_Vehicles
+					value = 5
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = Faisal_Create_Armoured_Div_CW_2_tt
+			hidden_effect = {
+				SDL = {
+					if = {
+						limit = {
+							NOT = {
+								has_template = "Arab Onhooves Division"
+							}
+						}
+						division_template = {
+							name = "Arab Onhooves Division"
+							regiments = {
+								motorized = {
+									x = 0
+									y = 0
+								}
+								motorized = {
+									x = 0
+									y = 1
+								}
+								motorized = {
+									x = 1
+									y = 0
+								}
+								motorized = {
+									x = 1
+									y = 1
+								}
+								motorized = {
+									x = 2
+									y = 0
+								}
+								motorized = {
+									x = 2
+									y = 1
+								}
+								light_armor = {
+									x = 3
+									y = 0
+								}
+								light_armor = {
+									x = 3
+									y = 1
+								}
+								light_armor = {
+									x = 3
+									y = 2
+								}
+							}
+							support = {
+								engineer = {
+									x = 0
+									y = 0
+								}
+								artillery = {
+									x = 0
+									y = 1
+								}
+								maintenance_company = {
+									x = 0
+									y = 2
+								}
+								signal_company = {
+									x = 0
+									y = 3
+								}
+								anti_air = {
+									x = 0
+									y = 4
+								}
+							}
+						}
+					}
+				}
+				868 = {
+					create_unit = {
+						division = "name = "Arab Mobile Formation" division_template = "Arab Onhooves Division" start_experience_factor = 0.9 start_equipment_factor = 1"
+						owner = SDL
+						count = 1
+					}
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Naval_Support_Decision = {
+		# Naval Support for Faisals troops
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_2_Taken
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = Naval_Bombardment_SDL_CW_tt
+				OR = {
+					ships_in_state_ports = {
+						type = battleship
+						size > 1
+						state = 868
+					}
+					ships_in_state_ports = {
+						type = battleship
+						size > 1
+						state = 869
+					}
+				}
+				NOT = {
+					SDL = {
+						has_idea = YAN_SDL_Naval_Bombardment
+					}
+				}
+			}
+		}
+		days_remove = 7
+		remove_effect = {
+			SDL = {
+				add_timed_idea = {
+					idea = YAN_SDL_Naval_Bombardment
+					days = 365
+				}
+			}
+		}
+	}
+	Saddle_Arabia_Complete_Category_Decision = {
+		# category completion decision
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = Arabia_Dec_1_Taken
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = YAN_Arabia_Unified_tt
+				has_global_flag = arabia_unified
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = Complete_SA_CW_Category_tt
+			set_global_flag = Saddle_Arabia_Crisis_Resolved
+		}
+	}
+	Show_And_Hide_Decision_South_Investment_Zone_Investments = {
+	}
+	South_Zone_Tourism_Mission_Checker = {
+		days_mission_timeout = 90
+		allowed = {
+			original_tag = YAN
+		}
+		available = {
+			always = no
+		}
+		priority = 1000
+		activation = {
+			always = no
+		}
+		visible = {
+			NOT = {
+				has_country_flag = Tourism_Initial_Category_Completed
+			}
+		}
+		timeout_effect = {
+			custom_effect_tooltip = Tourism_Power_Check_1_tt
+			activate_mission = South_Zone_Tourism_Mission_Checker
+			hidden_effect = {
+				country_event = {
+					id = South_Zone_Calculator.123456789
+				}
+				IF = {
+					limit = {
+						check_variable = {
+							South_Zone_Tourism_Crisis = 0
+						}
+					}
+					random_list = {
+						# 50/50 chance the tourism industry is gone donezo
+						50 = {
+							country_event = {
+								id = South_Zone_Tourism.1
+								hours = 60
+							}
+						}
+						50 = {
+							add_to_variable = {
+								South_Zone_Tourism_Crisis = 1
+							}
+							#world doesnt explode
+						}
+					}
+				}
+				ELSE_IF = {
+					limit = {
+						check_variable = {
+							South_Zone_Tourism_Crisis = 1
+						}
+					}
+					country_event = {
+						id = South_Zone_Tourism.7
+					}
+				}
+				ELSE_IF = {
+					limit = {
+						OR = {
+							check_variable = {
+								South_Zone_Tourism_Crisis = 2
+							}
+							check_variable = {
+								South_Zone_Tourism_Crisis = 3
+							}
+							check_variable = {
+								South_Zone_Tourism_Crisis = 4
+							}
+						}
+					}
+					country_event = {
+						id = South_Zone_Tourism.8
+					}
+					random_list = {
+						25 = {
+							country_event = {
+								id = South_Zone_Tourism.2
+								days = 5
+								random_days = 80
+							}
+						}
+						25 = {
+							country_event = {
+								id = South_Zone_Tourism.3
+								days = 5
+								random_days = 80
+							}
+						}
+						25 = {
+							country_event = {
+								id = South_Zone_Tourism.4
+								days = 5
+								random_days = 80
+							}
+						}
+						25 = {
+							country_event = {
+								id = South_Zone_Tourism.5
+								days = 5
+								random_days = 80
+							}
+						}
+						1 = {
+							country_event = {
+								id = South_Zone_Tourism.2
+								days = 5
+								random_days = 80
+							}
+							country_event = {
+								id = South_Zone_Tourism.3
+								days = 5
+								random_days = 80
+							}
+							country_event = {
+								id = South_Zone_Tourism.4
+								days = 5
+								random_days = 80
+							}
+							country_event = {
+								id = South_Zone_Tourism.5
+								days = 5
+								random_days = 80
+							}
+						}
+					}
+				}
+				ELSE_IF = {
+					limit = {
+						check_variable = {
+							South_Zone_Tourism_Crisis = 5
+						}
+					}
+					country_event = {
+						id = South_Zone_Tourism.5
+						hours = 2
+					}
+				}
+			}
+		}
+	}
+	Tourism_Bonus_Explainer = {
+		# all the bonuses explained.
+		visible = {
+			OR = {
+				has_active_mission = South_Zone_Tourism_Mission_Checker
+				check_variable = {
+					South_Zone_Tourism_Crisis = 5
+				}
+			}
+		}
+		available = {
+			always = no
+		}
+		cost = 0
+	}
+	South_Zone_Tourism_Locked_At_5 = {
+		days_mission_timeout = 90
+		activation = {
+			always = no
+		}
+		timeout_effect = {
+			custom_effect_tooltip = South_Zone_Tourism_Locked_At_5_Effect_1_tt
+			IF = {
+				limit = {
+					NOT = {
+						has_global_flag = South_Zone_Crisis_Resolved_Won
+					}
+				}
+				activate_mission = South_Zone_Tourism_Locked_At_5
+			}
+		}
+	}
+	South_Zone_Merc_Strength_Check_Mission = {
+		# mercenary company strength
+		days_mission_timeout = 30
+		allowed = {
+			original_tag = YAN
+		}
+		available = {
+			always = no
+		}
+		activation = {
+			always = no
+		}
+		timeout_effect = {
+			custom_effect_tooltip = Merc_Power_Check_2_tt
+			activate_mission = South_Zone_Merc_Strength_Check_Mission
+			hidden_effect = {
+				IF = {
+					limit = {
+						OR = {
+							check_variable = {
+								South_Zone_Merc_Strength_Crisis = 0
+							}
+							check_variable = {
+								South_Zone_Merc_Strength_Crisis = 1
+							}
+						}
+					}
+					add_command_power = 10
+					add_political_power = 15
+				}
+				ELSE_IF = {
+					limit = {
+						check_variable = {
+							South_Zone_Merc_Strength_Crisis > 1
+						}
+					}
+					add_to_variable = {
+						var = South_Zone_Merc_Strength_Crisis
+						value = 1
+					}
+				}
+			}
+		}
+	}
+	South_Zone_Zebra_Tribal_Power_Mission = {
+		# Zebra tribal power mission
+		days_mission_timeout = 30
+		allowed = {
+			original_tag = YAN
+		}
+		available = {
+			always = no
+		}
+		activation = {
+			always = no
+		}
+		timeout_effect = {
+			custom_effect_tooltip = Zebra_Tribal_Power_Check_3_tt
+			activate_mission = South_Zone_Zebra_Tribal_Power_Mission
+			hidden_effect = {
+				IF = {
+					limit = {
+						OR = {
+							check_variable = {
+								South_Zone_Zebra_Tribes_Crisis = 0
+							}
+							check_variable = {
+								South_Zone_Zebra_Tribes_Crisis = 1
+							}
+						}
+					}
+					add_command_power = 10
+					add_political_power = 15
+				}
+				ELSE_IF = {
+					limit = {
+						OR = {
+							check_variable = {
+								South_Zone_Zebra_Tribes_Crisis > 1
+							}
+						}
+					}
+					add_to_variable = {
+						var = South_Zone_Zebra_Tribes_Crisis
+						value = 1
+					}
+				}
+			}
+		}
+	}
+	South_Zone_Air_Supply_Check_Mission = {
+		# Air Supply must maintain
+		days_mission_timeout = 180
+		allowed = {
+			original_tag = YAN
+		}
+		available = {
+			always = no
+		}
+		activation = {
+			always = no
+		}
+		selectable_mission = no
+		timeout_effect = {
+			activate_mission = South_Zone_Air_Supply_Check_Mission
+		}
+	}
+	South_Zone_Intel_Report_Decision = {
+		#intelligence report on the south investment zone
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			is_ai = no
+			original_tag = YAN
+			has_dlc = "La Resistance"
+		}
+		fire_only_once = yes
+		available = {
+			has_intelligence_agency = yes
+			network_strength = {
+				target = UBE
+				state = 1139
+				value > 10
+			}
+		}
+		visible = {
+			NOT = {
+				has_country_flag = South_Zone_Intelligence_Report_Gained
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = Intelligence_Report_Sud_Zebrika
+			hidden_effect = {
+				country_event = {
+					id = South_Zone_Crisis.1
+					days = 1
+				}
+				# intelligence report event
+			}
+		}
+	}
+	South_Zone_Situation_Ground_Events_Decision = {
+		# Situation on the Ground introductory event
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		days_remove = 5
+		fire_only_once = yes
+		remove_effect = {
+			country_event = {
+				id = South_Zone_Crisis.3
+			}
+			hidden_effect = {
+				# large event chain
+				clamp_variable = {
+					var = South_Zone_Helicopter_Investment
+					min = 0
+					max = 3
+				}
+				clamp_variable = {
+					var = South_Zone_Tourism_Crisis
+					min = 0
+					max = 5
+				}
+			}
+		}
+	}
+	South_Zone_Invest_Boreasgrotte = {
+		# Investment in Boreasgrotte state - 1139
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = South_Zone_Situation_On_The_Ground_Completed
+		}
+		days_remove = 30
+		days_re_enable = 30
+		remove_effect = {
+			custom_effect_tooltip = South_Zone_Invest_Boreasgrotte_custom_tt
+			hidden_effect = {
+				add_timed_idea = {
+					idea = YAN_South_Zone_Invest_Boreasgrotte
+					days = 30
+				}
+			}
+		}
+	}
+	South_Zone_Sponsor_Heli_Development_Decision = {
+		# Sponsor Helicopter Development
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			AND = {
+				has_country_flag = South_Zone_Situation_On_The_Ground_Completed
+				has_country_flag = South_Zone_Boreasgrotte_Explained
+			}
+		}
+		available = {
+			has_air_experience > 24
+			has_political_power > 24
+			NOT = {
+				UBE = {
+					is_special_project_completed = sp:sp_air_helicopter
+				}
+			}
+			YAN = {
+				is_special_project_completed = sp:sp_air_helicopter
+			}
+			check_variable = {
+				South_Zone_Helicopter_Investment > 2
+			}
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = YAN_South_Zone_Helicopter_Designer
+				days = 28
+			}
+		}
+		days_remove = 14
+		days_re_enable = 21
+		fire_only_once = yes
+		remove_effect = {
+			IF = {
+				limit = {
+					NOT = {
+						UBE = {
+							is_special_project_completed = sp:sp_air_helicopter
+						}
+					}
+				}
+				air_experience = -25
+				add_political_power = -25
+				add_to_variable = {
+					var = South_Zone_Helicopter_Investment
+					value = 1m
+				}
+			}
+			IF = {
+				limit = {
+					check_variable = {
+						South_Zone_Helicopter_Investment > 2
+					}
+				}
+				UBE = {
+					complete_special_project = sp:sp_air_helicopter
+				}
+				1139 = {
+					add_building_construction = {
+						type = air_facility
+						level = 1
+						instant_build = yes
+						province = 16030
+					}
+				}
+			}
+		}
+	}
+	South_Zone_Sponsor_Industry_Decision = {
+		# sponsor industry in the colony
+		icon = generic_civil_war
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_fuel > 49999
+		}
+		custom_cost_text = South_Zone_Decision_Invest_4_custom_cost_tt
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			custom_trigger_tooltip = {
+				tooltip = South_Zone_Sponsor_Industry_Decision_custom_trigger_tt
+				has_country_flag = South_Zone_Situation_On_The_Ground_Completed
+				UBE = {
+					num_of_civilian_factories < 12
+					num_of_military_factories < 12
+				}
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = South_Zone_Sponsor_Industry_Available_tt
+				check_variable = {
+					var = South_Zone_Crisis_Air_Supply
+					value > 1
+				}
+				check_variable = {
+					var = South_Zone_Helicopter_Investment
+					value = 3
+				}
+				check_variable = {
+					var = South_Zone_Merc_Strength_Crisis
+					value < 3
+				}
+				check_variable = {
+					var = South_Zone_Zebra_Tribes_Crisis
+					value < 3
+				}
+			}
+			YAN = {
+				has_political_power > 49
+				has_fuel > 49999
+			}
+		}
+		days_remove = 21
+		days_re_enable = 42
+		complete_effect = {
+			YAN = {
+				add_fuel = -50000
+				add_political_power = -50
+			}
+			add_timed_idea = {
+				idea = YAN_Invest_In_South_Zone_Idea
+				days = 21
+			}
+			subtract_from_variable = {
+				South_Zone_Crisis_Air_Supply = 1
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = UBE_Receives_Industry_tt
+			hidden_effect = {
+				UBE = {
+					random_list = {
+						49 = {
+							1139 = {
+								add_extra_state_shared_building_slots = 1
+								add_building_construction = {
+									type = industrial_complex
+									level = 1
+									instant_build = yes
+								}
+							}
+						}
+						49 = {
+							1139 = {
+								add_extra_state_shared_building_slots = 1
+								add_building_construction = {
+									type = arms_factory
+									level = 1
+									instant_build = yes
+								}
+							}
+						}
+						2 = {
+							1139 = {
+								add_extra_state_shared_building_slots = 2
+								add_building_construction = {
+									type = industrial_complex
+									level = 1
+									instant_build = yes
+								}
+								add_building_construction = {
+									type = arms_factory
+									level = 1
+									instant_build = yes
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	South_Zone_Training_Mission = {
+		# joint training exercise
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = South_Zone_Situation_On_The_Ground_Completed
+		}
+		available = {
+			AND = {
+				has_army_experience < 301
+				has_air_experience < 301
+			}
+		}
+		days_remove = 150
+		days_re_enable = 150
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = South_Invest_5_Complete_2_tt
+			hidden_effect = {
+				add_timed_idea = {
+					idea = YAN_UBE_Joint_Training_Idea
+					days = 150
+				}
+				add_to_variable = {
+					var = South_Zone_Tourism_Crisis
+					value = 1
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = South_Invest_5_Complete_tt
+			army_experience = 100
+			air_experience = 100
+			add_to_variable = {
+				var = South_Zone_Tourism_Crisis
+				value = 1
+			}
+		}
+	}
+	South_Zone_Further_Tourist_Security_Decision = {
+		# further security for tourism
+		icon = generic_civil_war
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment < 1499
+			}
+		}
+		custom_cost_text = South_Zone_6_Custom_Cost_tt
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			custom_trigger_tooltip = {
+				tooltip = South_Zone_6_trigger_tt
+				has_country_flag = South_Zone_Situation_On_The_Ground_Completed
+				check_variable = {
+					South_Zone_Tourism_Crisis < 4
+				}
+			}
+		}
+		available = {
+		}
+		days_remove = 30
+		days_re_enable = 90
+		remove_effect = {
+			add_to_variable = {
+				var = South_Zone_Tourism_Crisis
+				value = 1
+			}
+		}
+	}
+	#South_Zone_Buffer_2 = {
+	#	# purely localisation (bruh i cant remember why i added this)
+	#	icon = generic_civil_war
+	#	cost = 0
+	#	visible = {
+	#		has_active_mission = South_Zone_Corruption_Check_Mission
+	#	}
+	#	available = {
+	#		always = no
+	#	}
+	#}
+	South_Zone_Corruption_Check_Mission = {
+		# Corruption Mission Check
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			NOT = {
+				has_country_flag = South_Zone_Corruption_Chain_Completed
+			}
+		}
+		activation = {
+			always = no
+		}
+		selectable_mission = no
+		days_remove = 90
+		remove_effect = {
+			custom_effect_tooltip = Corruption_Mission_Check_Explainer_tt
+			activate_mission = South_Zone_Corruption_Check_Mission
+			hidden_effect = {
+				IF = {
+					limit = {
+						check_variable = {
+							South_Zone_Corruption_Investigation > 29
+						}
+						check_variable = {
+							South_Zone_Corruption_Investigation < 59
+						}
+					}
+					random_list = {
+						50 = {
+							subtract_from_variable = {
+								var = South_Zone_Corruption_Investigation
+								value = 5
+							}
+						}
+						10 = {
+							subtract_from_variable = {
+								var = South_Zone_Corruption_Investigation
+								value = 10
+							}
+						}
+					}
+				}
+				IF = {
+					limit = {
+						check_variable = {
+							South_Zone_Corruption_Investigation > 59
+						}
+					}
+					random_list = {
+						75 = {
+							subtract_from_variable = {
+								var = South_Zone_Corruption_Investigation
+								value = 5
+							}
+						}
+						25 = {
+							subtract_from_variable = {
+								var = South_Zone_Corruption_Investigation
+								value = 10
+							}
+						}
+						1 = {
+							subtract_from_variable = {
+								var = South_Zone_Corruption_Investigation
+								value = 15
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	South_Zone_Corruption_Begins_Decision = {
+		# investigate corruption enabled variables and south_zone_corruption events
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = South_Zone_Situation_On_The_Ground_Completed
+			NOT = {
+				has_country_flag = South_Zone_Corruption_Chain_Started
+			}
+			NOT = {
+				has_country_flag = South_Zone_Corruption_Chain_Completed
+			}
+		}
+		days_re_enable = 94474
+		days_remove = 30
+		remove_effect = {
+			custom_effect_tooltip = South_Zone_Corruption_Begins_Decision_30_Days_tt
+			hidden_effect = {
+				set_country_flag = South_Zone_Corruption_Chain_Started
+				country_event = {
+					id = South_Zone_Crisis_Corruption.1
+				}
+			}
+		}
+	}
+	South_Zone_Category_Complete = {
+		# final decision to complete the category
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			custom_trigger_tooltip = {
+				tooltip = Started_Sit_Ground_Zone_Corrupt_Corrupt_Chain_custom_tt
+				AND = {
+					has_country_flag = South_Zone_Situation_On_The_Ground_Completed
+					has_country_flag = South_Zone_Corruption_Chain_Started
+					has_country_flag = South_Zone_Corruption_Chain_Completed
+				}
+			}
+		}
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = Complete_SZ_CW_Category_tt
+			hidden_effect = {
+				set_global_flag = South_Zone_Crisis_Resolved_Won
+			}
+		}
+	}
+	Show_And_Hide_Decision_Stormland_Investments = {
+	}
+	Stormking_Intelligence_Decision = {
+		# Ikvus Intelligence Report
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		days_remove = 7
+		days_re_enable = 19000
+		fire_only_once = yes
+		available = {
+			has_intelligence_agency = yes
+			network_strength = {
+				target = STM
+				state = 982
+				value > 10
+			}
+		}
+		visible = {
+			has_dlc = "La Resistance"
+		}
+		remove_effect = {
+			custom_effect_tooltip = Ikvus_Intelligence_Report_tt
+			hidden_effect = {
+				country_event = {
+					id = storm_chud.5
+				}
+			}
+		}
+	}
+	Stormking_Meeting_With_Ikvus_Decision = {
+		# Meeting with Ikvus
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		days_remove = 7
+		days_re_enable = 19000
+		fire_only_once = yes
+		remove_effect = {
+			country_event = {
+				id = storm_chud.1
+			}
+			hidden_effect = {
+				clamp_variable = {
+					var = Ikvus_CW_Happiness
+					min = 0
+					max = 10
+				}
+				set_variable = {
+					var = Ikvus_CW_Happiness
+					value = 0
+				}
+				set_country_flag = SK_Decision_Met_Ikvus
+				STM = {
+					diplomatic_relation = {
+						country = YAN
+						relation = docking_rights
+						active = yes
+					}
+				}
+			}
+		}
+	}
+	Stormking_Produce_Weapons_For_Ikvus_Decision = {
+		# Produce Weapons for Ikvus
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = SK_Decision_Met_Ikvus
+		}
+	}
+	Stormking_Loans_To_The_Regency_Decision = {
+		# loans to the regency
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		days_re_enable = 180
+		available = {
+			check_variable = {
+				var = Ikvus_CW_Happiness
+				value = 2
+				compare = greater_than_or_equals
+			}
+			custom_trigger_tooltip = {
+				tooltip = Loans_To_the_Regency_tt
+				always = yes
+			}
+		}
+		visible = {
+			has_country_flag = SK_Decision_Met_Ikvus
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = YAN_Loans_For_Ikvus_Idea
+				days = 21
+			}
+			custom_effect_tooltip = Loans_To_the_Regency_2_tt
+			hidden_effect = {
+				country_event = {
+					id = storm_chud.6
+					days = 21
+				}
+			}
+		}
+	}
+	Stormking_Volunteer_Decision = {
+		# volunteer idea, gives bonuses
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		days_remove = 5
+		fire_only_once = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = Havent_Sent_Volunteers_To_Regent_CW_tt
+				NOT = {
+					has_country_flag = Storm_Regent_Volunteer_Idea_Taken
+				}
+			}
+		}
+		visible = {
+			AND = {
+				has_country_flag = SK_Decision_Met_Ikvus
+				NOT = {
+					has_country_flag = Storm_Regent_Volunteer_Idea_Taken
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = YAN_Volunteers_Storm_Regency_tt
+			hidden_effect = {
+				add_ideas = YAN_Volunteers_Storm_Regency
+				add_to_variable = {
+					value = 2
+					var = Ikvus_CW_Happiness
+				}
+				set_country_flag = Storm_Regent_Volunteer_Idea_Taken
+			}
+		}
+	}
+	Stormking_Naval_Gunfire_Support_Decision = {
+		# naval gunfire support
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = SK_Decision_Met_Ikvus
+		}
+		days_remove = 7
+		days_re_enable = 700
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = Naval_Bombardment_STM_CW_tt
+				AND = {
+					OR = {
+						ships_in_state_ports = {
+							type = battleship
+							size > 1
+							state = 985
+						}
+						ships_in_state_ports = {
+							type = battleship
+							size > 1
+							state = 1025
+						}
+						ships_in_state_ports = {
+							type = battleship
+							size > 1
+							state = 983
+						}
+						ships_in_state_ports = {
+							type = battleship
+							size > 1
+							state = 984
+						}
+					}
+					NOT = {
+						STM = {
+							has_idea = YAN_STM_Naval_Bombardment
+						}
+					}
+				}
+			}
+		}
+		remove_effect = {
+			STM = {
+				add_timed_idea = {
+					idea = YAN_STM_Naval_Bombardment
+					days = 365
+				}
+			}
+		}
+	}
+	Stormking_Logistics_Support_Decision = {
+		# logistics support
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = SK_Decision_Met_Ikvus
+		}
+		days_remove = 7
+		days_re_enable = 19000
+		complete_effect = {
+			add_timed_idea = {
+				idea = YAN_Loans_For_Ikvus_Idea
+				days = 21
+			}
+			hidden_effect = {
+				country_event = {
+					id = storm_chud.7
+					days = 21
+				}
+			}
+		}
+	}
+	Stormking_Plushies_Decision = {
+		# foreign sales of ikvus plushies!
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = SK_Decision_Met_Ikvus
+		}
+		days_remove = 35
+		available = {
+			STM = {
+				has_completed_focus = STM_propaganda_plushies
+			}
+		}
+		remove_effect = {
+			hidden_effect = {
+				set_country_flag = SK_Decision_Selling_Bodypillows
+			}
+			add_stability = 0.075
+			add_political_power = -10
+			STM = {
+				add_stability = 0.1
+				add_political_power = 50
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 1500
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 100
+				}
+			}
+		}
+	}
+	Stormking_Encourage_Rainband_Investment = {
+		# Encourage Investment in the Rainband
+		icon = generic_civil_war
+		cost = 0
+		allowed = {
+			original_tag = YAN
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = We_Have_Not_Increased_War_Participation_Yet_tt
+				NOT = {
+					has_country_flag = SK_CW_War_Participation_Increased
+				}
+			}
+		}
+		visible = {
+			AND = {
+				has_country_flag = SK_Decision_Met_Ikvus
+				NOT = {
+					has_country_flag = SK_CW_War_Participation_Increased
+				}
+				STM = {
+					has_volunteers_amount_from = {
+						tag = YAN
+						count > 1
+					}
+				}
+			}
+		}
+		days_remove = 21
+		days_re_enable = 21000
+		complete_effect = {
+			add_timed_idea = {
+				idea = YAN_Loans_For_Ikvus_Idea
+				days = 21
+			}
+			hidden_effect = {
+				set_country_flag = SK_CW_War_Participation_Increased
+			}
+		}
+		remove_effect = {
+			STM = {
+				add_timed_idea = {
+					idea = STM_YAN_Griffonian_Investment
+					days = 90
+				}
+			}
+		}
+	}
+	Stormking_Claim_Crown_Category_Complete_Decision = {
+		# Complete the category
+		icon = generic_civil_war
+		cost = 1
+		allowed = {
+			original_tag = YAN
+		}
+		visible = {
+			has_country_flag = SK_Decision_Met_Ikvus
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = YAN_Ikvus_Claimed_Storm_King_tt
+				has_global_flag = SK_formed
+				GYZ = {
+					exists = no
+				}
+				THU = {
+					exists = no
+				}
+				SLC = {
+					exists = no
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = Complete_SK_CW_Category_tt
+			hidden_effect = {
+				set_global_flag = Storm_Kingdom_Crisis_Resolved
+			}
+		}
+	}
+		Show_And_Hide_Decision_Zaikiria_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_North_Kiria_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Central_Kiria_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Western_Kiria_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Gargoyles_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Centaur_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_centaur_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_centaur_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_centaur_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Karkad_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_karkad_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_karkad_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_karkad_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_North_Hindia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_West_Hindia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_South_Hindia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Central_Hindia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Macawia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_macawia_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_macawia_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_macawia_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Pengaia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_pengaia_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_pengaia_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_pengaia_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Azir_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_azir_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_azir_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_azir_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Maregypt_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_maregypt_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_maregypt_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_maregypt_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Abyssinia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Anseruk_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_anseruk_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_anseruk_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_anseruk_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Great_Lakes_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Chiropterra_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Warzena_And_Zumidia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Tobuck_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_tobuck_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_tobuck_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_tobuck_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Zarantia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_zarantia_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_zarantia_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_zarantia_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Western_Colthage_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Central_Colthage_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Eastern_Colthage_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Boltria_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_boltria_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_boltria_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_boltria_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Quaggatai_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Hippogriffia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Llambet_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_llambet_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_llambet_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_llambet_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Auburn_Isle_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Squirrta_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_squirrta_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_squirrta_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_squirrta_investments_inner_cat_show
+			}
+		}
+	}
+	Show_And_Hide_Decision_Western_Isles_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_western_isles_investments_inner_cat_show }
+				clr_country_flag = YAN_show_hide_western_isles_investments_inner_cat_show
+			}
+			else = {
+				set_country_flag = YAN_show_hide_western_isles_investments_inner_cat_show
+			}
+		}
+	}
+}
