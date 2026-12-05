@@ -359,7 +359,7 @@ country_event = {
 	trigger = {
 		original_tag = YAN
 	}
-		option = {
+	option = {
 		name = zebstart.9.a		# unlocks all investment decision categories
 		ai_chance = {
 			factor = 1
@@ -959,7 +959,7 @@ country_event = {
 	#kirian connection
 	id = zebstart.18
 	title = zebstart.18.t
-	desc = zebstart18.d
+	desc = zebstart.18.d
 	picture = GFX_report_event_generic
 	is_triggered_only = yes
 	fire_only_once = yes

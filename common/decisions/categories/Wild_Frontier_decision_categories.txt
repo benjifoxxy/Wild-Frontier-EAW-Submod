@@ -30,84 +30,12 @@ Cubanacan_Anger_Decisions = {
 }
 
 Investment_Decisions_Combined_Category = {
-	icon = gfx
+	icon = generic_civil_war
 	priority = 11500
 	allowed = {
 		original_tag = YAN
 	}
 	visible = {
 		has_country_flag = Combined_Investment_Decisions_Category_Visible_Flag
-	}
-}
-
-Chisimbi_Crisis_Investment_Decisions = {
-	icon = generic_civil_war
-	priority = 11000
-	allowed = {
-		original_tag = YAN
-	}
-	visible = {
-		always = no
-	}
-	#visible = {
-	#	has_country_flag = Combined_Investment_Decisions_Category_Visible_Flag
-	#}
-	on_map_area = {
-		state = 912
-		name = Chisimbi_Crisis_Map_Area_tt
-	}
-}
-
-Storm_Kingdom_Investment_Decisions = {
-	icon = generic_civil_war
-	priority = 700
-	allowed = {
-		original_tag = YAN
-	}
-	visible = {
-		always = no
-	}
-	#visible = {
-	#	has_country_flag = Combined_Investment_Decisions_Category_Visible_Flag
-	#}
-	on_map_area = {
-		state = 982
-		name = Storm_Kingdom_Map_Area_tt
-	}
-}
-
-Saddle_Arabia_Investment_Decisions = {
-	icon = generic_civil_war
-	priority = 600
-	allowed = {
-		original_tag = YAN
-	}
-	visible = {
-		always = no
-	}
-	#visible = {
-	#	has_country_flag = Combined_Investment_Decisions_Category_Visible_Flag
-	#}
-	on_map_area = {
-		state = 868
-		name = Saddle_Arabica_Map_Area_tt
-	}
-}
-
-South_Zone_Investment_Decisions = {
-	icon = generic_civil_war
-	priority = 900
-	allowed = {
-		original_tag = YAN
-	}
-	visible = {
-		always = no
-	}
-	#visible = {
-	#	has_country_flag = Combined_Investment_Decisions_Category_Visible_Flag
-	#}
-	on_map_area = {
-		state = 1139
-		name = South_Zone_Decision_Map_Area_tt
 	}
 }

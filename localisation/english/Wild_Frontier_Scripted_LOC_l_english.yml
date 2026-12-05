@@ -318,149 +318,157 @@
 
  ### Show/Hide Scripted Keys
 
- YAN_show_hide_chisimbi_investments_hide:0 "Show Decisions in the Chisimbi Investment Section"
+ YAN_show_hide_chisimbi_investments_hide:0 "Hide Decisions in the Chisimbi Investment Section"
 
- YAN_show_hide_chisimbi_investments_show:0 "Hide Decisions in the Chisimbi Investment Section"
+ YAN_show_hide_chisimbi_investments_show:0 "Show Decisions in the Chisimbi Investment Section"
 
- YAN_show_hide_saddle_arabia_investments_hide:0 "Show Decisions in the Saddle Arabia Investment Section"
+ YAN_show_hide_saddle_arabia_investments_hide:0 "Hide Decisions in the Saddle Arabia Investment Section"
 
- YAN_show_hide_saddle_arabia_investments_show:0 "Hide Decisions in the Saddle Arabia Investment Section"
+ YAN_show_hide_saddle_arabia_investments_show:0 "Show Decisions in the Saddle Arabia Investment Section"
 
- YAN_show_hide_south_zone_investments_hide:0 "Show Decisions in the South Zone Investment Section"
+ YAN_show_hide_south_zone_investments_hide:0 "Hide Decisions in the South Zone Investment Section"
 
- YAN_show_hide_south_zone_investments_show:0 "Hide Decisions in the South Zone Investment Section"
+ YAN_show_hide_south_zone_investments_show:0 "Show Decisions in the South Zone Investment Section"
 
- YAN_show_hide_storm_king_successor_investments_hide:0 "Show Decisions in the Storm King Successor Investment Section"
+ YAN_show_hide_storm_king_successor_investments_hide:0 "Hide Decisions in the Storm King Successor Investment Section"
 
- YAN_show_hide_storm_king_successor_investments_show:0 "Hide Decisions in the Storm King Successor Investment Section"
+ YAN_show_hide_storm_king_successor_investments_show:0 "Show Decisions in the Storm King Successor Investment Section"
 
- YAN_show_hide_zaikiria_investments_hide:0 "Show Decisions in the Zaikiria Investment Section"
+ YAN_show_hide_zaikiria_investments_hide:0 "Hide Decisions in the Zaikiria Investment Section"
 
- YAN_show_hide_zaikiria_investments_show:0 "Hide Decisions in the Zaikiria Investment Section"
+ YAN_show_hide_zaikiria_investments_show:0 "Show Decisions in the Zaikiria Investment Section"
 
- YAN_show_hide_north_kiria_investments_hide:0 "Show Decisions in the North Kiria Investment Section"
+ YAN_show_hide_north_kiria_investments_hide:0 "Hide Decisions in the North Kiria Investment Section"
 
- YAN_show_hide_north_kiria_investments_show:0 "Hide Decisions in the North Kiria Investment Section"
+ YAN_show_hide_north_kiria_investments_show:0 "Show Decisions in the North Kiria Investment Section"
 
- YAN_show_hide_central_kiria_investments_hide:0 "Show Decisions in the Central Kiria Investment Section"
+ YAN_show_hide_central_kiria_investments_hide:0 "Hide Decisions in the Central Kiria Investment Section"
 
- YAN_show_hide_central_kiria_investments_show:0 "Hide Decisions in the Central Kiria Investment Section"
+ YAN_show_hide_central_kiria_investments_show:0 "Show Decisions in the Central Kiria Investment Section"
 
- YAN_show_hide_western_kiria_investments_hide:0 "Show Decisions in the Western Kiria Investment Section"
+ YAN_show_hide_western_kiria_investments_hide:0 "Hide Decisions in the Western Kiria Investment Section"
 
- YAN_show_hide_western_kiria_investments_show:0 "Hide Decisions in the Western Kiria Investment Section"
+ YAN_show_hide_western_kiria_investments_show:0 "Show Decisions in the Western Kiria Investment Section"
 
- YAN_show_hide_gargoyles_investments_hide:0 "Show Decisions in the Gargoyles Investment Section"
+ YAN_show_hide_gargoyles_investments_hide:0 "Hide Decisions in the Gargoyles Investment Section"
 
- YAN_show_hide_gargoyles_investments_show:0 "Hide Decisions in the Gargoyles Investment Section"
+ YAN_show_hide_gargoyles_investments_show:0 "Show Decisions in the Gargoyles Investment Section"
 
- YAN_show_hide_centaur_investments_hide:0 "Show Decisions in the Centaur Investment Section"
+ YAN_show_hide_centaur_investments_hide:0 "Hide Decisions in the Centaur Investment Section"
 
- YAN_show_hide_centaur_investments_show:0 "Hide Decisions in the Centaur Investment Section"
+ YAN_show_hide_centaur_investments_show:0 "Show Decisions in the Centaur Investment Section"
 
- YAN_show_hide_karkad_investments_hide:0 "Show Decisions in the Karkad Investment Section"
+ YAN_show_hide_karkad_investments_hide:0 "Hide Decisions in the Karkad Investment Section"
 
- YAN_show_hide_karkad_investments_show:0 "Hide Decisions in the Karkad Investment Section"
+ YAN_show_hide_karkad_investments_show:0 "Show Decisions in the Karkad Investment Section"
 
- YAN_show_hide_north_hindia_investments_hide:0 "Show Decisions in the North Hindia Investment Section"
+ YAN_show_hide_north_hindia_investments_hide:0 "Hide Decisions in the North Hindia Investment Section"
 
- YAN_show_hide_north_hindia_investments_show:0 "Hide Decisions in the North Hindia Investment Section"
+ YAN_show_hide_north_hindia_investments_show:0 "Show Decisions in the North Hindia Investment Section"
 
- YAN_show_hide_west_hindia_investments_hide:0 "Show Decisions in the West Hindia Investment Section"
+ YAN_show_hide_west_hindia_investments_hide:0 "Hide Decisions in the West Hindia Investment Section"
 
- YAN_show_hide_west_hindia_investments_show:0 "Hide Decisions in the West Hindia Investment Section"
+ YAN_show_hide_west_hindia_investments_show:0 "Show Decisions in the West Hindia Investment Section"
 
- YAN_show_hide_south_hindia_investments_hide:0 "Show Decisions in the South Hindia Investment Section"
+ YAN_show_hide_south_hindia_investments_hide:0 "Hide Decisions in the South Hindia Investment Section"
 
- YAN_show_hide_south_hindia_investments_show:0 "Hide Decisions in the South Hindia Investment Section"
+ YAN_show_hide_south_hindia_investments_show:0 "Show Decisions in the South Hindia Investment Section"
 
- YAN_show_hide_central_hindia_investments_hide:0 "Show Decisions in the Central Hindia Investment Section"
+ YAN_show_hide_central_hindia_investments_hide:0 "Hide Decisions in the Central Hindia Investment Section"
 
- YAN_show_hide_central_hindia_investments_show:0 "Hide Decisions in the Central Hindia Investment Section"
+ YAN_show_hide_central_hindia_investments_show:0 "Show Decisions in the Central Hindia Investment Section"
 
- YAN_show_hide_macawia_investments_hide:0 "Show Decisions in the Macawia Investment Section"
+ YAN_show_hide_macawia_investments_hide:0 "Hide Decisions in the Macawia Investment Section"
 
- YAN_show_hide_macawia_investments_show:0 "Hide Decisions in the Macawia Investment Section"
+ YAN_show_hide_macawia_investments_show:0 "Show Decisions in the Macawia Investment Section"
 
- YAN_show_hide_pengaia_investments_hide:0 "Show Decisions in the Pengaia Investment Section"
+ YAN_show_hide_pengaia_investments_hide:0 "Hide Decisions in the Pengaia Investment Section"
 
- YAN_show_hide_pengaia_investments_show:0 "Hide Decisions in the Pengaia Investment Section"
+ YAN_show_hide_pengaia_investments_show:0 "Show Decisions in the Pengaia Investment Section"
 
- YAN_show_hide_azir_investments_hide:0 "Show Decisions in the Azir Investment Section"
+ YAN_show_hide_azir_investments_hide:0 "Hide Decisions in the Azir Investment Section"
 
- YAN_show_hide_azir_investments_show:0 "Hide Decisions in the Azir Investment Section"
+ YAN_show_hide_azir_investments_show:0 "Show Decisions in the Azir Investment Section"
 
- YAN_show_hide_maregypt_investments_hide:0 "Show Decisions in the Maregypt Investment Section"
+ YAN_show_hide_maregypt_investments_hide:0 "Hide Decisions in the Maregypt Investment Section"
 
- YAN_show_hide_maregypt_investments_show:0 "Hide Decisions in the Maregypt Investment Section"
+ YAN_show_hide_maregypt_investments_show:0 "Show Decisions in the Maregypt Investment Section"
 
- YAN_show_hide_abyssinia_investments_hide:0 "Show Decisions in the Abyssinia Investment Section"
+ YAN_show_hide_abyssinia_investments_hide:0 "Hide Decisions in the Abyssinia Investment Section"
 
- YAN_show_hide_abyssinia_investments_show:0 "Hide Decisions in the Abyssinia Investment Section"
+ YAN_show_hide_abyssinia_investments_show:0 "Show Decisions in the Abyssinia Investment Section"
 
- YAN_show_hide_anseruk_investments_hide:0 "Show Decisions in the Anseruk Investment Section"
+ YAN_show_hide_anseruk_investments_hide:0 "Hide Decisions in the Anseruk Investment Section"
 
- YAN_show_hide_anseruk_investments_show:0 "Hide Decisions in the Anseruk Investment Section"
+ YAN_show_hide_anseruk_investments_show:0 "Show Decisions in the Anseruk Investment Section"
 
- YAN_show_hide_great_lakes_investments_hide:0 "Show Decisions in the Great Lakes Investment Section"
+ YAN_show_hide_great_lakes_investments_hide:0 "Hide Decisions in the Great Lakes Investment Section"
 
- YAN_show_hide_great_lakes_investments_show:0 "Hide Decisions in the Great Lakes Investment Section"
+ YAN_show_hide_great_lakes_investments_show:0 "Show Decisions in the Great Lakes Investment Section"
 
- YAN_show_hide_chiropterra_investments_hide:0 "Show Decisions in the Chiropterra Investment Section"
+ YAN_show_hide_chiropterra_investments_hide:0 "Hide Decisions in the Chiropterra Investment Section"
 
- YAN_show_hide_chiropterra_investments_show:0 "Hide Decisions in the Chiropterra Investment Section"
+ YAN_show_hide_chiropterra_investments_show:0 "Show Decisions in the Chiropterra Investment Section"
 
- YAN_show_hide_warzena_and_zumidia_investments_hide:0 "Show Decisions in the Warzena and Zumidia Investment Section"
+ YAN_show_hide_warzena_and_zumidia_investments_hide:0 "Hide Decisions in the Warzena and Zumidia Investment Section"
 
- YAN_show_hide_warzena_and_zumidia_investments_show:0 "Hide Decisions in the Warzena and Zumidia Investment Section"
+ YAN_show_hide_warzena_and_zumidia_investments_show:0 "Show Decisions in the Warzena and Zumidia Investment Section"
 
- YAN_show_hide_tobuck_investments_hide:0 "Show Decisions in the Tobuck Investment Section"
+ YAN_show_hide_tobuck_investments_hide:0 "Hide Decisions in the Tobuck Investment Section"
 
- YAN_show_hide_tobuck_investments_show:0 "Hide Decisions in the Tobuck Investment Section"
+ YAN_show_hide_tobuck_investments_show:0 "Show Decisions in the Tobuck Investment Section"
 
- YAN_show_hide_zarantia_investments_hide:0 "Show Decisions in the Zarantia Investment Section"
+ YAN_show_hide_zarantia_investments_hide:0 "Hide Decisions in the Zarantia Investment Section"
 
- YAN_show_hide_zarantia_investments_show:0 "Hide Decisions in the Zarantia Investment Section"
+ YAN_show_hide_zarantia_investments_show:0 "Show Decisions in the Zarantia Investment Section"
 
- YAN_show_hide_western_colthage_investments_hide:0 "Show Decisions in the Western Colthage Investment Section"
+ YAN_show_hide_western_colthage_investments_hide:0 "Hide Decisions in the Western Colthage Investment Section"
 
- YAN_show_hide_western_colthage_investments_show:0 "Hide Decisions in the Western Colthage Investment Section"
+ YAN_show_hide_western_colthage_investments_show:0 "Show Decisions in the Western Colthage Investment Section"
 
- YAN_show_hide_central_colthage_investments_hide:0 "Show Decisions in the Central Colthage Investment Section"
+ YAN_show_hide_central_colthage_investments_hide:0 "Hide Decisions in the Central Colthage Investment Section"
 
- YAN_show_hide_central_colthage_investments_show:0 "Hide Decisions in the Central Colthage Investment Section"
+ YAN_show_hide_central_colthage_investments_show:0 "Show Decisions in the Central Colthage Investment Section"
 
- YAN_show_hide_eastern_colthage_investments_hide:0 "Show Decisions in the Eastern Colthage Investment Section"
+ YAN_show_hide_eastern_colthage_investments_hide:0 "Hide Decisions in the Eastern Colthage Investment Section"
 
- YAN_show_hide_eastern_colthage_investments_show:0 "Hide Decisions in the Eastern Colthage Investment Section"
+ YAN_show_hide_eastern_colthage_investments_show:0 "Show Decisions in the Eastern Colthage Investment Section"
 
- YAN_show_hide_boltria_investments_hide:0 "Show Decisions in the Boltria Investment Section"
+ YAN_show_hide_boltria_investments_hide:0 "Hide Decisions in the Boltria Investment Section"
 
- YAN_show_hide_boltria_investments_show:0 "Hide Decisions in the Boltria Investment Section"
+ YAN_show_hide_boltria_investments_show:0 "Show Decisions in the Boltria Investment Section"
 
- YAN_show_hide_quaggatai_investments_hide:0 "Show Decisions in the Quaggatai Investment Section"
+ YAN_show_hide_quaggatai_investments_hide:0 "Hide Decisions in the Quaggatai Investment Section"
 
- YAN_show_hide_quaggatai_investments_show:0 "Hide Decisions in the Quaggatai Investment Section"
+ YAN_show_hide_quaggatai_investments_show:0 "Show Decisions in the Quaggatai Investment Section"
 
- YAN_show_hide_hippogriffia_investments_hide:0 "Show Decisions in the Hippogriffia Investment Section"
+ YAN_show_hide_hippogriffia_investments_hide:0 "Hide Decisions in the Hippogriffia Investment Section"
 
- YAN_show_hide_hippogriffia_investments_show:0 "Hide Decisions in the Hippogriffia Investment Section"
+ YAN_show_hide_hippogriffia_investments_show:0 "Show Decisions in the Hippogriffia Investment Section"
 
- YAN_show_hide_llambet_investments_hide:0 "Show Decisions in the Llambet Investment Section"
+ YAN_show_hide_llambet_investments_hide:0 "Hide Decisions in the Llambet Investment Section"
 
- YAN_show_hide_llambet_investments_show:0 "Hide Decisions in the Llambet Investment Section"
+ YAN_show_hide_llambet_investments_show:0 "Show Decisions in the Llambet Investment Section"
 
- YAN_show_hide_auburn_isle_investments_hide:0 "Show Decisions in the Auburn Isle Investment Section"
+ YAN_show_hide_auburn_isle_investments_hide:0 "Hide Decisions in the Auburn Isle Investment Section"
 
- YAN_show_hide_auburn_isle_investments_show:0 "Hide Decisions in the Auburn Isle Investment Section"
+ YAN_show_hide_auburn_isle_investments_show:0 "Show Decisions in the Auburn Isle Investment Section"
 
- YAN_show_hide_squirrta_investments_hide:0 "Show Decisions in the Squirrta Investment Section"
+ YAN_show_hide_squirrta_investments_hide:0 "Hide Decisions in the Squirrta Investment Section"
 
- YAN_show_hide_squirrta_investments_show:0 "Hide Decisions in the Squirrta Investment Section"
+ YAN_show_hide_squirrta_investments_show:0 "Show Decisions in the Squirrta Investment Section"
 
- YAN_show_hide_western_isles_investments_hide:0 "Show Decisions in the Western Isles Investment Section"
+ YAN_show_hide_western_isles_investments_hide:0 "Hide Decisions in the Western Isles Investment Section"
 
- YAN_show_hide_western_isles_investments_show:0 "Hide Decisions in the Western Isles Investment Section"
+ YAN_show_hide_western_isles_investments_show:0 "Show Decisions in the Western Isles Investment Section"
+
+ Show_And_Hide_Decision_Chisimbi_Investments:0 "[YAN_show_hide_chisimbi_investments_dynamic]"
+
+ Show_And_Hide_Decision_Saddle_Arabia_Investments:0 "[YAN_show_hide_saddle_arabia_investments_dynamic]"
+
+ Show_And_Hide_Decision_South_Investment_Zone_Investments:0 "[YAN_show_hide_south_zone_investments_dynamic]"
+
+ Show_And_Hide_Decision_Stormland_Investments:0 "[YAN_show_hide_storm_king_successor_investments_dynamic]"
 
  Show_And_Hide_Decision_Zaikiria_Investments:0 "[YAN_show_hide_zaikiria_investments_dynamic]"
 

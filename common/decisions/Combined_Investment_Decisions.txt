@@ -7,9 +7,21 @@
 ####################################################################
 Investment_Decisions_Combined_Category = {
 	Show_And_Hide_Decision_Chisimbi_Investments = {
+		icon = generic_decision
 		cost = 0
+		visible = {
+			NOT = { has_country_flag = YAN_Chisimbi_Investments_Closed }
+		}
+		fire_only_once = no
+		days_re_enable = 0
 		complete_effect = {
-
+			if = {
+				limit = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden
+			}
+			else = {
+				set_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden
+			}
 		}
 	}
 	Chisimbi_Auldergriff_Influence_Mission = {
@@ -88,6 +100,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			has_dlc = "La Resistance"
 			NOT = {
 				has_country_flag = Chisimbi_Intelligence_Report_Taken
@@ -104,6 +117,9 @@ Investment_Decisions_Combined_Category = {
 		}
 	}
 	Chisimbi_Crisis_Meet_Zebra_Princes = {
+		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
+		}
 		# Meeting with Principality Directorate
 		icon = generic_civil_war
 		cost = 0
@@ -143,11 +159,11 @@ Investment_Decisions_Combined_Category = {
 							aa_lmg = 1
 						}
 					}
-					ELSE = {
-						GFS = {
-							set_technology = {
-								fighter1 = 1
-							}
+				}
+				ELSE = {
+					GFS = {
+						set_technology = {
+							fighter1 = 1
 						}
 					}
 				}
@@ -162,6 +178,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			has_country_flag = GFS_Prince_Met_Flag
 		}
 		available = {
@@ -193,6 +210,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			has_country_flag = GFS_Prince_Met_Flag
 		}
 		available = {
@@ -248,6 +266,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			AND = {
 				has_country_flag = GFS_Prince_Met_Flag
 				has_country_flag = GFS_Griffons_Met_Flag
@@ -309,6 +328,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			AND = {
 				has_country_flag = GFS_Prince_Met_Flag
 				has_country_flag = GFS_Griffons_Met_Flag
@@ -417,6 +437,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			AND = {
 				custom_trigger_tooltip = {
 					tooltip = Have_Met_Chisimbi_Zebras_Flag
@@ -575,6 +596,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
 		}
 		days_remove = 10
@@ -605,6 +627,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
 		}
 		days_remove = 10
@@ -632,6 +655,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
 		}
 		days_remove = 10
@@ -663,6 +687,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
 		}
 		days_remove = 10
@@ -694,6 +719,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			has_country_flag = Chisimbi_Zeblu_Schizophrenia_Decisions_Flag
 		}
 		days_remove = 10
@@ -723,6 +749,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			# roam cant exist, imba zaru has to be controlled by griffs, ibz and tsv still exist
 			AND = {
 				ROA = {
@@ -784,6 +811,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			AND = {
 				ROA = {
 					exists = no
@@ -961,6 +989,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden }
 			always = yes
 		}
 		available = {
@@ -1016,19 +1045,19 @@ Investment_Decisions_Combined_Category = {
 						# imba zaru dead and YAN owns everything directly in chisiimbi
 						GFS = {
 							exists = no
-							all_original_cores_owned_by_ROOT = yes
+							all_original_cores_owned_by_PREV = yes
 						}
 						ROA = {
-							all_original_cores_owned_by_ROOT = yes
+							all_original_cores_owned_by_PREV = yes
 						}
 						ZLU = {
-							all_original_cores_owned_by_ROOT = yes
+							all_original_cores_owned_by_PREV = yes
 						}
 						GIF = {
-							all_original_cores_owned_by_ROOT = yes
+							all_original_cores_owned_by_PREV = yes
 						}
 						IBZ = {
-							all_original_cores_owned_by_ROOT = yes
+							all_original_cores_owned_by_PREV = yes
 						}
 					}
 				}
@@ -1045,6 +1074,19 @@ Investment_Decisions_Combined_Category = {
 		}
 	}
 	Show_And_Hide_Decision_Saddle_Arabia_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden
+			}
+			else = {
+				set_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden
+			}
+		}
 	}
 	Saddle_Arabia_Intelligence_Report_Decision = {
 		# intelligence report on faisal
@@ -1054,6 +1096,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_dlc = "La Resistance"
 			NOT = {
 				has_country_flag = Saddle_Arabia_Intelligence_Report_Decision_Taken
@@ -1086,6 +1129,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			NOT = {
 				has_country_flag = Arabia_Dec_1_Taken
 			}
@@ -1127,6 +1171,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_1_Taken
 		}
 		days_remove = 3
@@ -1147,6 +1192,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_2_Taken
 			NOT = {
 				has_country_flag = Sent_Volunteers_to_SA_CW_Flag
@@ -1184,6 +1230,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_2_Taken
 			has_country_flag = Sent_Volunteers_to_SA_CW_Flag
 		}
@@ -1227,6 +1274,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_2_Taken
 			has_country_flag = Sent_Volunteers_to_SA_CW_Flag
 		}
@@ -1276,6 +1324,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_2_Taken
 			has_country_flag = Sent_Volunteers_to_SA_CW_Flag
 		}
@@ -1314,6 +1363,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_2_Taken
 		}
 		available = {
@@ -1401,6 +1451,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_2_Taken
 		}
 		available = {
@@ -1473,6 +1524,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_2_Taken
 		}
 		available = {
@@ -1558,6 +1610,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_2_Taken
 		}
 		available = {
@@ -1685,6 +1738,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_2_Taken
 		}
 		available = {
@@ -1727,6 +1781,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden }
 			has_country_flag = Arabia_Dec_1_Taken
 		}
 		available = {
@@ -1741,6 +1796,19 @@ Investment_Decisions_Combined_Category = {
 		}
 	}
 	Show_And_Hide_Decision_South_Investment_Zone_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden
+			}
+			else = {
+				set_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden
+			}
+		}
 	}
 	South_Zone_Tourism_Mission_Checker = {
 		days_mission_timeout = 90
@@ -1885,6 +1953,7 @@ Investment_Decisions_Combined_Category = {
 	Tourism_Bonus_Explainer = {
 		# all the bonuses explained.
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
 			OR = {
 				has_active_mission = South_Zone_Tourism_Mission_Checker
 				check_variable = {
@@ -2040,6 +2109,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
 			NOT = {
 				has_country_flag = South_Zone_Intelligence_Report_Gained
 			}
@@ -2056,6 +2126,9 @@ Investment_Decisions_Combined_Category = {
 		}
 	}
 	South_Zone_Situation_Ground_Events_Decision = {
+		visible = {
+			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
+		}
 		# Situation on the Ground introductory event
 		icon = generic_civil_war
 		cost = 0
@@ -2091,6 +2164,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
 			has_country_flag = South_Zone_Situation_On_The_Ground_Completed
 		}
 		days_remove = 30
@@ -2113,6 +2187,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
 			AND = {
 				has_country_flag = South_Zone_Situation_On_The_Ground_Completed
 				has_country_flag = South_Zone_Boreasgrotte_Explained
@@ -2190,6 +2265,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
 			custom_trigger_tooltip = {
 				tooltip = South_Zone_Sponsor_Industry_Decision_custom_trigger_tt
 				has_country_flag = South_Zone_Situation_On_The_Ground_Completed
@@ -2292,6 +2368,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
 			has_country_flag = South_Zone_Situation_On_The_Ground_Completed
 		}
 		available = {
@@ -2339,6 +2416,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
 			custom_trigger_tooltip = {
 				tooltip = South_Zone_6_trigger_tt
 				has_country_flag = South_Zone_Situation_On_The_Ground_Completed
@@ -2452,6 +2530,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
 			has_country_flag = South_Zone_Situation_On_The_Ground_Completed
 			NOT = {
 				has_country_flag = South_Zone_Corruption_Chain_Started
@@ -2480,6 +2559,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden }
 			custom_trigger_tooltip = {
 				tooltip = Started_Sit_Ground_Zone_Corrupt_Corrupt_Chain_custom_tt
 				AND = {
@@ -2498,6 +2578,19 @@ Investment_Decisions_Combined_Category = {
 		}
 	}
 	Show_And_Hide_Decision_Stormland_Investments = {
+		icon = generic_decision
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden
+			}
+			else = {
+				set_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden
+			}
+		}
 	}
 	Stormking_Intelligence_Decision = {
 		# Ikvus Intelligence Report
@@ -2518,6 +2611,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
 			has_dlc = "La Resistance"
 		}
 		remove_effect = {
@@ -2530,6 +2624,9 @@ Investment_Decisions_Combined_Category = {
 		}
 	}
 	Stormking_Meeting_With_Ikvus_Decision = {
+		visible = {
+			NOT = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
+		}
 		# Meeting with Ikvus
 		icon = generic_civil_war
 		cost = 0
@@ -2572,6 +2669,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
 			has_country_flag = SK_Decision_Met_Ikvus
 		}
 	}
@@ -2595,6 +2693,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
 			has_country_flag = SK_Decision_Met_Ikvus
 		}
 		complete_effect = {
@@ -2629,6 +2728,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
 			AND = {
 				has_country_flag = SK_Decision_Met_Ikvus
 				NOT = {
@@ -2656,6 +2756,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
 			has_country_flag = SK_Decision_Met_Ikvus
 		}
 		days_remove = 7
@@ -2711,6 +2812,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
 			has_country_flag = SK_Decision_Met_Ikvus
 		}
 		days_remove = 7
@@ -2736,6 +2838,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
 			has_country_flag = SK_Decision_Met_Ikvus
 		}
 		days_remove = 35
@@ -2780,6 +2883,7 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
 			AND = {
 				has_country_flag = SK_Decision_Met_Ikvus
 				NOT = {
@@ -2821,6 +2925,7 @@ Investment_Decisions_Combined_Category = {
 			original_tag = YAN
 		}
 		visible = {
+			NOT = { has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden }
 			has_country_flag = SK_Decision_Met_Ikvus
 		}
 		available = {
@@ -2845,18 +2950,18 @@ Investment_Decisions_Combined_Category = {
 			}
 		}
 	}
-		Show_And_Hide_Decision_Zaikiria_Investments = {
+	Show_And_Hide_Decision_Zaikiria_Investments = {
 		icon = generic_decision
 		cost = 0
 		fire_only_once = no
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -2867,11 +2972,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -2882,11 +2987,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -2897,11 +3002,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -2912,11 +3017,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -2927,11 +3032,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_centaur_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_centaur_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_centaur_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_centaur_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_centaur_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_centaur_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -2942,11 +3047,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_karkad_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_karkad_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_karkad_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_karkad_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_karkad_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_karkad_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -2957,11 +3062,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -2972,11 +3077,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -2987,11 +3092,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3002,11 +3107,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3017,11 +3122,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_macawia_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_macawia_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_macawia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_macawia_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_macawia_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_macawia_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3032,11 +3137,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_pengaia_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_pengaia_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_pengaia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_pengaia_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_pengaia_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_pengaia_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3047,11 +3152,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_azir_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_azir_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_azir_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_azir_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_azir_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_azir_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3062,11 +3167,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_maregypt_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_maregypt_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_maregypt_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_maregypt_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_maregypt_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_maregypt_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3077,11 +3182,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3092,11 +3197,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_anseruk_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_anseruk_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_anseruk_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_anseruk_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_anseruk_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_anseruk_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3107,11 +3212,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3122,11 +3227,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3137,11 +3242,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3152,11 +3257,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_tobuck_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_tobuck_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_tobuck_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_tobuck_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_tobuck_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_tobuck_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3167,11 +3272,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_zarantia_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_zarantia_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_zarantia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_zarantia_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_zarantia_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_zarantia_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3182,11 +3287,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3197,11 +3302,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3212,11 +3317,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3227,11 +3332,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_boltria_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_boltria_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_boltria_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_boltria_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_boltria_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_boltria_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3242,11 +3347,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3257,11 +3362,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3272,11 +3377,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_llambet_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_llambet_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_llambet_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_llambet_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_llambet_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_llambet_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3287,11 +3392,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3302,11 +3407,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_squirrta_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_squirrta_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_squirrta_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_squirrta_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_squirrta_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_squirrta_investments_inner_cat_hidden
 			}
 		}
 	}
@@ -3317,11 +3422,11 @@ Investment_Decisions_Combined_Category = {
 		days_re_enable = 0
 		complete_effect = {
 			if = {
-				limit = { has_country_flag = YAN_show_hide_western_isles_investments_inner_cat_show }
-				clr_country_flag = YAN_show_hide_western_isles_investments_inner_cat_show
+				limit = { has_country_flag = YAN_show_hide_western_isles_investments_inner_cat_hidden }
+				clr_country_flag = YAN_show_hide_western_isles_investments_inner_cat_hidden
 			}
 			else = {
-				set_country_flag = YAN_show_hide_western_isles_investments_inner_cat_show
+				set_country_flag = YAN_show_hide_western_isles_investments_inner_cat_hidden
 			}
 		}
 	}

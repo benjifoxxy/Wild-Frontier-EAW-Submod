@@ -2,12 +2,12 @@ defined_text = {
 	name = YAN_show_hide_chisimbi_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_chisimbi_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_chisimbi_investments_hide"
+		localization_key = "YAN_show_hide_chisimbi_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_chisimbi_investments_show"
+		localization_key = "YAN_show_hide_chisimbi_investments_hide"
 	}
 }
 
@@ -15,12 +15,12 @@ defined_text = {
 	name = YAN_show_hide_saddle_arabia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_saddle_arabia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_saddle_arabia_investments_hide"
+		localization_key = "YAN_show_hide_saddle_arabia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_saddle_arabia_investments_show"
+		localization_key = "YAN_show_hide_saddle_arabia_investments_hide"
 	}
 }
 
@@ -28,12 +28,12 @@ defined_text = {
 	name = YAN_show_hide_south_zone_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_south_zone_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_south_zone_investments_hide"
+		localization_key = "YAN_show_hide_south_zone_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_south_zone_investments_show"
+		localization_key = "YAN_show_hide_south_zone_investments_hide"
 	}
 }
 
@@ -41,12 +41,12 @@ defined_text = {
 	name = YAN_show_hide_storm_king_successor_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_storm_king_successor_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_storm_king_successor_investments_hide"
+		localization_key = "YAN_show_hide_storm_king_successor_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_storm_king_successor_investments_show"
+		localization_key = "YAN_show_hide_storm_king_successor_investments_hide"
 	}
 }
 
@@ -54,12 +54,12 @@ defined_text = {
 	name = YAN_show_hide_zaikiria_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_zaikiria_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_zaikiria_investments_hide"
+		localization_key = "YAN_show_hide_zaikiria_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_zaikiria_investments_show"
+		localization_key = "YAN_show_hide_zaikiria_investments_hide"
 	}
 }
 
@@ -67,12 +67,12 @@ defined_text = {
 	name = YAN_show_hide_north_kiria_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_north_kiria_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_north_kiria_investments_hide"
+		localization_key = "YAN_show_hide_north_kiria_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_north_kiria_investments_show"
+		localization_key = "YAN_show_hide_north_kiria_investments_hide"
 	}
 }
 
@@ -80,12 +80,12 @@ defined_text = {
 	name = YAN_show_hide_central_kiria_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_central_kiria_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_central_kiria_investments_hide"
+		localization_key = "YAN_show_hide_central_kiria_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_central_kiria_investments_show"
+		localization_key = "YAN_show_hide_central_kiria_investments_hide"
 	}
 }
 
@@ -93,12 +93,12 @@ defined_text = {
 	name = YAN_show_hide_western_kiria_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_western_kiria_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_western_kiria_investments_hide"
+		localization_key = "YAN_show_hide_western_kiria_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_western_kiria_investments_show"
+		localization_key = "YAN_show_hide_western_kiria_investments_hide"
 	}
 }
 
@@ -106,12 +106,12 @@ defined_text = {
 	name = YAN_show_hide_gargoyles_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_gargoyles_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_gargoyles_investments_hide"
+		localization_key = "YAN_show_hide_gargoyles_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_gargoyles_investments_show"
+		localization_key = "YAN_show_hide_gargoyles_investments_hide"
 	}
 }
 
@@ -119,12 +119,12 @@ defined_text = {
 	name = YAN_show_hide_centaur_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_centaur_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_centaur_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_centaur_investments_hide"
+		localization_key = "YAN_show_hide_centaur_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_centaur_investments_show"
+		localization_key = "YAN_show_hide_centaur_investments_hide"
 	}
 }
 
@@ -132,12 +132,12 @@ defined_text = {
 	name = YAN_show_hide_karkad_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_karkad_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_karkad_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_karkad_investments_hide"
+		localization_key = "YAN_show_hide_karkad_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_karkad_investments_show"
+		localization_key = "YAN_show_hide_karkad_investments_hide"
 	}
 }
 
@@ -145,12 +145,12 @@ defined_text = {
 	name = YAN_show_hide_north_hindia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_north_hindia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_north_hindia_investments_hide"
+		localization_key = "YAN_show_hide_north_hindia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_north_hindia_investments_show"
+		localization_key = "YAN_show_hide_north_hindia_investments_hide"
 	}
 }
 
@@ -158,12 +158,12 @@ defined_text = {
 	name = YAN_show_hide_west_hindia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_west_hindia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_west_hindia_investments_hide"
+		localization_key = "YAN_show_hide_west_hindia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_west_hindia_investments_show"
+		localization_key = "YAN_show_hide_west_hindia_investments_hide"
 	}
 }
 
@@ -171,12 +171,12 @@ defined_text = {
 	name = YAN_show_hide_south_hindia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_south_hindia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_south_hindia_investments_hide"
+		localization_key = "YAN_show_hide_south_hindia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_south_hindia_investments_show"
+		localization_key = "YAN_show_hide_south_hindia_investments_hide"
 	}
 }
 
@@ -184,12 +184,12 @@ defined_text = {
 	name = YAN_show_hide_central_hindia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_central_hindia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_central_hindia_investments_hide"
+		localization_key = "YAN_show_hide_central_hindia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_central_hindia_investments_show"
+		localization_key = "YAN_show_hide_central_hindia_investments_hide"
 	}
 }
 
@@ -197,12 +197,12 @@ defined_text = {
 	name = YAN_show_hide_macawia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_macawia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_macawia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_macawia_investments_hide"
+		localization_key = "YAN_show_hide_macawia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_macawia_investments_show"
+		localization_key = "YAN_show_hide_macawia_investments_hide"
 	}
 }
 
@@ -210,12 +210,12 @@ defined_text = {
 	name = YAN_show_hide_pengaia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_pengaia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_pengaia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_pengaia_investments_hide"
+		localization_key = "YAN_show_hide_pengaia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_pengaia_investments_show"
+		localization_key = "YAN_show_hide_pengaia_investments_hide"
 	}
 }
 
@@ -223,12 +223,12 @@ defined_text = {
 	name = YAN_show_hide_azir_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_azir_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_azir_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_azir_investments_hide"
+		localization_key = "YAN_show_hide_azir_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_azir_investments_show"
+		localization_key = "YAN_show_hide_azir_investments_hide"
 	}
 }
 
@@ -236,12 +236,12 @@ defined_text = {
 	name = YAN_show_hide_maregypt_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_maregypt_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_maregypt_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_maregypt_investments_hide"
+		localization_key = "YAN_show_hide_maregypt_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_maregypt_investments_show"
+		localization_key = "YAN_show_hide_maregypt_investments_hide"
 	}
 }
 
@@ -249,12 +249,12 @@ defined_text = {
 	name = YAN_show_hide_abyssinia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_abyssinia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_abyssinia_investments_hide"
+		localization_key = "YAN_show_hide_abyssinia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_abyssinia_investments_show"
+		localization_key = "YAN_show_hide_abyssinia_investments_hide"
 	}
 }
 
@@ -262,12 +262,12 @@ defined_text = {
 	name = YAN_show_hide_anseruk_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_anseruk_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_anseruk_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_anseruk_investments_hide"
+		localization_key = "YAN_show_hide_anseruk_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_anseruk_investments_show"
+		localization_key = "YAN_show_hide_anseruk_investments_hide"
 	}
 }
 
@@ -275,12 +275,12 @@ defined_text = {
 	name = YAN_show_hide_great_lakes_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_great_lakes_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_great_lakes_investments_hide"
+		localization_key = "YAN_show_hide_great_lakes_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_great_lakes_investments_show"
+		localization_key = "YAN_show_hide_great_lakes_investments_hide"
 	}
 }
 
@@ -288,12 +288,12 @@ defined_text = {
 	name = YAN_show_hide_chiropterra_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_chiropterra_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_chiropterra_investments_hide"
+		localization_key = "YAN_show_hide_chiropterra_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_chiropterra_investments_show"
+		localization_key = "YAN_show_hide_chiropterra_investments_hide"
 	}
 }
 
@@ -301,12 +301,12 @@ defined_text = {
 	name = YAN_show_hide_warzena_and_zumidia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_warzena_and_zumidia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_warzena_and_zumidia_investments_hide"
+		localization_key = "YAN_show_hide_warzena_and_zumidia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_warzena_and_zumidia_investments_show"
+		localization_key = "YAN_show_hide_warzena_and_zumidia_investments_hide"
 	}
 }
 
@@ -314,12 +314,12 @@ defined_text = {
 	name = YAN_show_hide_tobuck_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_tobuck_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_tobuck_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_tobuck_investments_hide"
+		localization_key = "YAN_show_hide_tobuck_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_tobuck_investments_show"
+		localization_key = "YAN_show_hide_tobuck_investments_hide"
 	}
 }
 
@@ -327,12 +327,12 @@ defined_text = {
 	name = YAN_show_hide_zarantia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_zarantia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_zarantia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_zarantia_investments_hide"
+		localization_key = "YAN_show_hide_zarantia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_zarantia_investments_show"
+		localization_key = "YAN_show_hide_zarantia_investments_hide"
 	}
 }
 
@@ -340,12 +340,12 @@ defined_text = {
 	name = YAN_show_hide_western_colthage_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_western_colthage_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_western_colthage_investments_hide"
+		localization_key = "YAN_show_hide_western_colthage_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_western_colthage_investments_show"
+		localization_key = "YAN_show_hide_western_colthage_investments_hide"
 	}
 }
 
@@ -353,12 +353,12 @@ defined_text = {
 	name = YAN_show_hide_central_colthage_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_central_colthage_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_central_colthage_investments_hide"
+		localization_key = "YAN_show_hide_central_colthage_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_central_colthage_investments_show"
+		localization_key = "YAN_show_hide_central_colthage_investments_hide"
 	}
 }
 
@@ -366,12 +366,12 @@ defined_text = {
 	name = YAN_show_hide_eastern_colthage_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_eastern_colthage_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_eastern_colthage_investments_hide"
+		localization_key = "YAN_show_hide_eastern_colthage_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_eastern_colthage_investments_show"
+		localization_key = "YAN_show_hide_eastern_colthage_investments_hide"
 	}
 }
 
@@ -379,12 +379,12 @@ defined_text = {
 	name = YAN_show_hide_boltria_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_boltria_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_boltria_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_boltria_investments_hide"
+		localization_key = "YAN_show_hide_boltria_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_boltria_investments_show"
+		localization_key = "YAN_show_hide_boltria_investments_hide"
 	}
 }
 
@@ -392,12 +392,12 @@ defined_text = {
 	name = YAN_show_hide_quaggatai_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_quaggatai_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_quaggatai_investments_hide"
+		localization_key = "YAN_show_hide_quaggatai_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_quaggatai_investments_show"
+		localization_key = "YAN_show_hide_quaggatai_investments_hide"
 	}
 }
 
@@ -405,12 +405,12 @@ defined_text = {
 	name = YAN_show_hide_hippogriffia_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_hippogriffia_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_hippogriffia_investments_hide"
+		localization_key = "YAN_show_hide_hippogriffia_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_hippogriffia_investments_show"
+		localization_key = "YAN_show_hide_hippogriffia_investments_hide"
 	}
 }
 
@@ -418,12 +418,12 @@ defined_text = {
 	name = YAN_show_hide_llambet_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_llambet_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_llambet_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_llambet_investments_hide"
+		localization_key = "YAN_show_hide_llambet_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_llambet_investments_show"
+		localization_key = "YAN_show_hide_llambet_investments_hide"
 	}
 }
 
@@ -431,12 +431,12 @@ defined_text = {
 	name = YAN_show_hide_auburn_isle_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_auburn_isle_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_auburn_isle_investments_hide"
+		localization_key = "YAN_show_hide_auburn_isle_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_auburn_isle_investments_show"
+		localization_key = "YAN_show_hide_auburn_isle_investments_hide"
 	}
 }
 
@@ -444,12 +444,12 @@ defined_text = {
 	name = YAN_show_hide_squirrta_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_squirrta_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_squirrta_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_squirrta_investments_hide"
+		localization_key = "YAN_show_hide_squirrta_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_squirrta_investments_show"
+		localization_key = "YAN_show_hide_squirrta_investments_hide"
 	}
 }
 
@@ -457,12 +457,12 @@ defined_text = {
 	name = YAN_show_hide_western_isles_investments_dynamic
 	text = {
 		trigger = {
-			has_country_flag = YAN_show_hide_western_isles_investments_inner_cat_show
+			has_country_flag = YAN_show_hide_western_isles_investments_inner_cat_hidden
 		}
-		localization_key = "YAN_show_hide_western_isles_investments_hide"
+		localization_key = "YAN_show_hide_western_isles_investments_show"
 	}
 	text = {
-		localization_key = "YAN_show_hide_western_isles_investments_show"
+		localization_key = "YAN_show_hide_western_isles_investments_hide"
 	}
 }
 

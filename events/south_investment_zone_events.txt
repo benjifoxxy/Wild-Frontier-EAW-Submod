@@ -862,61 +862,61 @@ country_event = {
 					}
 				}
 			}
-			ELSE_IF = {
-				limit = {
-					check_variable = {
-						SZT_Bonus = 30
-					}
-				}
-				random_list = {
-					5 = {
-						add_political_power = 30
-					}
-					4 = {
-						add_political_power = 60
-					}
-					3 = {
-						add_political_power = 90
-					}
-					2 = {
-						add_political_power = 120
-					}
-					1 = {
-						add_political_power = 150
-					}
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = {
+					SZT_Bonus = 30
 				}
 			}
-			ELSE_IF = {
-				limit = {
-					check_variable = {
-						SZT_Bonus = 20
-					}
+			random_list = {
+				5 = {
+					add_political_power = 30
 				}
-				random_list = {
-					5 = {
-						add_political_power = 30
-					}
-					1 = {
-						add_political_power = 60
-					}
+				4 = {
+					add_political_power = 60
+				}
+				3 = {
+					add_political_power = 90
+				}
+				2 = {
+					add_political_power = 120
+				}
+				1 = {
+					add_political_power = 150
 				}
 			}
-			ELSE_IF = {
-				limit = {
-					check_variable = {
-						SZT_Bonus = 10
-					}
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = {
+					SZT_Bonus = 20
 				}
-				# nothing
 			}
-			ELSE_IF = {
-				limit = {
-					check_variable = {
-						SZT_Bonus = 0
-					}
+			random_list = {
+				5 = {
+					add_political_power = 30
 				}
-				# nothing
+				1 = {
+					add_political_power = 60
+				}
 			}
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = {
+					SZT_Bonus = 10
+				}
+			}
+			# nothing
+		}
+		ELSE_IF = {
+			limit = {
+				check_variable = {
+					SZT_Bonus = 0
+				}
+			}
+			# nothing
 		}
 	}
 }

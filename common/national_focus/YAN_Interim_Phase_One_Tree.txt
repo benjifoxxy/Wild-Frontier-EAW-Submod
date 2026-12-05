@@ -572,19 +572,19 @@ focus_tree = {
 						# imba zaru dead and YAN owns everything directly in chisiimbi
 						GFS = {
 							exists = no
-							all_original_cores_owned_by_ROOT = yes
+							all_original_cores_owned_by_PREV = yes
 						}
 						ROA = {
-							all_original_cores_owned_by_ROOT = yes
+							all_original_cores_owned_by_PREV = yes
 						}
 						ZLU = {
-							all_original_cores_owned_by_ROOT = yes
+							all_original_cores_owned_by_PREV = yes
 						}
 						GIF = {
-							all_original_cores_owned_by_ROOT = yes
+							all_original_cores_owned_by_PREV = yes
 						}
 						IBZ = {
-							all_original_cores_owned_by_ROOT = yes
+							all_original_cores_owned_by_PREV = yes
 						}
 					}
 			}
@@ -604,16 +604,25 @@ focus_tree = {
 		}
 		available = {
 			custom_trigger_tooltip = {
-				tooltip = Interim_Triumvirate_Prereqs_tt
-				AND = {
-					check_variable = {
-						VOC_Left_Wing_STR > 4
-					}
-					check_variable = {
-						VOC_Centre_Wing_STR > 4
-					}
-					check_variable = {
-						VOC_Right_Wing_STR > 4
+				tooltip = Interim_Tschimbi_Not_Owned_Prereqs_tt
+				NOT = {
+					AND = {
+						GFS = {
+							exists = no
+							all_original_cores_owned_by_PREV = yes
+						}
+						ROA = {
+							all_original_cores_owned_by_PREV = yes
+						}
+						ZLU = {
+							all_original_cores_owned_by_PREV = yes
+						}
+						GIF = {
+							all_original_cores_owned_by_PREV = yes
+						}
+						IBZ = {
+							all_original_cores_owned_by_PREV = yes
+						}
 					}
 				}
 			}

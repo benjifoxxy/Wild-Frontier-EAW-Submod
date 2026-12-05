@@ -47,18 +47,18 @@
  Chisimbi_Zeblu_Invade_Direct_Mission_2:0 "Special Operation: Zeblu (todo)"
  YAN_Declare_On_Zeblu_Direct_2_tt:0 "We shall invade the Zeblu Directly. (todo)"
 
- Chisimbi_Zeblu_Schizophrenia_Mission:0 "zeblu schizo declare war on everyone mission todo"
+ Chisimbi_Zeblu_Aggression_Mission:0 "zeblu schizo declare war on everyone mission todo"
  Zeblu_Schizo_Strength_Variable_Explained_tt:0 "zeblu schiophrenia strength variable explanation todo"
 
- Chisimbi_Zeblu_Schizo_Decision_1:0 "strengthen the zeblu decision 1"
+ Chisimbi_Zeblu_Anger_Decision_1:0 "strengthen the zeblu decision 1"
 
- Chisimbi_Zeblu_Schizo_Decision_2:0 "strengthen the zeblu decision 2"
+ Chisimbi_Zeblu_Anger_Decision_2:0 "strengthen the zeblu decision 2"
 
- Chisimbi_Zeblu_Schizo_Decision_3:0 "strengthen the zeblu decision 3"
+ Chisimbi_Zeblu_Anger_Decision_3:0 "strengthen the zeblu decision 3"
 
- Chisimbi_Zeblu_Schizo_Decision_4:0 "strengthen the zeblu decision 4"
+ Chisimbi_Zeblu_Anger_Decision_4:0 "strengthen the zeblu decision 4"
 
- Chisimbi_Zeblu_Schizo_Decision_5:0 "strengthen the zeblu decision 5"
+ Chisimbi_Zeblu_Anger_Decision_5:0 "strengthen the zeblu decision 5"
 
  Chisimbi_Crisis_Force_Declare_On_the_North_Decision:0 "Secure North Chisimbi todo "
 
@@ -89,7 +89,7 @@
  South_Zone_Investiture_Mission_1_desc:0 "todo"
  Tourism_Power_Check_1_tt:0 "Tourism_Power_Check_1_tt todo"
 
- Tourism_Bonus_Explainer:0 "Tourism_Bonus_Explainer todo"
+ South_Zone_Tourism_Bonus_Explainer:0 "South_Zone_Tourism_Bonus_Explainer todo"
 
  South_Zone_Tourism_Locked_At_5:0 "South_Zone_Tourism_Locked_At_5 todo"
  South_Zone_Tourism_Locked_At_5_Effect_1_tt:0 "South_Zone_Tourism_Locked_At_5_Effect_1_tt todo"
