@@ -31,17 +31,13 @@ set_technology = {
 actually_fix_weapon_techs = yes
 add_manpower = 45000
 add_ideas = {
-
-
 	proper_science_base
 	outdated_industry
 	slavery_economy
 	lack_of_scientists2
 	poverty4
-	YAN_Corporate_Administration_Idea
 	YAN_Talon_Company
 	YAN_Beaks_At_The_Table
-
 }
 
 set_politics = {
